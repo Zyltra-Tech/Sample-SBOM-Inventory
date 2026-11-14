@@ -1,6 +1,6 @@
 # XBOM SBOM Engine — Regression & Validation Report
 
-**Execution Timestamp:** 2026-11-14T09:07:15.503058+00:00  
+**Execution Timestamp:** 2026-11-14T19:28:58.846241+00:00  
 **Engine Mode:** Mock Simulation  
 **Target Format:** CYCLONEDX  
 **Total Projects Tested:** 50  
