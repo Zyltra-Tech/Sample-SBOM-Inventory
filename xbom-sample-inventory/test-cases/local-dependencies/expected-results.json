@@ -1,0 +1,29 @@
+{
+  "project": "test-cases/local-dependencies",
+  "test_category": "local-dependencies",
+  "description": "Tests file: and relative path dependencies to ensure internal libraries are cataloged without registry lookup failure.",
+  "support_status": "fully_supported",
+  "components": [
+    {
+      "name": "internal-utility-lib",
+      "version": "0.5.0",
+      "purl": "pkg:npm/internal-utility-lib@0.5.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodash@4.17.21",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 0
+  }
+}

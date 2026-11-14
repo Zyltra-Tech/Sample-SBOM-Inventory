@@ -1,0 +1,37 @@
+{
+  "project": "test-cases/scoped-packages",
+  "test_category": "scoped-packages",
+  "description": "Tests handling of scoped npm packages (@namespace/package-name) and URL encoding in PURLs.",
+  "support_status": "fully_supported",
+  "components": [
+    {
+      "name": "@octokit/rest",
+      "version": "20.0.2",
+      "purl": "pkg:npm/%40octokit/rest@20.0.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "@nestjs/common",
+      "version": "10.3.0",
+      "purl": "pkg:npm/%40nestjs/common@10.3.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "@types/node",
+      "version": "20.10.4",
+      "purl": "pkg:npm/%40types/node@20.10.4",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0
+  }
+}

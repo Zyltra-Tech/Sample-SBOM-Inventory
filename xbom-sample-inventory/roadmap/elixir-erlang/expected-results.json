@@ -1,0 +1,44 @@
+{
+  "project": "roadmap/elixir-erlang",
+  "ecosystem": "hex",
+  "support_status": "roadmap",
+  "manifest_files": [],
+  "lockfiles": [
+    "mix.lock",
+    "rebar.lock"
+  ],
+  "source_files": [
+    "lib/app.ex"
+  ],
+  "components": [
+    {
+      "name": "jason",
+      "version": "1.4.1",
+      "purl": "pkg:hex/jason@1.4.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "plug_cowboy",
+      "version": "2.6.1",
+      "purl": "pkg:hex/plug_cowboy@2.6.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "cowboy",
+      "version": "2.10.0",
+      "purl": "pkg:hex/cowboy@2.10.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "ISC"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 1
+  }
+}

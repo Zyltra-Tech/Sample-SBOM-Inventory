@@ -1,0 +1,63 @@
+{
+  "project": "roadmap/dotnet",
+  "ecosystem": "nuget",
+  "support_status": "roadmap",
+  "status_note": "ROADMAP / NOT CURRENTLY SUPPORTED. Parser scheduled for Phase 2.",
+  "manifest_files": [
+    "SampleApp.csproj",
+    "packages.config"
+  ],
+  "lockfiles": [
+    "packages.lock.json"
+  ],
+  "source_files": [
+    "Program.cs"
+  ],
+  "components": [
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "purl": "pkg:nuget/Newtonsoft.Json@13.0.3",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "Serilog.AspNetCore",
+      "version": "8.0.0",
+      "purl": "pkg:nuget/Serilog.AspNetCore@8.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Microsoft.EntityFrameworkCore.SqlServer",
+      "version": "8.0.0",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore.SqlServer@8.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "Swashbuckle.AspNetCore",
+      "version": "6.5.0",
+      "purl": "pkg:nuget/Swashbuckle.AspNetCore@6.5.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "Serilog",
+      "version": "3.1.1",
+      "purl": "pkg:nuget/Serilog@3.1.1",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 5,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 1
+  }
+}

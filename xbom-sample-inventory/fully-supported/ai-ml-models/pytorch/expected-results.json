@@ -1,0 +1,22 @@
+{
+  "project": "fully-supported/ai-ml-models/pytorch",
+  "ecosystem": "ai-ml-models",
+  "support_status": "fully_supported",
+  "fixture_type": "structurally_valid",
+  "model_format": "PyTorch-Zip",
+  "components": [
+    {
+      "name": "checkpoint.pt",
+      "version": "3",
+      "purl": "pkg:generic/checkpoint.pt@3",
+      "relationship": "model_asset",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0
+  }
+}

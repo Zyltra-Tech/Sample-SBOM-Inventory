@@ -1,0 +1,51 @@
+{
+  "project": "fully-supported/containers-iac/docker-compose",
+  "ecosystem": "docker-compose",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "docker-compose.yml"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "nginx",
+      "version": "1.25.3-alpine",
+      "purl": "pkg:docker/nginx@1.25.3-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "node",
+      "version": "20.11.0-alpine",
+      "purl": "pkg:docker/node@20.11.0-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "postgres",
+      "version": "16.1-alpine",
+      "purl": "pkg:docker/postgres@16.1-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "PostgreSQL"
+    },
+    {
+      "name": "redis",
+      "version": "7.2.4-alpine",
+      "purl": "pkg:docker/redis@7.2.4-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "summary": {
+    "total_components": 4,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 0,
+    "required_dependencies": 4,
+    "optional_dependencies": 0
+  }
+}

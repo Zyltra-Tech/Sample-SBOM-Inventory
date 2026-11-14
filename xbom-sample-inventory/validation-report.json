@@ -1,0 +1,871 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-14T09:07:15.503058+00:00",
+    "engine_mode": "Mock Simulation",
+    "format": "cyclonedx",
+    "total_projects": 50,
+    "pass_count": 40,
+    "pass_rate": 80.0,
+    "partial_count": 0,
+    "partial_rate": 0.0,
+    "fail_count": 0,
+    "fail_rate": 0.0,
+    "unsupported_count": 10,
+    "unsupported_rate": 20.0
+  },
+  "results": [
+    {
+      "project": "fully-supported/ai-ml-models/gguf",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "model.gguf"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/keras",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "model.keras",
+        "model.h5"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/onnx",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "model.onnx"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/pytorch",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "checkpoint.pt"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/safetensors",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "model.safetensors"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/tflite",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "model.tflite"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/binary-fixtures/elf",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "match_rate": 100.0,
+      "matched": [
+        "libc.so.6",
+        "libssl.so.3",
+        "libcrypto.so.3"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/binary-fixtures/pe",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "match_rate": 100.0,
+      "matched": [
+        "KERNEL32.dll",
+        "USER32.dll",
+        "WS2_32.dll"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/c-project",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "match_rate": 100.0,
+      "matched": [
+        "libc.so.6",
+        "libcurl.so.4",
+        "libssl.so.3",
+        "libcrypto.so.3"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/cpp-project",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "OpenSSL",
+        "ZLIB"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker-compose",
+      "ecosystem": "docker-compose",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "match_rate": 100.0,
+      "matched": [
+        "nginx",
+        "node",
+        "postgres",
+        "redis"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/multi-stage",
+      "ecosystem": "docker",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "golang",
+        "gcr.io/distroless/static-debian12"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/pinned-digest",
+      "ecosystem": "docker",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "python"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/single-stage",
+      "ecosystem": "docker",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "alpine"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/github-actions",
+      "ecosystem": "github-actions",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 6,
+      "match_rate": 100.0,
+      "matched": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/cache",
+        "github/codeql-action/analyze",
+        "aquasecurity/trivy-action",
+        "github/codeql-action/upload-sarif"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/kubernetes",
+      "ecosystem": "kubernetes",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "python",
+        "envoyproxy/envoy"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "ecosystem": "golang",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 15,
+      "match_rate": 100.0,
+      "matched": [
+        "github.com/gin-gonic/gin",
+        "github.com/go-redis/redis/v8",
+        "github.com/sirupsen/logrus",
+        "github.com/spf13/viper",
+        "github.com/stretchr/testify",
+        "go.uber.org/zap",
+        "github.com/gin-contrib/sse",
+        "github.com/go-playground/validator/v10",
+        "github.com/mattn/go-isatty",
+        "github.com/pelletier/go-toml/v2",
+        "github.com/ugorji/go/codec",
+        "go.uber.org/multierr",
+        "golang.org/x/net",
+        "golang.org/x/sys",
+        "google.golang.org/protobuf"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/java-maven/jar-metadata",
+      "ecosystem": "maven",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "match_rate": 100.0,
+      "matched": [
+        "com.xbom.sample:sample-library"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/java-maven/parent-pom-app",
+      "ecosystem": "maven",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 8,
+      "match_rate": 100.0,
+      "matched": [
+        "com.xbom.samples.multimodule:parent-pom-app",
+        "com.xbom.samples.multimodule:core",
+        "com.xbom.samples.multimodule:api",
+        "org.slf4j:slf4j-api",
+        "com.google.guava:guava",
+        "org.apache.commons:commons-lang3",
+        "com.google.code.gson:gson",
+        "org.junit.jupiter:junit-jupiter"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/java-maven/simple-app",
+      "ecosystem": "maven",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 8,
+      "match_rate": 100.0,
+      "matched": [
+        "org.springframework.boot:spring-boot-starter-parent",
+        "org.springframework.boot:spring-boot-starter-web",
+        "org.springframework.boot:spring-boot-starter-data-jpa",
+        "com.fasterxml.jackson.core:jackson-databind",
+        "com.h2database:h2",
+        "org.projectlombok:lombok",
+        "org.springframework.boot:spring-boot-starter-test",
+        "org.mockito:mockito-core"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/npm-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 18,
+      "match_rate": 100.0,
+      "matched": [
+        "cors",
+        "dotenv",
+        "express",
+        "helmet",
+        "joi",
+        "morgan",
+        "winston",
+        "@types/express",
+        "eslint",
+        "jest",
+        "nodemon",
+        "typescript",
+        "accepts",
+        "bytes",
+        "content-type",
+        "debug",
+        "depd",
+        "statuses"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/shrinkwrap-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 7,
+      "match_rate": 100.0,
+      "matched": [
+        "fastify",
+        "pino",
+        "tap",
+        "fast-json-stringify",
+        "find-my-way",
+        "pino-std-serializers",
+        "quick-format-unescaped"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-berry-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 7,
+      "match_rate": 100.0,
+      "matched": [
+        "commander",
+        "semver",
+        "zod",
+        "@types/semver",
+        "prettier",
+        "lru-cache",
+        "yallist"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-classic-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 19,
+      "match_rate": 100.0,
+      "matched": [
+        "axios",
+        "chalk",
+        "dayjs",
+        "lodash",
+        "@types/lodash",
+        "@types/node",
+        "typescript",
+        "ansi-styles",
+        "asynckit",
+        "color-convert",
+        "color-name",
+        "combined-stream",
+        "delayed-stream",
+        "follow-redirects",
+        "form-data",
+        "mime-db",
+        "mime-types",
+        "proxy-from-env",
+        "supports-color"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/pip-project",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 11,
+      "match_rate": 100.0,
+      "matched": [
+        "pandas",
+        "numpy",
+        "requests",
+        "python-dateutil",
+        "click",
+        "pyyaml",
+        "pytest",
+        "pytest-cov",
+        "black",
+        "mypy",
+        "flake8"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/pipenv-project",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 13,
+      "match_rate": 100.0,
+      "matched": [
+        "flask",
+        "gunicorn",
+        "marshmallow",
+        "pytest",
+        "blinker",
+        "click",
+        "itsdangerous",
+        "jinja2",
+        "markupsafe",
+        "packaging",
+        "werkzeug",
+        "iniconfig",
+        "pluggy"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/poetry-project",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 22,
+      "match_rate": 100.0,
+      "matched": [
+        "fastapi",
+        "uvicorn",
+        "sqlalchemy",
+        "pydantic",
+        "httpx",
+        "pytest",
+        "pytest-asyncio",
+        "ruff",
+        "coverage",
+        "anyio",
+        "certifi",
+        "click",
+        "h11",
+        "httpcore",
+        "idna",
+        "iniconfig",
+        "packaging",
+        "pluggy",
+        "pydantic-core",
+        "sniffio",
+        "starlette",
+        "typing-extensions"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/wheel-metadata",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 5,
+      "match_rate": 100.0,
+      "matched": [
+        "xbom-sample-library",
+        "urllib3",
+        "certifi",
+        "cryptography",
+        "pytest"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "ecosystem": "cargo",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 16,
+      "match_rate": 100.0,
+      "matched": [
+        "anyhow",
+        "clap",
+        "log",
+        "serde",
+        "serde_json",
+        "thiserror",
+        "tokio",
+        "anstyle",
+        "clap_builder",
+        "clap_derive",
+        "clap_lex",
+        "proc-macro2",
+        "quote",
+        "serde_derive",
+        "syn",
+        "unicode-ident"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/cpp-package-managers/conan",
+      "ecosystem": "conan",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/cpp-package-managers/vcpkg",
+      "ecosystem": "vcpkg",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/dart-flutter",
+      "ecosystem": "pub",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 6,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/dotnet",
+      "ecosystem": "nuget",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 5,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/elixir-erlang",
+      "ecosystem": "hex",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/haskell",
+      "ecosystem": "hackage",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/php",
+      "ecosystem": "composer",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 7,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/r",
+      "ecosystem": "cran",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/ruby",
+      "ecosystem": "rubygems",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 5,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/swift-objectivec",
+      "ecosystem": "swift-pm-cocoapods",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/dev-dependencies",
+      "ecosystem": "dev-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "match_rate": 100.0,
+      "matched": [
+        "dotenv",
+        "eslint",
+        "prettier",
+        "jest"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/direct-dependencies",
+      "ecosystem": "direct-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "is-number",
+        "ms"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/duplicate-dependencies",
+      "ecosystem": "duplicate-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "match_rate": 100.0,
+      "matched": [
+        "pkg-a",
+        "pkg-b",
+        "semver"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/edge-cases",
+      "ecosystem": "edge-cases",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "cycle-a",
+        "cycle-b"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/git-dependencies",
+      "ecosystem": "git-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "left-pad",
+        "cookie"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/local-dependencies",
+      "ecosystem": "local-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "internal-utility-lib",
+        "lodash"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/malformed-manifests",
+      "ecosystem": "malformed-manifests",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/optional-dependencies",
+      "ecosystem": "optional-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "match_rate": 100.0,
+      "matched": [
+        "chalk",
+        "fsevents"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/scoped-packages",
+      "ecosystem": "scoped-packages",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "match_rate": 100.0,
+      "matched": [
+        "@octokit/rest",
+        "@nestjs/common",
+        "@types/node"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/transitive-dependencies",
+      "ecosystem": "transitive-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 5,
+      "match_rate": 100.0,
+      "matched": [
+        "express",
+        "accepts",
+        "mime-types",
+        "mime-db",
+        "depd"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/version-conflicts",
+      "ecosystem": "version-conflicts",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 6,
+      "match_rate": 100.0,
+      "matched": [
+        "lib-left",
+        "lib-right",
+        "debug",
+        "ms"
+      ],
+      "missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    }
+  ]
+}

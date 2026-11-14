@@ -1,0 +1,15 @@
+Metadata-Version: 2.1
+Name: xbom-sample-library
+Version: 1.0.0
+Summary: Sample Python Wheel library for XBOM SBOM extraction
+Home-page: https://github.com/cybertix/xbom
+Author: XBOM Team
+Author-email: info@example.com
+License: Apache-2.0
+Classifier: Programming Language :: Python :: 3
+Requires-Dist: urllib3 (>=1.26.5,<3.0.0)
+Requires-Dist: certifi (>=2021.10.8)
+Requires-Dist: cryptography (>=3.4.8) ; extra == "security"
+Requires-Dist: pytest (>=6.0.0) ; extra == "test"
+Provides-Extra: security
+Provides-Extra: test

@@ -1,0 +1,22 @@
+{
+  "project": "fully-supported/ai-ml-models/onnx",
+  "ecosystem": "ai-ml-models",
+  "support_status": "fully_supported",
+  "fixture_type": "structurally_valid",
+  "model_format": "ONNX",
+  "components": [
+    {
+      "name": "model.onnx",
+      "version": "8",
+      "purl": "pkg:generic/model.onnx@8",
+      "relationship": "model_asset",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0
+  }
+}

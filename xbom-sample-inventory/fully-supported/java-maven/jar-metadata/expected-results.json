@@ -1,0 +1,29 @@
+{
+  "project": "fully-supported/java-maven/jar-metadata",
+  "ecosystem": "maven",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "MANIFEST.MF",
+    "pom.properties",
+    "sample-library-1.5.0.jar"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "com.xbom.sample:sample-library",
+      "version": "1.5.0",
+      "purl": "pkg:maven/com.xbom.sample/sample-library@1.5.0",
+      "relationship": "root",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0,
+    "required_dependencies": 1,
+    "optional_dependencies": 0
+  }
+}

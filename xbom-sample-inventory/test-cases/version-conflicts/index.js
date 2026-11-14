@@ -1,0 +1,1 @@
+// Version conflicts test fixture

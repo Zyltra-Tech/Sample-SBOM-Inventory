@@ -1,0 +1,461 @@
+{
+  "version": "1.0.0",
+  "description": "Ground truth mappings for ecosystem and language detection tests",
+  "matrix": [
+    {
+      "project": "fully-supported/ai-ml-models/gguf",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/keras",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/onnx",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/pytorch",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/safetensors",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/tflite",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/binary-fixtures/elf",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/binary-fixtures/pe",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/c-project",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Makefile"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/cpp-project",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "CMakeLists.txt"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/multi-stage",
+      "expected_ecosystem": "docker",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Dockerfile"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/pinned-digest",
+      "expected_ecosystem": "docker",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Dockerfile"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/single-stage",
+      "expected_ecosystem": "docker",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Dockerfile"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker-compose",
+      "expected_ecosystem": "docker-compose",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "docker-compose.yml"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/containers-iac/github-actions",
+      "expected_ecosystem": "github-actions",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/security.yml"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/containers-iac/kubernetes",
+      "expected_ecosystem": "kubernetes",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "deployment.yaml",
+        "service.yaml"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "expected_ecosystem": "golang",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "go.mod"
+      ],
+      "lockfiles": [
+        "go.sum"
+      ]
+    },
+    {
+      "project": "fully-supported/java-maven/jar-metadata",
+      "expected_ecosystem": "maven",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "MANIFEST.MF",
+        "pom.properties",
+        "sample-library-1.5.0.jar"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/java-maven/parent-pom-app",
+      "expected_ecosystem": "maven",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "pom.xml",
+        "core/pom.xml",
+        "api/pom.xml"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/java-maven/simple-app",
+      "expected_ecosystem": "maven",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "pom.xml"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/npm-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "package-lock.json"
+      ]
+    },
+    {
+      "project": "fully-supported/javascript-typescript/shrinkwrap-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "npm-shrinkwrap.json"
+      ]
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-berry-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json",
+        ".yarnrc.yml"
+      ],
+      "lockfiles": [
+        "yarn.lock"
+      ]
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-classic-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "yarn.lock"
+      ]
+    },
+    {
+      "project": "fully-supported/python/pip-project",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "requirements.txt",
+        "requirements.in",
+        "constraints.txt",
+        "requirements-dev.txt"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/python/pipenv-project",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Pipfile"
+      ],
+      "lockfiles": [
+        "Pipfile.lock"
+      ]
+    },
+    {
+      "project": "fully-supported/python/poetry-project",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "pyproject.toml"
+      ],
+      "lockfiles": [
+        "poetry.lock"
+      ]
+    },
+    {
+      "project": "fully-supported/python/wheel-metadata",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "METADATA",
+        "xbom_sample_library-1.0.0-py3-none-any.whl"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "expected_ecosystem": "cargo",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Cargo.toml",
+        "crates/core/Cargo.toml",
+        "crates/cli/Cargo.toml"
+      ],
+      "lockfiles": [
+        "Cargo.lock"
+      ]
+    },
+    {
+      "project": "roadmap/cpp-package-managers/conan",
+      "expected_ecosystem": "conan",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "conanfile.txt"
+      ],
+      "lockfiles": [
+        "conan.lock"
+      ]
+    },
+    {
+      "project": "roadmap/cpp-package-managers/vcpkg",
+      "expected_ecosystem": "vcpkg",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "vcpkg.json"
+      ],
+      "lockfiles": []
+    },
+    {
+      "project": "roadmap/dart-flutter",
+      "expected_ecosystem": "pub",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "pubspec.yaml"
+      ],
+      "lockfiles": [
+        "pubspec.lock"
+      ]
+    },
+    {
+      "project": "roadmap/dotnet",
+      "expected_ecosystem": "nuget",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "SampleApp.csproj",
+        "packages.config"
+      ],
+      "lockfiles": [
+        "packages.lock.json"
+      ]
+    },
+    {
+      "project": "roadmap/elixir-erlang",
+      "expected_ecosystem": "hex",
+      "support_status": "roadmap",
+      "manifest_files": [],
+      "lockfiles": [
+        "mix.lock",
+        "rebar.lock"
+      ]
+    },
+    {
+      "project": "roadmap/haskell",
+      "expected_ecosystem": "hackage",
+      "support_status": "roadmap",
+      "manifest_files": [],
+      "lockfiles": [
+        "cabal.project.freeze",
+        "stack.yaml.lock"
+      ]
+    },
+    {
+      "project": "roadmap/php",
+      "expected_ecosystem": "composer",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "composer.json"
+      ],
+      "lockfiles": [
+        "composer.lock"
+      ]
+    },
+    {
+      "project": "roadmap/r",
+      "expected_ecosystem": "cran",
+      "support_status": "roadmap",
+      "manifest_files": [],
+      "lockfiles": [
+        "renv.lock"
+      ]
+    },
+    {
+      "project": "roadmap/ruby",
+      "expected_ecosystem": "rubygems",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "Gemfile"
+      ],
+      "lockfiles": [
+        "Gemfile.lock"
+      ]
+    },
+    {
+      "project": "roadmap/swift-objectivec",
+      "expected_ecosystem": "swift-pm-cocoapods",
+      "support_status": "roadmap",
+      "manifest_files": [],
+      "lockfiles": [
+        "Package.resolved",
+        "Podfile.lock"
+      ]
+    },
+    {
+      "project": "test-cases/dev-dependencies",
+      "expected_ecosystem": "dev-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/direct-dependencies",
+      "expected_ecosystem": "direct-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/duplicate-dependencies",
+      "expected_ecosystem": "duplicate-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/edge-cases",
+      "expected_ecosystem": "edge-cases",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/git-dependencies",
+      "expected_ecosystem": "git-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/local-dependencies",
+      "expected_ecosystem": "local-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/malformed-manifests",
+      "expected_ecosystem": "malformed-manifests",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/optional-dependencies",
+      "expected_ecosystem": "optional-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/scoped-packages",
+      "expected_ecosystem": "scoped-packages",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/transitive-dependencies",
+      "expected_ecosystem": "transitive-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    },
+    {
+      "project": "test-cases/version-conflicts",
+      "expected_ecosystem": "version-conflicts",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "project": "fully-supported/c-cpp-native/cpp-project",
+  "ecosystem": "c-cpp-native",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "CMakeLists.txt"
+  ],
+  "lockfiles": [],
+  "source_files": [
+    "src/main.cpp",
+    "src/engine.cpp",
+    "src/engine.hpp"
+  ],
+  "components": [
+    {
+      "name": "OpenSSL",
+      "version": "latest",
+      "purl": "pkg:generic/OpenSSL@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "ZLIB",
+      "version": "latest",
+      "purl": "pkg:generic/ZLIB@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Zlib"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 0,
+    "required_dependencies": 2,
+    "optional_dependencies": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "xbom-test-circular-deps",
+  "version": "1.0.0",
+  "dependencies": {
+    "cycle-a": "1.0.0"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "project": "fully-supported/c-cpp-native/c-project",
+  "ecosystem": "c-cpp-native",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "Makefile"
+  ],
+  "lockfiles": [],
+  "source_files": [
+    "src/main.c",
+    "src/network.c",
+    "src/network.h"
+  ],
+  "components": [
+    {
+      "name": "libc.so.6",
+      "version": "latest",
+      "purl": "pkg:generic/libc.so.6@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "LGPL-2.1-or-later"
+    },
+    {
+      "name": "libcurl.so.4",
+      "version": "latest",
+      "purl": "pkg:generic/libcurl.so.4@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "curl"
+    },
+    {
+      "name": "libssl.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libssl.so.3@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "libcrypto.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libcrypto.so.3@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 4,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 0,
+    "required_dependencies": 4,
+    "optional_dependencies": 0
+  }
+}

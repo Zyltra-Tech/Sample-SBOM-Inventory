@@ -1,0 +1,176 @@
+{
+  "project": "fully-supported/javascript-typescript/yarn-classic-project",
+  "ecosystem": "npm",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "package.json"
+  ],
+  "lockfiles": [
+    "yarn.lock"
+  ],
+  "source_files": [
+    "src/index.ts",
+    "src/client.js"
+  ],
+  "components": [
+    {
+      "name": "axios",
+      "version": "1.6.2",
+      "purl": "pkg:npm/axios@1.6.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "chalk",
+      "version": "4.1.2",
+      "purl": "pkg:npm/chalk@4.1.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "dayjs",
+      "version": "1.11.10",
+      "purl": "pkg:npm/dayjs@1.11.10",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodash@4.17.21",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "@types/lodash",
+      "version": "4.14.202",
+      "purl": "pkg:npm/%40types/lodash@4.14.202",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "@types/node",
+      "version": "20.10.4",
+      "purl": "pkg:npm/%40types/node@20.10.4",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "typescript",
+      "version": "5.3.3",
+      "purl": "pkg:npm/typescript@5.3.3",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "ansi-styles",
+      "version": "4.3.0",
+      "purl": "pkg:npm/ansi-styles@4.3.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "asynckit",
+      "version": "0.4.0",
+      "purl": "pkg:npm/asynckit@0.4.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "color-convert",
+      "version": "2.0.1",
+      "purl": "pkg:npm/color-convert@2.0.1",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "color-name",
+      "version": "1.1.4",
+      "purl": "pkg:npm/color-name@1.1.4",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "combined-stream",
+      "version": "1.0.8",
+      "purl": "pkg:npm/combined-stream@1.0.8",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "delayed-stream",
+      "version": "1.0.0",
+      "purl": "pkg:npm/delayed-stream@1.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "follow-redirects",
+      "version": "1.15.3",
+      "purl": "pkg:npm/follow-redirects@1.15.3",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "form-data",
+      "version": "4.0.0",
+      "purl": "pkg:npm/form-data@4.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "mime-db",
+      "version": "1.52.0",
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "mime-types",
+      "version": "2.1.35",
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "proxy-from-env",
+      "version": "1.1.0",
+      "purl": "pkg:npm/proxy-from-env@1.1.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "supports-color",
+      "version": "7.2.0",
+      "purl": "pkg:npm/supports-color@7.2.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 19,
+    "direct_dependencies": 7,
+    "transitive_dependencies": 12,
+    "required_dependencies": 16,
+    "optional_dependencies": 3
+  }
+}

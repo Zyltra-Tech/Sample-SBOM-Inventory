@@ -1,0 +1,11 @@
+{
+  "name": "xbom-test-scoped-packages",
+  "version": "1.0.0",
+  "dependencies": {
+    "@octokit/rest": "20.0.2",
+    "@nestjs/common": "10.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.10.4"
+  }
+}

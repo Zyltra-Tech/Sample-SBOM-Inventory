@@ -1,0 +1,115 @@
+{
+  "project": "fully-supported/python/pip-project",
+  "ecosystem": "pypi",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "requirements.txt",
+    "requirements.in",
+    "constraints.txt",
+    "requirements-dev.txt"
+  ],
+  "lockfiles": [],
+  "source_files": [
+    "src/main.py",
+    "src/api_client.py",
+    "src/config.py",
+    "src/processor.py"
+  ],
+  "components": [
+    {
+      "name": "pandas",
+      "version": "2.1.4",
+      "purl": "pkg:pypi/pandas@2.1.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "numpy",
+      "version": "1.26.2",
+      "purl": "pkg:pypi/numpy@1.26.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "requests",
+      "version": "2.31.0",
+      "purl": "pkg:pypi/requests@2.31.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.8.2",
+      "purl": "pkg:pypi/python-dateutil@2.8.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "click",
+      "version": "8.1.7",
+      "purl": "pkg:pypi/click@8.1.7",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "pyyaml",
+      "version": "6.0.1",
+      "purl": "pkg:pypi/pyyaml@6.0.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "pytest",
+      "version": "7.4.3",
+      "purl": "pkg:pypi/pytest@7.4.3",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "pytest-cov",
+      "version": "4.1.0",
+      "purl": "pkg:pypi/pytest-cov@4.1.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "black",
+      "version": "23.12.0",
+      "purl": "pkg:pypi/black@23.12.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "mypy",
+      "version": "1.7.1",
+      "purl": "pkg:pypi/mypy@1.7.1",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "flake8",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/flake8@6.1.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 11,
+    "direct_dependencies": 11,
+    "transitive_dependencies": 0,
+    "required_dependencies": 6,
+    "optional_dependencies": 5
+  }
+}

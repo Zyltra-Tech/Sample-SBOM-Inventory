@@ -1,0 +1,30 @@
+{
+  "project": "fully-supported/ai-ml-models/keras",
+  "ecosystem": "ai-ml-models",
+  "support_status": "fully_supported",
+  "fixture_type": "structurally_valid",
+  "model_format": "Keras3",
+  "components": [
+    {
+      "name": "model.keras",
+      "version": "3.0.0",
+      "purl": "pkg:generic/model.keras@3.0.0",
+      "relationship": "model_asset",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "model.h5",
+      "version": "legacy-hdf5",
+      "purl": "pkg:generic/model.h5@latest",
+      "relationship": "model_asset",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 0
+  }
+}

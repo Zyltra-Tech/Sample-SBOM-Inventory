@@ -1,0 +1,88 @@
+{
+  "project": "fully-supported/java-maven/simple-app",
+  "ecosystem": "maven",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "pom.xml"
+  ],
+  "lockfiles": [],
+  "source_files": [
+    "src/main/java/com/xbom/samples/Application.java",
+    "src/main/java/com/xbom/samples/controller/UserController.java",
+    "src/main/java/com/xbom/samples/model/User.java",
+    "src/main/java/com/xbom/samples/repository/UserRepository.java"
+  ],
+  "components": [
+    {
+      "name": "org.springframework.boot:spring-boot-starter-parent",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-parent@3.2.1",
+      "relationship": "parent",
+      "scope": "import",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-starter-web",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-web@3.2.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-starter-data-jpa",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa@3.2.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.16.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.16.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "com.h2database:h2",
+      "version": "2.2.224",
+      "purl": "pkg:maven/com.h2database/h2@2.2.224",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "org.projectlombok:lombok",
+      "version": "1.18.30",
+      "purl": "pkg:maven/org.projectlombok/lombok@1.18.30",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "org.springframework.boot:spring-boot-starter-test",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-test@3.2.1",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.mockito:mockito-core",
+      "version": "5.8.0",
+      "purl": "pkg:maven/org.mockito/mockito-core@5.8.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 8,
+    "direct_dependencies": 7,
+    "transitive_dependencies": 0,
+    "required_dependencies": 4,
+    "optional_dependencies": 4
+  }
+}

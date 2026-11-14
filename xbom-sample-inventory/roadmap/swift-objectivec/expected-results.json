@@ -1,0 +1,44 @@
+{
+  "project": "roadmap/swift-objectivec",
+  "ecosystem": "swift-pm-cocoapods",
+  "support_status": "roadmap",
+  "manifest_files": [],
+  "lockfiles": [
+    "Package.resolved",
+    "Podfile.lock"
+  ],
+  "source_files": [
+    "Sources/main.swift"
+  ],
+  "components": [
+    {
+      "name": "alamofire",
+      "version": "5.8.1",
+      "purl": "pkg:swift/github.com/Alamofire/Alamofire@5.8.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "swiftyjson",
+      "version": "5.0.2",
+      "purl": "pkg:swift/github.com/SwiftyJSON/SwiftyJSON@5.0.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "SnapKit",
+      "version": "5.6.0",
+      "purl": "pkg:cocoapods/SnapKit@5.6.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "project": "fully-supported/ai-ml-models/gguf",
+  "ecosystem": "ai-ml-models",
+  "support_status": "fully_supported",
+  "fixture_type": "structurally_valid",
+  "model_format": "GGUFv3",
+  "architecture": "llama",
+  "components": [
+    {
+      "name": "model.gguf",
+      "version": "v3",
+      "purl": "pkg:generic/model.gguf@v3",
+      "relationship": "model_asset",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0
+  }
+}

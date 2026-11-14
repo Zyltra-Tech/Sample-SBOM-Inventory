@@ -1,0 +1,146 @@
+{
+  "project": "fully-supported/golang/sample-app",
+  "ecosystem": "golang",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "go.mod"
+  ],
+  "lockfiles": [
+    "go.sum"
+  ],
+  "source_files": [
+    "cmd/server/main.go",
+    "internal/cache/redis.go",
+    "internal/handler/users.go",
+    "internal/handler/users_test.go"
+  ],
+  "components": [
+    {
+      "name": "github.com/gin-gonic/gin",
+      "version": "v1.9.1",
+      "purl": "pkg:golang/github.com/gin-gonic/gin@v1.9.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/go-redis/redis/v8",
+      "version": "v8.11.5",
+      "purl": "pkg:golang/github.com/go-redis/redis/v8@v8.11.5",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "github.com/sirupsen/logrus",
+      "version": "v1.9.3",
+      "purl": "pkg:golang/github.com/sirupsen/logrus@v1.9.3",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/spf13/viper",
+      "version": "v1.18.2",
+      "purl": "pkg:golang/github.com/spf13/viper@v1.18.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/stretchr/testify",
+      "version": "v1.8.4",
+      "purl": "pkg:golang/github.com/stretchr/testify@v1.8.4",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "go.uber.org/zap",
+      "version": "v1.26.0",
+      "purl": "pkg:golang/go.uber.org/zap@v1.26.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/gin-contrib/sse",
+      "version": "v0.1.0",
+      "purl": "pkg:golang/github.com/gin-contrib/sse@v0.1.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/go-playground/validator/v10",
+      "version": "v10.16.0",
+      "purl": "pkg:golang/github.com/go-playground/validator/v10@v10.16.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/mattn/go-isatty",
+      "version": "v0.0.20",
+      "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.20",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/pelletier/go-toml/v2",
+      "version": "v2.1.1",
+      "purl": "pkg:golang/github.com/pelletier/go-toml/v2@v2.1.1",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github.com/ugorji/go/codec",
+      "version": "v1.2.12",
+      "purl": "pkg:golang/github.com/ugorji/go/codec@v1.2.12",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "go.uber.org/multierr",
+      "version": "v1.11.0",
+      "purl": "pkg:golang/go.uber.org/multierr@v1.11.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "golang.org/x/net",
+      "version": "v0.19.0",
+      "purl": "pkg:golang/golang.org/x/net@v0.19.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "golang.org/x/sys",
+      "version": "v0.15.0",
+      "purl": "pkg:golang/golang.org/x/sys@v0.15.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "google.golang.org/protobuf",
+      "version": "v1.32.0",
+      "purl": "pkg:golang/google.golang.org/protobuf@v1.32.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "summary": {
+    "total_components": 15,
+    "direct_dependencies": 6,
+    "transitive_dependencies": 9,
+    "required_dependencies": 14,
+    "optional_dependencies": 1
+  }
+}

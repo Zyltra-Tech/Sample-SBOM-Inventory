@@ -1,0 +1,80 @@
+{
+  "project": "fully-supported/javascript-typescript/yarn-berry-project",
+  "ecosystem": "npm",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "package.json",
+    ".yarnrc.yml"
+  ],
+  "lockfiles": [
+    "yarn.lock"
+  ],
+  "source_files": [
+    "src/index.ts"
+  ],
+  "components": [
+    {
+      "name": "commander",
+      "version": "11.1.0",
+      "purl": "pkg:npm/commander@11.1.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "semver",
+      "version": "7.5.4",
+      "purl": "pkg:npm/semver@7.5.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "ISC"
+    },
+    {
+      "name": "zod",
+      "version": "3.22.4",
+      "purl": "pkg:npm/zod@3.22.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "@types/semver",
+      "version": "7.5.6",
+      "purl": "pkg:npm/%40types/semver@7.5.6",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "prettier",
+      "version": "3.1.1",
+      "purl": "pkg:npm/prettier@3.1.1",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "lru-cache",
+      "version": "6.0.0",
+      "purl": "pkg:npm/lru-cache@6.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "ISC"
+    },
+    {
+      "name": "yallist",
+      "version": "4.0.0",
+      "purl": "pkg:npm/yallist@4.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "ISC"
+    }
+  ],
+  "summary": {
+    "total_components": 7,
+    "direct_dependencies": 5,
+    "transitive_dependencies": 2,
+    "required_dependencies": 5,
+    "optional_dependencies": 2
+  }
+}

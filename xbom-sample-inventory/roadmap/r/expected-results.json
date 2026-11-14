@@ -1,0 +1,43 @@
+{
+  "project": "roadmap/r",
+  "ecosystem": "cran",
+  "support_status": "roadmap",
+  "manifest_files": [],
+  "lockfiles": [
+    "renv.lock"
+  ],
+  "source_files": [
+    "analysis.R"
+  ],
+  "components": [
+    {
+      "name": "ggplot2",
+      "version": "3.4.4",
+      "purl": "pkg:cran/ggplot2@3.4.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "dplyr",
+      "version": "1.1.4",
+      "purl": "pkg:cran/dplyr@1.1.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "tibble",
+      "version": "3.2.1",
+      "purl": "pkg:cran/tibble@3.2.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0
+  }
+}

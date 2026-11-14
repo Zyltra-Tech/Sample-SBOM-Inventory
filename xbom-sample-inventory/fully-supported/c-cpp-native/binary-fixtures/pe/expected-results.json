@@ -1,0 +1,55 @@
+{
+  "project": "fully-supported/c-cpp-native/binary-fixtures/pe",
+  "ecosystem": "c-cpp-native",
+  "support_status": "fully_supported",
+  "manifest_files": [],
+  "lockfiles": [],
+  "source_files": [
+    "sample.dll"
+  ],
+  "binary_fixtures": [
+    {
+      "filename": "sample.dll",
+      "format": "PE32",
+      "architecture": "i386",
+      "imported_dlls": [
+        "KERNEL32.dll",
+        "USER32.dll",
+        "WS2_32.dll"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "name": "KERNEL32.dll",
+      "version": "latest",
+      "purl": "pkg:generic/KERNEL32.dll@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Proprietary"
+    },
+    {
+      "name": "USER32.dll",
+      "version": "latest",
+      "purl": "pkg:generic/USER32.dll@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Proprietary"
+    },
+    {
+      "name": "WS2_32.dll",
+      "version": "latest",
+      "purl": "pkg:generic/WS2_32.dll@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Proprietary"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0,
+    "required_dependencies": 3,
+    "optional_dependencies": 0
+  }
+}

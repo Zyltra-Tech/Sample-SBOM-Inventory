@@ -1,0 +1,78 @@
+{
+  "project": "roadmap/php",
+  "ecosystem": "composer",
+  "support_status": "roadmap",
+  "status_note": "ROADMAP / NOT CURRENTLY SUPPORTED. Parser scheduled for Phase 2.",
+  "manifest_files": [
+    "composer.json"
+  ],
+  "lockfiles": [
+    "composer.lock"
+  ],
+  "source_files": [
+    "src/index.php"
+  ],
+  "components": [
+    {
+      "name": "guzzlehttp/guzzle",
+      "version": "7.8.1",
+      "purl": "pkg:composer/guzzlehttp/guzzle@7.8.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "monolog/monolog",
+      "version": "3.5.0",
+      "purl": "pkg:composer/monolog/monolog@3.5.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "symfony/yaml",
+      "version": "6.4.0",
+      "purl": "pkg:composer/symfony/yaml@6.4.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "phpunit/phpunit",
+      "version": "10.5.2",
+      "purl": "pkg:composer/phpunit/phpunit@10.5.2",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "guzzlehttp/promises",
+      "version": "2.0.2",
+      "purl": "pkg:composer/guzzlehttp/promises@2.0.2",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "guzzlehttp/psr7",
+      "version": "2.6.2",
+      "purl": "pkg:composer/guzzlehttp/psr7@2.6.2",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "psr/log",
+      "version": "3.0.0",
+      "purl": "pkg:composer/psr/log@3.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 7,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 3
+  }
+}

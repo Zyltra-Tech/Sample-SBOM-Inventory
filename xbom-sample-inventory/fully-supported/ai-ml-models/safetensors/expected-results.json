@@ -1,0 +1,23 @@
+{
+  "project": "fully-supported/ai-ml-models/safetensors",
+  "ecosystem": "ai-ml-models",
+  "support_status": "fully_supported",
+  "fixture_type": "structurally_valid",
+  "model_format": "SafeTensors",
+  "architecture": "bert",
+  "components": [
+    {
+      "name": "model.safetensors",
+      "version": "1.0",
+      "purl": "pkg:generic/model.safetensors@1.0",
+      "relationship": "model_asset",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project": "fully-supported/containers-iac/docker/single-stage",
+  "ecosystem": "docker",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "Dockerfile"
+  ],
+  "lockfiles": [],
+  "source_files": [
+    "app.sh"
+  ],
+  "components": [
+    {
+      "name": "alpine",
+      "version": "3.19.1",
+      "purl": "pkg:docker/alpine@3.19.1",
+      "relationship": "base_image",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0,
+    "required_dependencies": 1,
+    "optional_dependencies": 0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "project": "roadmap/haskell",
+  "ecosystem": "hackage",
+  "support_status": "roadmap",
+  "manifest_files": [],
+  "lockfiles": [
+    "cabal.project.freeze",
+    "stack.yaml.lock"
+  ],
+  "source_files": [
+    "app/Main.hs"
+  ],
+  "components": [
+    {
+      "name": "aeson",
+      "version": "2.2.1.0",
+      "purl": "pkg:hackage/aeson@2.2.1.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "text",
+      "version": "2.0.2",
+      "purl": "pkg:hackage/text@2.0.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "bytestring",
+      "version": "0.11.5.2",
+      "purl": "pkg:hackage/bytestring@0.11.5.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0
+  }
+}

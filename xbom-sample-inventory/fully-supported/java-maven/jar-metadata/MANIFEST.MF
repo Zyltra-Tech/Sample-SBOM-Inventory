@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Created-By: Maven Jar Plugin 3.3.0
+Build-Jdk-Spec: 17
+Bundle-SymbolicName: com.xbom.sample.library
+Bundle-Version: 1.5.0
+Implementation-Title: XBOM Sample Archive Library
+Implementation-Version: 1.5.0
+Implementation-Vendor: XBOM Systems

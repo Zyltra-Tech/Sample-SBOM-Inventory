@@ -1,0 +1,62 @@
+{
+  "project": "roadmap/ruby",
+  "ecosystem": "rubygems",
+  "support_status": "roadmap",
+  "status_note": "ROADMAP / NOT CURRENTLY SUPPORTED. Parser scheduled for Phase 2.",
+  "manifest_files": [
+    "Gemfile"
+  ],
+  "lockfiles": [
+    "Gemfile.lock"
+  ],
+  "source_files": [
+    "lib/app.rb"
+  ],
+  "components": [
+    {
+      "name": "rails",
+      "version": "7.1.2",
+      "purl": "pkg:gem/rails@7.1.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "pg",
+      "version": "1.5.4",
+      "purl": "pkg:gem/pg@1.5.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "puma",
+      "version": "6.4.0",
+      "purl": "pkg:gem/puma@6.4.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "jwt",
+      "version": "2.7.1",
+      "purl": "pkg:gem/jwt@2.7.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "rspec-rails",
+      "version": "6.1.0",
+      "purl": "pkg:gem/rspec-rails@6.1.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 5,
+    "direct_dependencies": 5,
+    "transitive_dependencies": 0
+  }
+}

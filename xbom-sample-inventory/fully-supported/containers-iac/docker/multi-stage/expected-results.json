@@ -1,0 +1,35 @@
+{
+  "project": "fully-supported/containers-iac/docker/multi-stage",
+  "ecosystem": "docker",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "Dockerfile"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "golang",
+      "version": "1.22-alpine",
+      "purl": "pkg:docker/golang@1.22-alpine",
+      "relationship": "build_stage",
+      "scope": "optional",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "gcr.io/distroless/static-debian12",
+      "version": "nonroot",
+      "purl": "pkg:docker/gcr.io/distroless/static-debian12@nonroot",
+      "relationship": "runtime_stage",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 0,
+    "required_dependencies": 1,
+    "optional_dependencies": 1
+  }
+}

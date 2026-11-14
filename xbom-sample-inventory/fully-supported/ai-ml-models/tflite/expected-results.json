@@ -1,0 +1,23 @@
+{
+  "project": "fully-supported/ai-ml-models/tflite",
+  "ecosystem": "ai-ml-models",
+  "support_status": "fully_supported",
+  "fixture_type": "structurally_valid",
+  "model_format": "TensorFlow-Lite",
+  "magic_header": "TFL3",
+  "components": [
+    {
+      "name": "model.tflite",
+      "version": "3",
+      "purl": "pkg:generic/model.tflite@3",
+      "relationship": "model_asset",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0
+  }
+}

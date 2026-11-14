@@ -1,0 +1,20 @@
+# Constraints file for the XBOM sample data processing application.
+# These constraints restrict version ranges during resolution but do not
+# introduce new dependencies.
+#
+# Usage: pip install -r requirements.txt -c constraints.txt
+
+# Ensure numpy stays within the 1.26.x series for ABI compatibility
+numpy>=1.26.0,<1.27.0
+
+# Pin urllib3 to avoid breaking changes in major versions
+urllib3>=1.26.0,<3.0.0
+
+# Restrict certifi to known-good versions
+certifi>=2023.7.22
+
+# Ensure six stays compatible (transitive via python-dateutil)
+six>=1.16.0,<2.0.0
+
+# Pin charset-normalizer for requests compatibility
+charset-normalizer>=3.0.0,<4.0.0

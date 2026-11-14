@@ -1,0 +1,88 @@
+{
+  "project": "fully-supported/java-maven/parent-pom-app",
+  "ecosystem": "maven",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "pom.xml",
+    "core/pom.xml",
+    "api/pom.xml"
+  ],
+  "lockfiles": [],
+  "source_files": [
+    "core/src/main/java/com/xbom/samples/core/CoreService.java",
+    "api/src/main/java/com/xbom/samples/api/ApiApplication.java"
+  ],
+  "components": [
+    {
+      "name": "com.xbom.samples.multimodule:parent-pom-app",
+      "version": "2.0.0",
+      "purl": "pkg:maven/com.xbom.samples.multimodule/parent-pom-app@2.0.0",
+      "relationship": "root",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "com.xbom.samples.multimodule:core",
+      "version": "2.0.0",
+      "purl": "pkg:maven/com.xbom.samples.multimodule/core@2.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "com.xbom.samples.multimodule:api",
+      "version": "2.0.0",
+      "purl": "pkg:maven/com.xbom.samples.multimodule/api@2.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.9",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.9",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "com.google.guava:guava",
+      "version": "33.0.0-jre",
+      "purl": "pkg:maven/com.google.guava/guava@33.0.0-jre",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.apache.commons:commons-lang3",
+      "version": "3.14.0",
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.14.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "com.google.code.gson:gson",
+      "version": "2.10.1",
+      "purl": "pkg:maven/com.google.code.gson/gson@2.10.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.junit.jupiter:junit-jupiter",
+      "version": "5.10.1",
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter@5.10.1",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 8,
+    "direct_dependencies": 7,
+    "transitive_dependencies": 0,
+    "required_dependencies": 7,
+    "optional_dependencies": 1
+  }
+}
