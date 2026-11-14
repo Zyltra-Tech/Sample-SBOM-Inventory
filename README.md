@@ -1,6 +1,6 @@
 # XBOM Sample Inventory – Enterprise SBOM Engine Regression Dataset
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](xbom-sample-inventory/LICENSE)
 [![Validation](https://img.shields.io/badge/Inventory-Validated-brightgreen.svg)](#quick-start)
 
 A **permanent regression-testing dataset** for the [XBOM SBOM Engine](https://github.com/cybertix/xbom).
@@ -36,7 +36,7 @@ This repository provides:
 | **Broad ecosystem coverage** | 8 fully-supported ecosystems today, 9 more on the roadmap. |
 | **Edge-case coverage** | Dedicated `test-cases/` directory with monorepos, workspaces, pinned-vs-floating versions, optional/peer deps, and more. |
 | **CI/CD integration** | Validation scripts exit non-zero on drift, so they plug straight into GitHub Actions or any CI pipeline. |
-| **Living documentation** | `INVENTORY_MATRIX.md` catalogues every sample; `TESTING_GUIDE.md` explains how to run and extend the suite. |
+| **Living documentation** | [`INVENTORY_MATRIX.md`](xbom-sample-inventory/INVENTORY_MATRIX.md) catalogues every sample; [`TESTING_GUIDE.md`](xbom-sample-inventory/TESTING_GUIDE.md) explains how to run and extend the suite. |
 
 ---
 
@@ -156,8 +156,8 @@ Sample projects exist in the `roadmap/` directory but are marked **UNSUPPORTED**
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/cybertix/xbom-sample-inventory.git
-cd xbom-sample-inventory
+git clone https://github.com/Zyltra-Tech/Sample-SBOM-Inventory.git
+cd Sample-SBOM-Inventory
 ```
 
 ### 2. Validate the inventory structure
@@ -165,7 +165,7 @@ cd xbom-sample-inventory
 This checks that every sample project has the required manifest files, source files, and `expected-results.json`:
 
 ```bash
-python scripts/validate-inventory.py
+python xbom-sample-inventory/scripts/validate-inventory.py
 ```
 
 Expected output:
@@ -174,20 +174,19 @@ Expected output:
 [PASS]  fully-supported/javascript-typescript/npm-project/
 [PASS]  fully-supported/javascript-typescript/yarn-classic-project/
 ...
-✅  All 19 fully-supported samples validated.
-⚠️   9 roadmap samples present (not validated against scanner).
+All 50 projects validated.
 ```
 
 ### 3. Run engine tests against the XBOM scanner
 
 ```bash
 # Run against a configured engine binary
-python scripts/run-engine-tests.py \
+python xbom-sample-inventory/scripts/run-engine-tests.py \
   --engine-path /path/to/xbom \
   --format cyclonedx
 
 # Or run in mock simulation mode to test the validation harness
-python scripts/run-engine-tests.py --mock
+python xbom-sample-inventory/scripts/run-engine-tests.py --mock
 ```
 
 This will:
@@ -197,7 +196,7 @@ This will:
 3. Compare detected components against each project's `expected-results.json`.
 4. Print a summary and exit non-zero if any fully-supported sample fails.
 
-See [TESTING_GUIDE.md](TESTING_GUIDE.md) for detailed instructions, CI/CD integration, and troubleshooting.
+See [TESTING_GUIDE.md](xbom-sample-inventory/TESTING_GUIDE.md) for detailed instructions, CI/CD integration, and troubleshooting.
 
 ---
 
@@ -253,11 +252,11 @@ We welcome contributions! Here's how to add a new ecosystem or test case:
    }
    ```
 
-4. **Update `INVENTORY_MATRIX.md`** with the new project row.
+4. **Update [`INVENTORY_MATRIX.md`](xbom-sample-inventory/INVENTORY_MATRIX.md)** with the new project row.
 
 5. **Run validation** to ensure everything is wired up:
    ```bash
-   python scripts/validate-inventory.py
+   python xbom-sample-inventory/scripts/validate-inventory.py
    ```
 
 6. **Open a pull request** with a clear description of the ecosystem and versions used.
@@ -274,7 +273,7 @@ We welcome contributions! Here's how to add a new ecosystem or test case:
 
 ## License
 
-This project is licensed under the **Apache License 2.0** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **Apache License 2.0** — see the [LICENSE](xbom-sample-inventory/LICENSE) file for details.
 
 ```
 Copyright 2024 Cybertix
