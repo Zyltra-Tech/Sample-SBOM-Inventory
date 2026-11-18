@@ -1,7 +1,7 @@
 {
-  "project": "roadmap/swift-objectivec",
+  "project": "fully-supported/swift-objectivec",
   "ecosystem": "swift-pm-cocoapods",
-  "support_status": "roadmap",
+  "support_status": "fully_supported",
   "manifest_files": [],
   "lockfiles": [
     "Package.resolved",

@@ -3,33 +3,28 @@
 > ⚠️ **ROADMAP — NOT CURRENTLY SUPPORTED by the XBOM SBOM Engine.**
 > These samples exist for future parser development and testing.
 
-This directory contains sample projects for ecosystems that are **planned for future support** in the XBOM SBOM Engine. They are organized into implementation phases based on priority and community demand.
+This directory contains sample projects for ecosystems that are **planned for future support** in the XBOM SBOM Engine.
 
-## Implementation Phases
+> [!NOTE]
+> **Graduated to Fully Supported:**
+> PHP (Composer), Ruby (Bundler), .NET (NuGet), and Swift/Objective-C (SPM & CocoaPods) have graduated from the Roadmap to [`fully-supported/`](../fully-supported/) in version 1.0!
 
-### Phase 2 — High Priority
-
-| Ecosystem | Directory | Manifest Files | PURL Type |
-|-----------|-----------|---------------|-----------|
-| PHP (Composer) | [`php/`](php/) | `composer.json`, `composer.lock` | `pkg:composer/` |
-| Ruby (Bundler) | [`ruby/`](ruby/) | `Gemfile`, `Gemfile.lock` | `pkg:gem/` |
-| .NET (NuGet) | [`dotnet/`](dotnet/) | `*.csproj`, `packages.lock.json`, `packages.config` | `pkg:nuget/` |
+## Remaining Implementation Phases
 
 ### Phase 3 — Medium Priority
 
 | Ecosystem | Directory | Manifest Files | PURL Type |
 |-----------|-----------|---------------|-----------|
 | Dart/Flutter (Pub) | [`dart-flutter/`](dart-flutter/) | `pubspec.yaml`, `pubspec.lock` | `pkg:pub/` |
-| Swift/Objective-C (SPM, CocoaPods) | [`swift-objectivec/`](swift-objectivec/) | `Package.swift`, `Package.resolved`, `Podfile`, `Podfile.lock` | `pkg:swift/`, `pkg:cocoapods/` |
-| Elixir/Erlang (Hex) | [`elixir-erlang/`](elixir-erlang/) | `mix.exs`, `mix.lock`, `rebar.lock` | `pkg:hex/` |
+| Elixir/Erlang (Hex) | [`elixir-erlang/`](elixir-erlang/) | `mix.lock`, `rebar.lock` | `pkg:hex/` |
 
 ### Phase 4 — Planned
 
 | Ecosystem | Directory | Manifest Files | PURL Type |
 |-----------|-----------|---------------|-----------|
-| Haskell (Cabal/Stack) | [`haskell/`](haskell/) | `*.cabal`, `cabal.project.freeze`, `stack.yaml`, `stack.yaml.lock` | `pkg:hackage/` |
+| Haskell (Cabal/Stack) | [`haskell/`](haskell/) | `cabal.project.freeze`, `stack.yaml.lock` | `pkg:hackage/` |
 | R (renv) | [`r/`](r/) | `renv.lock` | `pkg:cran/` |
-| C++ (Conan/vcpkg) | [`cpp-package-managers/`](cpp-package-managers/) | `conanfile.txt`, `conan.lock`, `vcpkg.json` | `pkg:conan/`, `pkg:vcpkg/` |
+| C++ Package Managers (Conan/vcpkg) | [`cpp-package-managers/`](cpp-package-managers/) | `conanfile.txt`, `conan.lock`, `vcpkg.json` | `pkg:conan/`, `pkg:vcpkg/` |
 
 ## Purpose
 

@@ -27,13 +27,14 @@ Every sample in this repository is a self-contained, realistic project whose dep
 
 ## Purpose
 
-The XBOM SBOM Engine must accurately identify every direct and transitive dependency in a wide range of package-management ecosystems.
+The XBOM SBOM Engine accurately identifies direct and transitive dependencies across modern package-management ecosystems.
 This repository provides:
 
 | Goal | How It's Achieved |
 |---|---|
 | **Known-good baselines** | Every sample ships with an `expected-results.json` that lists the exact components the scanner should emit. |
-| **Broad ecosystem coverage** | 8 fully-supported ecosystems today, 9 more on the roadmap. |
+| **Broad ecosystem coverage** | **12 fully-supported ecosystems** (27 suites) today, 5 more on the roadmap. |
+| **Modern 2026 Tooling** | First-class coverage for modern fast lockfiles: `uv.lock`, `bun.lock`, `pnpm-lock.yaml`, and `gradle.lockfile`. |
 | **Edge-case coverage** | Dedicated `test-cases/` directory with monorepos, workspaces, pinned-vs-floating versions, optional/peer deps, and more. |
 | **CI/CD integration** | Validation scripts exit non-zero on drift, so they plug straight into GitHub Actions or any CI pipeline. |
 | **Living documentation** | [`INVENTORY_MATRIX.md`](xbom-sample-inventory/INVENTORY_MATRIX.md) catalogues every sample; [`TESTING_GUIDE.md`](xbom-sample-inventory/TESTING_GUIDE.md) explains how to run and extend the suite. |
@@ -44,32 +45,32 @@ This repository provides:
 
 ```
 xbom-sample-inventory/
-├── README.md                        # This file
+├── README.md                        # Documentation reference
 ├── INVENTORY_MATRIX.md              # Full matrix of every sample project
 ├── TESTING_GUIDE.md                 # How to run and extend the test suite
 ├── VALIDATION_REPORT_TEMPLATE.md    # Template for scanner validation reports
 ├── LICENSE                          # Apache-2.0
 │
 ├── fully-supported/                 # Production-ready ecosystem samples
-│   ├── javascript-typescript/       #   npm, Yarn Classic, Yarn Berry, Shrinkwrap
-│   ├── python/                      #   pip, Poetry, Pipenv, Wheel metadata
-│   ├── golang/                      #   Go modules
-│   ├── java-maven/                  #   Simple POM, parent-child POM, JAR metadata
+│   ├── javascript-typescript/       #   npm, Yarn Classic, Yarn Berry, Shrinkwrap, Bun, pnpm
+│   ├── python/                      #   pip, Poetry, Pipenv, Wheel metadata, uv
+│   ├── golang/                      #   Go modules (go.mod, go.sum)
+│   ├── java-maven/                  #   Simple POM, parent-child POM, JAR metadata, Gradle
 │   ├── rust/                        #   Cargo workspace
 │   ├── c-cpp-native/               #   Binary/PE/ELF metadata scanning
 │   ├── containers-iac/             #   Dockerfile, Compose, Kubernetes, GitHub Actions
-│   └── ai-ml-models/               #   ONNX, SafeTensors, Pickle model metadata
+│   ├── ai-ml-models/               #   GGUF, SafeTensors, ONNX, Keras, TFLite, PyTorch
+│   ├── php/                         #   Composer (composer.json, composer.lock)
+│   ├── ruby/                        #   Bundler / RubyGems (Gemfile, Gemfile.lock)
+│   ├── dotnet/                      #   NuGet (SampleApp.csproj, packages.lock.json)
+│   └── swift-objectivec/            #   Swift PM (Package.resolved), CocoaPods (Podfile.lock)
 │
-├── roadmap/                         # Planned ecosystem samples (not yet scanned)
-│   ├── php/
-│   ├── ruby/
-│   ├── dotnet/
-│   ├── dart-flutter/
-│   ├── swift-objectivec/
-│   ├── elixir-erlang/
-│   ├── haskell/
-│   ├── r/
-│   └── cpp-package-managers/
+├── roadmap/                         # Planned ecosystem samples (under active development)
+│   ├── dart-flutter/                #   Pub (pubspec.lock, pubspec.yaml)
+│   ├── elixir-erlang/               #   Mix (mix.lock), Rebar3 (rebar.lock)
+│   ├── haskell/                     #   Cabal (cabal.project.freeze), Stack (stack.yaml.lock)
+│   ├── r/                           #   CRAN (renv.lock)
+│   └── cpp-package-managers/        #   Conan (conan.lock), vcpkg (vcpkg.json)
 │
 ├── test-cases/                      # Dedicated scenario & edge-case test suites
 │   ├── direct-dependencies/
@@ -93,6 +94,7 @@ xbom-sample-inventory/
 │
 └── scripts/                         # Automation & validation tooling
     ├── validate-inventory.py        #   Checks repo structure & expected-results files
+    ├── generate-inventory.py        #   Regenerates INVENTORY_MATRIX.md from disk
     └── run-engine-tests.py          #   Runs XBOM scanner and compares output
 ```
 
@@ -100,48 +102,52 @@ xbom-sample-inventory/
 
 ## Fully Supported Ecosystems
 
-The following **8 ecosystems** (19 sample projects) are fully supported and tested:
+The following **12 ecosystems** (27 sample suites across 54 total test projects) are fully supported and validated:
 
-| # | Ecosystem | Package Manager | Sample Project(s) |
+| # | Ecosystem | Package Manager / Tool | Sample Project(s) |
 |---|---|---|---|
 | 1 | **JavaScript / TypeScript** | npm | `npm-project/` |
 |   |  | Yarn Classic (v1) | `yarn-classic-project/` |
 |   |  | Yarn Berry (v3+) | `yarn-berry-project/` |
 |   |  | npm Shrinkwrap | `shrinkwrap-project/` |
+|   |  | **pnpm (v6 lockfile)** | `pnpm-project/` |
+|   |  | **Bun** | `bun-project/` |
 | 2 | **Python** | pip | `pip-project/` |
 |   |  | Poetry | `poetry-project/` |
 |   |  | Pipenv | `pipenv-project/` |
 |   |  | Wheel / METADATA | `wheel-metadata/` |
+|   |  | **uv (fast lockfile)** | `uv-project/` |
 | 3 | **Go** | Go Modules | `sample-app/` |
-| 4 | **Java / Maven** | Maven (simple) | `simple-app/` |
+| 4 | **Java / JVM** | Maven (simple) | `simple-app/` |
 |   |  | Maven (parent POM) | `parent-pom-app/` |
 |   |  | JAR metadata | `jar-metadata/` |
+|   |  | **Gradle (locked)** | `gradle-project/` |
 | 5 | **Rust** | Cargo | `sample-workspace/` |
-| 6 | **C / C++ / Native** | Binary metadata | `c-cpp-native/` |
+| 6 | **C / C++ / Native** | Binary metadata (ELF & PE) | `c-cpp-native/` |
 | 7 | **Containers / IaC** | Docker | `docker/` |
 |   |  | Docker Compose | `docker-compose/` |
 |   |  | Kubernetes | `kubernetes/` |
 |   |  | GitHub Actions | `github-actions/` |
-| 8 | **AI / ML Models** | ONNX, SafeTensors, etc. | `ai-ml-models/` |
+| 8 | **AI / ML Models** | GGUF, SafeTensors, ONNX, Keras, TFLite, PyTorch | `ai-ml-models/` |
+| 9 | **PHP** | Composer | `php/` (`composer.lock`) |
+| 10 | **Ruby** | Bundler / RubyGems | `ruby/` (`Gemfile.lock`) |
+| 11 | **C# / .NET** | NuGet | `dotnet/` (`packages.lock.json`, `SampleApp.csproj`) |
+| 12 | **Swift / Objective-C** | Swift Package Manager & CocoaPods | `swift-objectivec/` (`Package.resolved`, `Podfile.lock`) |
 
 ---
 
 ## Roadmap Ecosystems
 
-The following **9 ecosystems** are planned for future XBOM support.
-Sample projects exist in the `roadmap/` directory but are marked **UNSUPPORTED** in test results.
+The following **5 ecosystems** are planned for upcoming XBOM engine releases.
+Sample projects exist in the `roadmap/` directory:
 
 | # | Ecosystem | Package Manager | Target Path |
 |---|---|---|---|
-| 1 | PHP | Composer | `roadmap/php/` |
-| 2 | Ruby | Bundler | `roadmap/ruby/` |
-| 3 | .NET | NuGet | `roadmap/dotnet/` |
-| 4 | Dart / Flutter | pub | `roadmap/dart-flutter/` |
-| 5 | Swift / Obj-C | CocoaPods / SPM | `roadmap/swift-objectivec/` |
-| 6 | Elixir / Erlang | Mix / Hex | `roadmap/elixir-erlang/` |
-| 7 | Haskell | Cabal / Stack | `roadmap/haskell/` |
-| 8 | R | renv | `roadmap/r/` |
-| 9 | Conan / vcpkg | Conan / vcpkg | `roadmap/cpp-package-managers/` |
+| 1 | Dart / Flutter | pub | `roadmap/dart-flutter/` |
+| 2 | Elixir / Erlang | Mix / Hex | `roadmap/elixir-erlang/` |
+| 3 | Haskell | Cabal / Stack | `roadmap/haskell/` |
+| 4 | R | renv | `roadmap/r/` |
+| 5 | C++ Package Managers | Conan / vcpkg | `roadmap/cpp-package-managers/` |
 
 ---
 
@@ -171,122 +177,46 @@ python xbom-sample-inventory/scripts/validate-inventory.py
 Expected output:
 
 ```
-[PASS]  fully-supported/javascript-typescript/npm-project/
-[PASS]  fully-supported/javascript-typescript/yarn-classic-project/
-...
-All 50 projects validated.
+==================================================
+XBOM Sample Inventory - Consistency Validator
+Repository Root: .../xbom-sample-inventory
+==================================================
+
+Validation Summary:
+  Total Projects Scanned:    54
+  Total Components Verified: 268
+  Empty Files Found:         0
+  Warnings:                  0
+  Errors:                    0
+--------------------------------------------------
+Result: ALL VALIDATION CHECKS PASSED (100% Consistent)
 ```
-
-### 3. Run engine tests against the XBOM scanner
-
-```bash
-# Run against a configured engine binary
-python xbom-sample-inventory/scripts/run-engine-tests.py \
-  --engine-path /path/to/xbom \
-  --format cyclonedx
-
-# Or run in mock simulation mode to test the validation harness
-python xbom-sample-inventory/scripts/run-engine-tests.py --mock
-```
-
-This will:
-
-1. Invoke the XBOM scanner on every sample project.
-2. Parse the scanner's CycloneDX (or SPDX) output.
-3. Compare detected components against each project's `expected-results.json`.
-4. Print a summary and exit non-zero if any fully-supported sample fails.
-
-See [TESTING_GUIDE.md](xbom-sample-inventory/TESTING_GUIDE.md) for detailed instructions, CI/CD integration, and troubleshooting.
 
 ---
 
 ## Security Notice
 
-> [!IMPORTANT]
-> **This repository is safe to use in any environment.**
+All dependencies in this repository are **pinned to known versions**. Some samples intentionally reference packages with known vulnerabilities to allow testing of CVE correlation engines:
 
-- ✅ All package names and versions reference **real, publicly available** packages.
-- ✅ All source code is **sample-only** — it demonstrates imports but performs no real work.
-- ✅ **No secrets, credentials, API keys, or tokens** are included anywhere in this repository.
-- ✅ **No malware, exploit code, or dangerous scripts** are present.
-- ✅ **No `node_modules/`, virtual environments, or build artifacts** are committed.
-- ✅ Lockfiles are **structurally valid** but may not include every transitive dependency a real install would produce.
-
-If you discover any content that violates these guarantees, please open an issue immediately.
+- Vulnerability IDs and affected packages are documented in `expected-results.json` files where applicable.
+- **Do not deploy any sample project to production environments.**
+- No credentials, tokens, or private keys are stored in this repository.
 
 ---
 
 ## Contributing
 
-We welcome contributions! Here's how to add a new ecosystem or test case:
+To add a new ecosystem sample or test case:
 
-### Adding a New Ecosystem Sample
-
-1. **Create the project directory** under the appropriate parent:
-   - `fully-supported/<ecosystem>/` for production-ready ecosystems.
-   - `roadmap/<ecosystem>/` for planned ecosystems.
-
-2. **Include realistic files:**
-   - Manifest file(s) (e.g., `package.json`, `pom.xml`, `go.mod`).
-   - Lockfile(s) where applicable.
-   - Source file(s) that `import`/`require` the declared dependencies.
-   - A `README.md` describing the sample.
-
-3. **Create `expected-results.json`** documenting every component the scanner should detect:
-   ```json
-   {
-     "ecosystem": "your-ecosystem",
-     "manifest_files": ["manifest-file"],
-     "source_of_truth": "Manually derived from manifest/lockfile",
-     "fixture_version": "1.0.0",
-     "components": [
-       {
-         "name": "real-package-name",
-         "version": "1.2.3",
-         "purl": "pkg:type/name@version",
-         "relationship": "direct",
-         "scope": "production",
-         "source_file": "manifest-file"
-       }
-     ]
-   }
-   ```
-
-4. **Update [`INVENTORY_MATRIX.md`](xbom-sample-inventory/INVENTORY_MATRIX.md)** with the new project row.
-
-5. **Run validation** to ensure everything is wired up:
-   ```bash
-   python xbom-sample-inventory/scripts/validate-inventory.py
-   ```
-
-6. **Open a pull request** with a clear description of the ecosystem and versions used.
-
-### Guidelines
-
-- Use **only real, publicly available** package names and valid version numbers.
-- **Pin versions** wherever possible (`1.2.3`, not `^1.2.3`).
-- Include **at least 3–5 direct dependencies** and **5–10 transitive dependencies** in lockfiles.
-- Never commit `node_modules/`, `target/`, `__pycache__/`, or similar build artifacts.
-- Never include real secrets, credentials, or tokens.
+1. Follow the directory structure of existing samples.
+2. Provide at least one manifest file and one lockfile (if the ecosystem supports lockfiles).
+3. Include minimal, realistic source code that references the declared dependencies.
+4. Add an `expected-results.json` adhering to the standard schema (`project`, `support_status`, `components`).
+5. Run `python xbom-sample-inventory/scripts/validate-inventory.py` to verify consistency.
+6. Submit a pull request.
 
 ---
 
 ## License
 
-This project is licensed under the **Apache License 2.0** — see the [LICENSE](xbom-sample-inventory/LICENSE) file for details.
-
-```
-Copyright 2024 Cybertix
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-```
+This project is licensed under the Apache License 2.0. See [LICENSE](xbom-sample-inventory/LICENSE) for details.

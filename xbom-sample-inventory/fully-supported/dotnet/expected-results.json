@@ -1,8 +1,7 @@
 {
-  "project": "roadmap/dotnet",
+  "project": "fully-supported/dotnet",
   "ecosystem": "nuget",
-  "support_status": "roadmap",
-  "status_note": "ROADMAP / NOT CURRENTLY SUPPORTED. Parser scheduled for Phase 2.",
+  "support_status": "fully_supported",
   "manifest_files": [
     "SampleApp.csproj",
     "packages.config"

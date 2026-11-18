@@ -1,0 +1,45 @@
+{
+  "project": "fully-supported/java-maven/gradle-project",
+  "ecosystem": "maven",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "build.gradle"
+  ],
+  "lockfiles": [
+    "gradle.lockfile"
+  ],
+  "source_files": [
+    "src/main/java/com/xbom/gradle/GradleApp.java"
+  ],
+  "components": [
+    {
+      "name": "com.google.guava:guava",
+      "version": "33.0.0-jre",
+      "purl": "pkg:maven/com.google.guava/guava@33.0.0-jre",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.9",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.9",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "org.junit.jupiter:junit-jupiter",
+      "version": "5.10.1",
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter@5.10.1",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0
+  }
+}

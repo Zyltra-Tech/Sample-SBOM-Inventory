@@ -1,0 +1,37 @@
+{
+  "project": "fully-supported/javascript-typescript/pnpm-project",
+  "ecosystem": "npm",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "package.json"
+  ],
+  "lockfiles": [
+    "pnpm-lock.yaml"
+  ],
+  "source_files": [
+    "src/index.ts"
+  ],
+  "components": [
+    {
+      "name": "fastify",
+      "version": "4.24.3",
+      "purl": "pkg:npm/fastify@4.24.3",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "zod",
+      "version": "3.22.4",
+      "purl": "pkg:npm/zod@3.22.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 0
+  }
+}

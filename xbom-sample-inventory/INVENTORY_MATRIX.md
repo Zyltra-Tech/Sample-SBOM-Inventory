@@ -3,10 +3,10 @@
 > A comprehensive catalogue of every sample project and test fixture in this repository.
 > Use this document as the single source of truth for XBOM SBOM Engine regression testing.
 
-**Last updated:** 2026-11-14  
+**Last updated:** 2026-11-18  
 **Dataset Version:** 2.0.0  
-**Total Cataloged Projects:** 50  
-**Total Documented Components:** 258
+**Total Cataloged Projects:** 54  
+**Total Documented Components:** 268
 
 ---
 
@@ -41,19 +41,27 @@ These 8 ecosystems are production-ready. Every sample project is expected to pas
 | `fully-supported/containers-iac/docker/single-stage` | docker | `Dockerfile` | — | 1 | 0 | 1 | **PASS (Supported)** |
 | `fully-supported/containers-iac/github-actions` | github-actions | `.github/workflows/ci.yml`, `.github/workflows/security.yml` | — | 6 | 0 | 6 | **PASS (Supported)** |
 | `fully-supported/containers-iac/kubernetes` | kubernetes | `deployment.yaml`, `service.yaml` | — | 2 | 0 | 2 | **PASS (Supported)** |
+| `fully-supported/dotnet` | nuget | `SampleApp.csproj`, `packages.config` | `packages.lock.json` | 4 | 1 | 5 | **PASS (Supported)** |
 | `fully-supported/golang/sample-app` | golang | `go.mod` | `go.sum` | 6 | 9 | 15 | **PASS (Supported)** |
+| `fully-supported/java-maven/gradle-project` | maven | `build.gradle` | `gradle.lockfile` | 3 | 0 | 3 | **PASS (Supported)** |
 | `fully-supported/java-maven/jar-metadata` | maven | `MANIFEST.MF`, `pom.properties`, `sample-library-1.5.0.jar` | — | 1 | 0 | 1 | **PASS (Supported)** |
 | `fully-supported/java-maven/parent-pom-app` | maven | `pom.xml`, `core/pom.xml`, `api/pom.xml` | — | 8 | 0 | 8 | **PASS (Supported)** |
 | `fully-supported/java-maven/simple-app` | maven | `pom.xml` | — | 7 | 0 | 8 | **PASS (Supported)** |
+| `fully-supported/javascript-typescript/bun-project` | npm | `package.json` | `bun.lock` | 2 | 0 | 2 | **PASS (Supported)** |
 | `fully-supported/javascript-typescript/npm-project` | npm | `package.json` | `package-lock.json` | 12 | 6 | 18 | **PASS (Supported)** |
+| `fully-supported/javascript-typescript/pnpm-project` | npm | `package.json` | `pnpm-lock.yaml` | 2 | 0 | 2 | **PASS (Supported)** |
 | `fully-supported/javascript-typescript/shrinkwrap-project` | npm | `package.json` | `npm-shrinkwrap.json` | 3 | 4 | 7 | **PASS (Supported)** |
 | `fully-supported/javascript-typescript/yarn-berry-project` | npm | `package.json`, `.yarnrc.yml` | `yarn.lock` | 5 | 2 | 7 | **PASS (Supported)** |
 | `fully-supported/javascript-typescript/yarn-classic-project` | npm | `package.json` | `yarn.lock` | 7 | 12 | 19 | **PASS (Supported)** |
+| `fully-supported/php` | composer | `composer.json` | `composer.lock` | 4 | 3 | 7 | **PASS (Supported)** |
 | `fully-supported/python/pip-project` | pypi | `requirements.txt`, `requirements.in`, `constraints.txt`, `requirements-dev.txt` | — | 11 | 0 | 11 | **PASS (Supported)** |
 | `fully-supported/python/pipenv-project` | pypi | `Pipfile` | `Pipfile.lock` | 4 | 9 | 13 | **PASS (Supported)** |
 | `fully-supported/python/poetry-project` | pypi | `pyproject.toml` | `poetry.lock` | 9 | 13 | 22 | **PASS (Supported)** |
+| `fully-supported/python/uv-project` | pypi | `pyproject.toml` | `uv.lock` | 3 | 0 | 3 | **PASS (Supported)** |
 | `fully-supported/python/wheel-metadata` | pypi | `METADATA`, `xbom_sample_library-1.0.0-py3-none-any.whl` | — | 5 | 0 | 5 | **PASS (Supported)** |
+| `fully-supported/ruby` | rubygems | `Gemfile` | `Gemfile.lock` | 5 | 0 | 5 | **PASS (Supported)** |
 | `fully-supported/rust/sample-workspace` | cargo | `Cargo.toml`, `crates/core/Cargo.toml`, `crates/cli/Cargo.toml` | `Cargo.lock` | 7 | 9 | 16 | **PASS (Supported)** |
+| `fully-supported/swift-objectivec` | swift-pm-cocoapods | — | `Package.resolved`, `Podfile.lock` | 3 | 0 | 3 | **PASS (Supported)** |
 
 ---
 
@@ -69,13 +77,9 @@ These 8 ecosystems are production-ready. Every sample project is expected to pas
 | `roadmap/cpp-package-managers/conan` | conan | `conanfile.txt` | `conan.lock` | 3 | Phase 3/4 | 🔮 **UNSUPPORTED (Roadmap)** |
 | `roadmap/cpp-package-managers/vcpkg` | vcpkg | `vcpkg.json` | — | 3 | Phase 3/4 | 🔮 **UNSUPPORTED (Roadmap)** |
 | `roadmap/dart-flutter` | pub | `pubspec.yaml` | `pubspec.lock` | 6 | Phase 3/4 | 🔮 **UNSUPPORTED (Roadmap)** |
-| `roadmap/dotnet` | nuget | `SampleApp.csproj`, `packages.config` | `packages.lock.json` | 5 | Phase 2 | 🔮 **UNSUPPORTED (Roadmap)** |
 | `roadmap/elixir-erlang` | hex | — | `mix.lock`, `rebar.lock` | 3 | Phase 3/4 | 🔮 **UNSUPPORTED (Roadmap)** |
 | `roadmap/haskell` | hackage | — | `cabal.project.freeze`, `stack.yaml.lock` | 3 | Phase 3/4 | 🔮 **UNSUPPORTED (Roadmap)** |
-| `roadmap/php` | composer | `composer.json` | `composer.lock` | 7 | Phase 2 | 🔮 **UNSUPPORTED (Roadmap)** |
 | `roadmap/r` | cran | — | `renv.lock` | 3 | Phase 3/4 | 🔮 **UNSUPPORTED (Roadmap)** |
-| `roadmap/ruby` | rubygems | `Gemfile` | `Gemfile.lock` | 5 | Phase 2 | 🔮 **UNSUPPORTED (Roadmap)** |
-| `roadmap/swift-objectivec` | swift-pm-cocoapods | — | `Package.resolved`, `Podfile.lock` | 3 | Phase 3/4 | 🔮 **UNSUPPORTED (Roadmap)** |
 
 ---
 
@@ -105,10 +109,10 @@ These 11 dedicated test fixtures exercise edge cases, syntax variations, and dep
 
 | Category | Projects | Total Expected Components | Expected Scanner Verdict |
 |---|:---:|:---:|:---:|
-| **Fully Supported Ecosystems** | 29 | 185 (118 direct + 66 transitive) | **PASS** |
-| **Roadmap Ecosystems** | 10 | 41 | **UNSUPPORTED** |
+| **Fully Supported Ecosystems** | 37 | 215 (144 direct + 70 transitive) | **PASS** |
+| **Roadmap Ecosystems** | 6 | 21 | **UNSUPPORTED** |
 | **Complexity Test Cases** | 11 | 32 | **PASS / SAFE RECOVERY** |
-| **Total** | **50** | **258** | — |
+| **Total** | **54** | **268** | — |
 
 ### File Type & Format Coverage
 

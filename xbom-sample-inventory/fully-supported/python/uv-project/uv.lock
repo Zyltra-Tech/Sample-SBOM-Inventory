@@ -1,0 +1,36 @@
+version = 1
+revision = 1
+requires-python = ">=3.11"
+
+[[package]]
+name = "httpx"
+version = "0.26.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "certifi" },
+    { name = "httpcore" },
+    { name = "idna" },
+    { name = "sniffio" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/httpx-0.26.0.tar.gz", hash = "sha256:8915f5a3627c4d47b73e8202457cb28f1266982d1159bd5779d86a80c0eab1cd" }
+
+[[package]]
+name = "pydantic"
+version = "2.5.3"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "annotated-types" },
+    { name = "pydantic-core" },
+    { name = "typing-extensions" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/pydantic-2.5.3.tar.gz", hash = "sha256:d0caf5954bee831b6bfe7e338c32b9e30c85571bc8d16b47b7d34f6a6975e2f1" }
+
+[[package]]
+name = "rich"
+version = "13.7.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "markdown-it-py" },
+    { name = "pygments" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/rich-13.7.0.tar.gz", hash = "sha256:59a500f400e2f694285904b73245089f2526e0b3d64ef6db0e181ee72863a39e" }

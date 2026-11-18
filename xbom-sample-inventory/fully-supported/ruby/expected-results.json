@@ -1,8 +1,7 @@
 {
-  "project": "roadmap/ruby",
+  "project": "fully-supported/ruby",
   "ecosystem": "rubygems",
-  "support_status": "roadmap",
-  "status_note": "ROADMAP / NOT CURRENTLY SUPPORTED. Parser scheduled for Phase 2.",
+  "support_status": "fully_supported",
   "manifest_files": [
     "Gemfile"
   ],
