@@ -1,0 +1,8 @@
+{
+  "name": "xbom-test-version-conflicts",
+  "version": "1.0.0",
+  "dependencies": {
+    "lib-left": "1.0.0",
+    "lib-right": "1.0.0"
+  }
+}

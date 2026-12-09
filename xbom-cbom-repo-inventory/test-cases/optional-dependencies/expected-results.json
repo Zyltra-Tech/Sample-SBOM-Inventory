@@ -1,0 +1,35 @@
+{
+  "project": "test-cases/optional-dependencies",
+  "test_category": "optional-dependencies",
+  "description": "Tests optionalDependencies classification as scope=optional vs required dependencies.",
+  "support_status": "fully_supported",
+  "components": [
+    {
+      "name": "chalk",
+      "version": "4.1.2",
+      "purl": "pkg:npm/chalk@4.1.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "fsevents",
+      "version": "2.3.3",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

@@ -1,0 +1,151 @@
+{
+  "project": "fully-supported/dotnet",
+  "ecosystem": "nuget",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "SampleApp.csproj",
+    "packages.config"
+  ],
+  "lockfiles": [
+    "packages.lock.json"
+  ],
+  "source_files": [
+    "Program.cs",
+    "CryptoHelper.cs"
+  ],
+  "components": [
+    {
+      "name": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "purl": "pkg:nuget/Newtonsoft.Json@13.0.3",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "Serilog.AspNetCore",
+      "version": "8.0.0",
+      "purl": "pkg:nuget/Serilog.AspNetCore@8.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Microsoft.EntityFrameworkCore.SqlServer",
+      "version": "8.0.0",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore.SqlServer@8.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "Swashbuckle.AspNetCore",
+      "version": "6.5.0",
+      "purl": "pkg:nuget/Swashbuckle.AspNetCore@6.5.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "Serilog",
+      "version": "3.1.1",
+      "purl": "pkg:nuget/Serilog@3.1.1",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 5,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 1,
+    "total_crypto_assets": 4,
+    "algorithms": 4,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/pbkdf2-hmac-sha256",
+      "name": "PBKDF2-HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.1.5.12"
+      }
+    }
+  ]
+}

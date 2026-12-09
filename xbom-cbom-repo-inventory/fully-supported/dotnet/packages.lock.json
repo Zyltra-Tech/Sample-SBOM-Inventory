@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net8.0": {
+      "Newtonsoft.Json": {
+        "type": "Direct",
+        "requested": "[13.0.3, )",
+        "resolved": "13.0.3",
+        "contentHash": "4mKoNduYgkQ1rwnj8Qd535s66y4XbK6L0K5i7V6c7g8="
+      },
+      "Serilog.AspNetCore": {
+        "type": "Direct",
+        "requested": "[8.0.0, )",
+        "resolved": "8.0.0",
+        "contentHash": "5mLoNduYgkQ1rwnj8Qd535s66y4XbK6L0K5i7V6c7g8=",
+        "dependencies": {
+          "Serilog": "3.1.1"
+        }
+      },
+      "Microsoft.EntityFrameworkCore.SqlServer": {
+        "type": "Direct",
+        "requested": "[8.0.0, )",
+        "resolved": "8.0.0",
+        "contentHash": "7mLoNduYgkQ1rwnj8Qd535s66y4XbK6L0K5i7V6c7g8="
+      },
+      "Swashbuckle.AspNetCore": {
+        "type": "Direct",
+        "requested": "[6.5.0, )",
+        "resolved": "6.5.0",
+        "contentHash": "8mLoNduYgkQ1rwnj8Qd535s66y4XbK6L0K5i7V6c7g8="
+      },
+      "Serilog": {
+        "type": "Transitive",
+        "resolved": "3.1.1",
+        "contentHash": "6mKoNduYgkQ1rwnj8Qd535s66y4XbK6L0K5i7V6c7g8="
+      }
+    }
+  }
+}

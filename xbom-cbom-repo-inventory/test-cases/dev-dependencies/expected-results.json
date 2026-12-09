@@ -1,0 +1,51 @@
+{
+  "project": "test-cases/dev-dependencies",
+  "test_category": "dev-dependencies",
+  "description": "Tests strict classification of devDependencies (scope=optional) vs production dependencies (scope=required).",
+  "support_status": "fully_supported",
+  "components": [
+    {
+      "name": "dotenv",
+      "version": "16.3.1",
+      "purl": "pkg:npm/dotenv@16.3.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "eslint",
+      "version": "8.56.0",
+      "purl": "pkg:npm/eslint@8.56.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "prettier",
+      "version": "3.1.1",
+      "purl": "pkg:npm/prettier@3.1.1",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    },
+    {
+      "name": "jest",
+      "version": "29.7.0",
+      "purl": "pkg:npm/jest@29.7.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 4,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

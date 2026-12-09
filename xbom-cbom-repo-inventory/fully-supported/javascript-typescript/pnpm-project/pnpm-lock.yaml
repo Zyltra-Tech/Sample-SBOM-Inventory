@@ -1,0 +1,21 @@
+lockfileVersion: '6.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+dependencies:
+  fastify:
+    specifier: 4.24.3
+    version: 4.24.3
+  zod:
+    specifier: 3.22.4
+    version: 3.22.4
+
+packages:
+  /fastify@4.24.3:
+    resolution: {integrity: sha512-biHwWs8t616161616161616161616161616161616161616161616161616161616161616161616161616161==}
+    dev: false
+  /zod@3.22.4:
+    resolution: {integrity: sha512-i65IfWQTnGZF/axflzHNPPGLGLReq05TQphXXv208fqj1X6v2v1lC3NYeP8Iq10G5U71860e3ebd24461f8d==}
+    dev: false

@@ -1,0 +1,113 @@
+{
+  "project": "fully-supported/java-maven/gradle-project",
+  "ecosystem": "maven",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "build.gradle"
+  ],
+  "lockfiles": [
+    "gradle.lockfile"
+  ],
+  "source_files": [
+    "src/main/java/com/xbom/gradle/GradleApp.java",
+    "src/main/java/com/xbom/gradle/CryptoService.java"
+  ],
+  "components": [
+    {
+      "name": "com.google.guava:guava",
+      "version": "33.0.0-jre",
+      "purl": "pkg:maven/com.google.guava/guava@33.0.0-jre",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.9",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.9",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "org.junit.jupiter:junit-jupiter",
+      "version": "5.10.1",
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter@5.10.1",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 3,
+    "algorithms": 3,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/gradle/CryptoService.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/sha512",
+      "name": "SHA-512",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/gradle/CryptoService.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "512",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 512,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "2.16.840.1.101.3.4.2.3"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/gradle/CryptoService.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "xbom-test-optional-deps",
+  "version": "1.0.0",
+  "dependencies": {
+    "chalk": "4.1.2"
+  },
+  "optionalDependencies": {
+    "fsevents": "2.3.3"
+  }
+}

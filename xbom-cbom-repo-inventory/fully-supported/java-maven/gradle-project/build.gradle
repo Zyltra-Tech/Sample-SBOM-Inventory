@@ -1,0 +1,20 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.xbom.samples'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencyLocking {
+    lockAllConfigurations()
+}
+
+dependencies {
+    implementation 'com.google.guava:guava:33.0.0-jre'
+    implementation 'org.slf4j:slf4j-api:2.0.9'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.1'
+}

@@ -1,0 +1,151 @@
+{
+  "project": "fully-supported/ruby",
+  "ecosystem": "rubygems",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "Gemfile"
+  ],
+  "lockfiles": [
+    "Gemfile.lock"
+  ],
+  "source_files": [
+    "lib/app.rb",
+    "lib/crypto.rb"
+  ],
+  "components": [
+    {
+      "name": "rails",
+      "version": "7.1.2",
+      "purl": "pkg:gem/rails@7.1.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "pg",
+      "version": "1.5.4",
+      "purl": "pkg:gem/pg@1.5.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "puma",
+      "version": "6.4.0",
+      "purl": "pkg:gem/puma@6.4.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "jwt",
+      "version": "2.7.1",
+      "purl": "pkg:gem/jwt@2.7.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "rspec-rails",
+      "version": "6.1.0",
+      "purl": "pkg:gem/rspec-rails@6.1.0",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 5,
+    "direct_dependencies": 5,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 4,
+    "algorithms": 4,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "lib/app.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "lib/crypto.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "lib/crypto.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "lib/crypto.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    }
+  ]
+}

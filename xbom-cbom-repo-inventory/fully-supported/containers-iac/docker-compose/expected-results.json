@@ -1,0 +1,113 @@
+{
+  "project": "fully-supported/containers-iac/docker-compose",
+  "ecosystem": "docker-compose",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "docker-compose.yml"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "nginx",
+      "version": "1.25.3-alpine",
+      "purl": "pkg:docker/nginx@1.25.3-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "name": "node",
+      "version": "20.11.0-alpine",
+      "purl": "pkg:docker/node@20.11.0-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "postgres",
+      "version": "16.1-alpine",
+      "purl": "pkg:docker/postgres@16.1-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "PostgreSQL"
+    },
+    {
+      "name": "redis",
+      "version": "7.2.4-alpine",
+      "purl": "pkg:docker/redis@7.2.4-alpine",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "summary": {
+    "total_components": 4,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 0,
+    "required_dependencies": 4,
+    "optional_dependencies": 0,
+    "total_crypto_assets": 3,
+    "algorithms": 1,
+    "certificates": 1,
+    "related_crypto_material": 0,
+    "protocols": 1
+  },
+  "crypto_files": [
+    "tls/service.crt"
+  ],
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/certificate/compose-service",
+      "name": "service.crt",
+      "assetType": "certificate",
+      "location": "tls/service.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "issuerName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2028-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/ecdsa-p256-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "docker-compose.yml",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "tls/service.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "project": "fully-supported/javascript-typescript/shrinkwrap-project",
+  "ecosystem": "npm",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "package.json"
+  ],
+  "lockfiles": [
+    "npm-shrinkwrap.json"
+  ],
+  "source_files": [
+    "src/index.js",
+    "src/crypto.js"
+  ],
+  "components": [
+    {
+      "name": "fastify",
+      "version": "4.24.3",
+      "purl": "pkg:npm/fastify@4.24.3",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "pino",
+      "version": "8.16.2",
+      "purl": "pkg:npm/pino@8.16.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "tap",
+      "version": "18.5.3",
+      "purl": "pkg:npm/tap@18.5.3",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "BlueOak-1.0.0"
+    },
+    {
+      "name": "fast-json-stringify",
+      "version": "5.9.1",
+      "purl": "pkg:npm/fast-json-stringify@5.9.1",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "find-my-way",
+      "version": "7.7.0",
+      "purl": "pkg:npm/find-my-way@7.7.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "pino-std-serializers",
+      "version": "6.2.2",
+      "purl": "pkg:npm/pino-std-serializers@6.2.2",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "quick-format-unescaped",
+      "version": "4.0.4",
+      "purl": "pkg:npm/quick-format-unescaped@4.0.4",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 7,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 4,
+    "required_dependencies": 6,
+    "optional_dependencies": 1,
+    "total_crypto_assets": 1,
+    "algorithms": 1,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    }
+  ]
+}

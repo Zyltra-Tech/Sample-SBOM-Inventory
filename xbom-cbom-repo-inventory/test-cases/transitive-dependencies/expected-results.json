@@ -1,0 +1,77 @@
+{
+  "project": "test-cases/transitive-dependencies",
+  "test_category": "transitive-dependencies",
+  "description": "Tests deep multi-tier transitive dependency graph (express -> accepts -> mime-types -> mime-db).",
+  "support_status": "fully_supported",
+  "components": [
+    {
+      "name": "express",
+      "version": "4.18.2",
+      "purl": "pkg:npm/express@4.18.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "accepts",
+      "version": "1.3.8",
+      "purl": "pkg:npm/accepts@1.3.8",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "mime-types",
+      "version": "2.1.35",
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "mime-db",
+      "version": "1.52.0",
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "depd",
+      "version": "2.0.0",
+      "purl": "pkg:npm/depd@2.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "dependency_relationships": [
+    {
+      "from": "express",
+      "to": "accepts"
+    },
+    {
+      "from": "express",
+      "to": "depd"
+    },
+    {
+      "from": "accepts",
+      "to": "mime-types"
+    },
+    {
+      "from": "mime-types",
+      "to": "mime-db"
+    }
+  ],
+  "summary": {
+    "total_components": 5,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 4,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

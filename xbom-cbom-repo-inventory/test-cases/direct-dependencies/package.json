@@ -1,0 +1,8 @@
+{
+  "name": "xbom-test-direct-deps",
+  "version": "1.0.0",
+  "dependencies": {
+    "is-number": "7.0.0",
+    "ms": "2.1.3"
+  }
+}

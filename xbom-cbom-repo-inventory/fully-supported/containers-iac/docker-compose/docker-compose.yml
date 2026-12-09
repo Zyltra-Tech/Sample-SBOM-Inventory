@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  web:
+    image: nginx:1.25.3-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./tls/service.crt:/etc/nginx/certs/service.crt:ro
+    environment:
+      - TLS_MIN_VERSION=TLSv1.3
+    restart: always
+
+  api:
+    image: node:20.11.0-alpine
+    environment:
+      - NODE_ENV=production
+    depends_on:
+      - db
+      - cache
+
+  db:
+    image: postgres:16.1-alpine
+    environment:
+      POSTGRES_DB: sampledb
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: secretpassword
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  cache:
+    image: redis:7.2.4-alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  pgdata:

@@ -1,0 +1,35 @@
+{
+  "project": "test-cases/edge-cases",
+  "test_category": "edge-cases",
+  "description": "Tests empty manifest resilience and cycle detection in dependency graphs without infinite recursion.",
+  "support_status": "fully_supported",
+  "components": [
+    {
+      "name": "cycle-a",
+      "version": "1.0.0",
+      "purl": "pkg:npm/cycle-a@1.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "cycle-b",
+      "version": "1.0.0",
+      "purl": "pkg:npm/cycle-b@1.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 1,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

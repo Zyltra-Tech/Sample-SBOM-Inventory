@@ -1,0 +1,2419 @@
+{
+  "version": "1.1.0",
+  "description": "Consolidated catalog of all expected ground-truth components",
+  "total_components": 268,
+  "components": [
+    {
+      "project": "fully-supported\\ai-ml-models\\gguf",
+      "name": "model.gguf",
+      "version": "v3",
+      "purl": "pkg:generic/model.gguf@v3",
+      "scope": "required",
+      "relationship": "model_asset",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\keras",
+      "name": "model.keras",
+      "version": "3.0.0",
+      "purl": "pkg:generic/model.keras@3.0.0",
+      "scope": "required",
+      "relationship": "model_asset",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\keras",
+      "name": "model.h5",
+      "version": "legacy-hdf5",
+      "purl": "pkg:generic/model.h5@latest",
+      "scope": "required",
+      "relationship": "model_asset",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\onnx",
+      "name": "model.onnx",
+      "version": "8",
+      "purl": "pkg:generic/model.onnx@8",
+      "scope": "required",
+      "relationship": "model_asset",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\pytorch",
+      "name": "checkpoint.pt",
+      "version": "3",
+      "purl": "pkg:generic/checkpoint.pt@3",
+      "scope": "required",
+      "relationship": "model_asset",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\safetensors",
+      "name": "model.safetensors",
+      "version": "1.0",
+      "purl": "pkg:generic/model.safetensors@1.0",
+      "scope": "required",
+      "relationship": "model_asset",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\tflite",
+      "name": "model.tflite",
+      "version": "3",
+      "purl": "pkg:generic/model.tflite@3",
+      "scope": "required",
+      "relationship": "model_asset",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\elf",
+      "name": "libc.so.6",
+      "version": "latest",
+      "purl": "pkg:generic/libc.so.6@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "LGPL-2.1-or-later"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\elf",
+      "name": "libssl.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libssl.so.3@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\elf",
+      "name": "libcrypto.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libcrypto.so.3@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\pe",
+      "name": "KERNEL32.dll",
+      "version": "latest",
+      "purl": "pkg:generic/KERNEL32.dll@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Proprietary"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\pe",
+      "name": "USER32.dll",
+      "version": "latest",
+      "purl": "pkg:generic/USER32.dll@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Proprietary"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\pe",
+      "name": "WS2_32.dll",
+      "version": "latest",
+      "purl": "pkg:generic/WS2_32.dll@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Proprietary"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\c-project",
+      "name": "libc.so.6",
+      "version": "latest",
+      "purl": "pkg:generic/libc.so.6@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "LGPL-2.1-or-later"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\c-project",
+      "name": "libcurl.so.4",
+      "version": "latest",
+      "purl": "pkg:generic/libcurl.so.4@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "curl"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\c-project",
+      "name": "libssl.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libssl.so.3@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\c-project",
+      "name": "libcrypto.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libcrypto.so.3@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\cpp-project",
+      "name": "OpenSSL",
+      "version": "latest",
+      "purl": "pkg:generic/OpenSSL@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\cpp-project",
+      "name": "ZLIB",
+      "version": "latest",
+      "purl": "pkg:generic/ZLIB@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Zlib"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker-compose",
+      "name": "nginx",
+      "version": "1.25.3-alpine",
+      "purl": "pkg:docker/nginx@1.25.3-alpine",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker-compose",
+      "name": "node",
+      "version": "20.11.0-alpine",
+      "purl": "pkg:docker/node@20.11.0-alpine",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker-compose",
+      "name": "postgres",
+      "version": "16.1-alpine",
+      "purl": "pkg:docker/postgres@16.1-alpine",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "PostgreSQL"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker-compose",
+      "name": "redis",
+      "version": "7.2.4-alpine",
+      "purl": "pkg:docker/redis@7.2.4-alpine",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker\\multi-stage",
+      "name": "golang",
+      "version": "1.22-alpine",
+      "purl": "pkg:docker/golang@1.22-alpine",
+      "scope": "optional",
+      "relationship": "build_stage",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker\\multi-stage",
+      "name": "gcr.io/distroless/static-debian12",
+      "version": "nonroot",
+      "purl": "pkg:docker/gcr.io/distroless/static-debian12@nonroot",
+      "scope": "required",
+      "relationship": "runtime_stage",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker\\pinned-digest",
+      "name": "python",
+      "version": "3.11.8-slim@sha256:d5588a4e8d35098e9fc7e68c857fc7c1f80ea1a55f7564d634be942542a04874",
+      "purl": "pkg:docker/python@3.11.8-slim?repository_url=docker.io/library/python&digest=sha256:d5588a4e8d35098e9fc7e68c857fc7c1f80ea1a55f7564d634be942542a04874",
+      "scope": "required",
+      "relationship": "base_image",
+      "license": "PSF-2.0"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker\\single-stage",
+      "name": "alpine",
+      "version": "3.19.1",
+      "purl": "pkg:docker/alpine@3.19.1",
+      "scope": "required",
+      "relationship": "base_image",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\github-actions",
+      "name": "actions/checkout",
+      "version": "v4.1.1",
+      "purl": "pkg:githubactions/actions/checkout@v4.1.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\github-actions",
+      "name": "actions/setup-node",
+      "version": "v4.0.1",
+      "purl": "pkg:githubactions/actions/setup-node@v4.0.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\github-actions",
+      "name": "actions/cache",
+      "version": "v3.3.2",
+      "purl": "pkg:githubactions/actions/cache@v3.3.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\github-actions",
+      "name": "github/codeql-action/analyze",
+      "version": "v3.23.0",
+      "purl": "pkg:githubactions/github/codeql-action/analyze@v3.23.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\github-actions",
+      "name": "aquasecurity/trivy-action",
+      "version": "0.18.0",
+      "purl": "pkg:githubactions/aquasecurity/trivy-action@0.18.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\github-actions",
+      "name": "github/codeql-action/upload-sarif",
+      "version": "v3.23.0",
+      "purl": "pkg:githubactions/github/codeql-action/upload-sarif@v3.23.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\kubernetes",
+      "name": "python",
+      "version": "3.12.1-slim",
+      "purl": "pkg:docker/python@3.12.1-slim",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "PSF-2.0"
+    },
+    {
+      "project": "fully-supported\\containers-iac\\kubernetes",
+      "name": "envoyproxy/envoy",
+      "version": "v1.28.0",
+      "purl": "pkg:docker/envoyproxy/envoy@v1.28.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\dotnet",
+      "name": "Newtonsoft.Json",
+      "version": "13.0.3",
+      "purl": "pkg:nuget/Newtonsoft.Json@13.0.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\dotnet",
+      "name": "Serilog.AspNetCore",
+      "version": "8.0.0",
+      "purl": "pkg:nuget/Serilog.AspNetCore@8.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\dotnet",
+      "name": "Microsoft.EntityFrameworkCore.SqlServer",
+      "version": "8.0.0",
+      "purl": "pkg:nuget/Microsoft.EntityFrameworkCore.SqlServer@8.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\dotnet",
+      "name": "Swashbuckle.AspNetCore",
+      "version": "6.5.0",
+      "purl": "pkg:nuget/Swashbuckle.AspNetCore@6.5.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\dotnet",
+      "name": "Serilog",
+      "version": "3.1.1",
+      "purl": "pkg:nuget/Serilog@3.1.1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/gin-gonic/gin",
+      "version": "v1.9.1",
+      "purl": "pkg:golang/github.com/gin-gonic/gin@v1.9.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/go-redis/redis/v8",
+      "version": "v8.11.5",
+      "purl": "pkg:golang/github.com/go-redis/redis/v8@v8.11.5",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/sirupsen/logrus",
+      "version": "v1.9.3",
+      "purl": "pkg:golang/github.com/sirupsen/logrus@v1.9.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/spf13/viper",
+      "version": "v1.18.2",
+      "purl": "pkg:golang/github.com/spf13/viper@v1.18.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/stretchr/testify",
+      "version": "v1.8.4",
+      "purl": "pkg:golang/github.com/stretchr/testify@v1.8.4",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "go.uber.org/zap",
+      "version": "v1.26.0",
+      "purl": "pkg:golang/go.uber.org/zap@v1.26.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/gin-contrib/sse",
+      "version": "v0.1.0",
+      "purl": "pkg:golang/github.com/gin-contrib/sse@v0.1.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/go-playground/validator/v10",
+      "version": "v10.16.0",
+      "purl": "pkg:golang/github.com/go-playground/validator/v10@v10.16.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/mattn/go-isatty",
+      "version": "v0.0.20",
+      "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.20",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/pelletier/go-toml/v2",
+      "version": "v2.1.1",
+      "purl": "pkg:golang/github.com/pelletier/go-toml/v2@v2.1.1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "github.com/ugorji/go/codec",
+      "version": "v1.2.12",
+      "purl": "pkg:golang/github.com/ugorji/go/codec@v1.2.12",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "go.uber.org/multierr",
+      "version": "v1.11.0",
+      "purl": "pkg:golang/go.uber.org/multierr@v1.11.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "golang.org/x/net",
+      "version": "v0.19.0",
+      "purl": "pkg:golang/golang.org/x/net@v0.19.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "golang.org/x/sys",
+      "version": "v0.15.0",
+      "purl": "pkg:golang/golang.org/x/sys@v0.15.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "name": "google.golang.org/protobuf",
+      "version": "v1.32.0",
+      "purl": "pkg:golang/google.golang.org/protobuf@v1.32.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\java-maven\\gradle-project",
+      "name": "com.google.guava:guava",
+      "version": "33.0.0-jre",
+      "purl": "pkg:maven/com.google.guava/guava@33.0.0-jre",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\gradle-project",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.9",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.9",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\java-maven\\gradle-project",
+      "name": "org.junit.jupiter:junit-jupiter",
+      "version": "5.10.1",
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter@5.10.1",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\jar-metadata",
+      "name": "com.xbom.sample:sample-library",
+      "version": "1.5.0",
+      "purl": "pkg:maven/com.xbom.sample/sample-library@1.5.0",
+      "scope": "required",
+      "relationship": "root",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "com.xbom.samples.multimodule:parent-pom-app",
+      "version": "2.0.0",
+      "purl": "pkg:maven/com.xbom.samples.multimodule/parent-pom-app@2.0.0",
+      "scope": "required",
+      "relationship": "root",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "com.xbom.samples.multimodule:core",
+      "version": "2.0.0",
+      "purl": "pkg:maven/com.xbom.samples.multimodule/core@2.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "com.xbom.samples.multimodule:api",
+      "version": "2.0.0",
+      "purl": "pkg:maven/com.xbom.samples.multimodule/api@2.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "org.slf4j:slf4j-api",
+      "version": "2.0.9",
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.9",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "com.google.guava:guava",
+      "version": "33.0.0-jre",
+      "purl": "pkg:maven/com.google.guava/guava@33.0.0-jre",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "org.apache.commons:commons-lang3",
+      "version": "3.14.0",
+      "purl": "pkg:maven/org.apache.commons/commons-lang3@3.14.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "com.google.code.gson:gson",
+      "version": "2.10.1",
+      "purl": "pkg:maven/com.google.code.gson/gson@2.10.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "name": "org.junit.jupiter:junit-jupiter",
+      "version": "5.10.1",
+      "purl": "pkg:maven/org.junit.jupiter/junit-jupiter@5.10.1",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "org.springframework.boot:spring-boot-starter-parent",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-parent@3.2.1",
+      "scope": "import",
+      "relationship": "parent",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "org.springframework.boot:spring-boot-starter-web",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-web@3.2.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "org.springframework.boot:spring-boot-starter-data-jpa",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-data-jpa@3.2.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "version": "2.16.1",
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.16.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "com.h2database:h2",
+      "version": "2.2.224",
+      "purl": "pkg:maven/com.h2database/h2@2.2.224",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MPL-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "org.projectlombok:lombok",
+      "version": "1.18.30",
+      "purl": "pkg:maven/org.projectlombok/lombok@1.18.30",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "org.springframework.boot:spring-boot-starter-test",
+      "version": "3.2.1",
+      "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-test@3.2.1",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "name": "org.mockito:mockito-core",
+      "version": "5.8.0",
+      "purl": "pkg:maven/org.mockito/mockito-core@5.8.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\bun-project",
+      "name": "elysia",
+      "version": "0.8.9",
+      "purl": "pkg:npm/elysia@0.8.9",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\bun-project",
+      "name": "chalk",
+      "version": "4.1.2",
+      "purl": "pkg:npm/chalk@4.1.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "cors",
+      "version": "2.8.5",
+      "purl": "pkg:npm/cors@2.8.5",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "dotenv",
+      "version": "16.3.1",
+      "purl": "pkg:npm/dotenv@16.3.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "express",
+      "version": "4.18.2",
+      "purl": "pkg:npm/express@4.18.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "helmet",
+      "version": "7.1.0",
+      "purl": "pkg:npm/helmet@7.1.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "joi",
+      "version": "17.11.0",
+      "purl": "pkg:npm/joi@17.11.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "morgan",
+      "version": "1.10.0",
+      "purl": "pkg:npm/morgan@1.10.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "winston",
+      "version": "3.11.0",
+      "purl": "pkg:npm/winston@3.11.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "@types/express",
+      "version": "4.17.21",
+      "purl": "pkg:npm/%40types/express@4.17.21",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "eslint",
+      "version": "8.56.0",
+      "purl": "pkg:npm/eslint@8.56.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "jest",
+      "version": "29.7.0",
+      "purl": "pkg:npm/jest@29.7.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "nodemon",
+      "version": "3.0.2",
+      "purl": "pkg:npm/nodemon@3.0.2",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "typescript",
+      "version": "5.3.3",
+      "purl": "pkg:npm/typescript@5.3.3",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "accepts",
+      "version": "1.3.8",
+      "purl": "pkg:npm/accepts@1.3.8",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "bytes",
+      "version": "3.1.2",
+      "purl": "pkg:npm/bytes@3.1.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "content-type",
+      "version": "1.0.5",
+      "purl": "pkg:npm/content-type@1.0.5",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "debug",
+      "version": "2.6.9",
+      "purl": "pkg:npm/debug@2.6.9",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "depd",
+      "version": "2.0.0",
+      "purl": "pkg:npm/depd@2.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "name": "statuses",
+      "version": "2.0.1",
+      "purl": "pkg:npm/statuses@2.0.1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\pnpm-project",
+      "name": "fastify",
+      "version": "4.24.3",
+      "purl": "pkg:npm/fastify@4.24.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\pnpm-project",
+      "name": "zod",
+      "version": "3.22.4",
+      "purl": "pkg:npm/zod@3.22.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "name": "fastify",
+      "version": "4.24.3",
+      "purl": "pkg:npm/fastify@4.24.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "name": "pino",
+      "version": "8.16.2",
+      "purl": "pkg:npm/pino@8.16.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "name": "tap",
+      "version": "18.5.3",
+      "purl": "pkg:npm/tap@18.5.3",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "BlueOak-1.0.0"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "name": "fast-json-stringify",
+      "version": "5.9.1",
+      "purl": "pkg:npm/fast-json-stringify@5.9.1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "name": "find-my-way",
+      "version": "7.7.0",
+      "purl": "pkg:npm/find-my-way@7.7.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "name": "pino-std-serializers",
+      "version": "6.2.2",
+      "purl": "pkg:npm/pino-std-serializers@6.2.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "name": "quick-format-unescaped",
+      "version": "4.0.4",
+      "purl": "pkg:npm/quick-format-unescaped@4.0.4",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "name": "commander",
+      "version": "11.1.0",
+      "purl": "pkg:npm/commander@11.1.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "name": "semver",
+      "version": "7.5.4",
+      "purl": "pkg:npm/semver@7.5.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "ISC"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "name": "zod",
+      "version": "3.22.4",
+      "purl": "pkg:npm/zod@3.22.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "name": "@types/semver",
+      "version": "7.5.6",
+      "purl": "pkg:npm/%40types/semver@7.5.6",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "name": "prettier",
+      "version": "3.1.1",
+      "purl": "pkg:npm/prettier@3.1.1",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "name": "lru-cache",
+      "version": "6.0.0",
+      "purl": "pkg:npm/lru-cache@6.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "ISC"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "name": "yallist",
+      "version": "4.0.0",
+      "purl": "pkg:npm/yallist@4.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "ISC"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "axios",
+      "version": "1.6.2",
+      "purl": "pkg:npm/axios@1.6.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "chalk",
+      "version": "4.1.2",
+      "purl": "pkg:npm/chalk@4.1.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "dayjs",
+      "version": "1.11.10",
+      "purl": "pkg:npm/dayjs@1.11.10",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodash@4.17.21",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "@types/lodash",
+      "version": "4.14.202",
+      "purl": "pkg:npm/%40types/lodash@4.14.202",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "@types/node",
+      "version": "20.10.4",
+      "purl": "pkg:npm/%40types/node@20.10.4",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "typescript",
+      "version": "5.3.3",
+      "purl": "pkg:npm/typescript@5.3.3",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "ansi-styles",
+      "version": "4.3.0",
+      "purl": "pkg:npm/ansi-styles@4.3.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "asynckit",
+      "version": "0.4.0",
+      "purl": "pkg:npm/asynckit@0.4.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "color-convert",
+      "version": "2.0.1",
+      "purl": "pkg:npm/color-convert@2.0.1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "color-name",
+      "version": "1.1.4",
+      "purl": "pkg:npm/color-name@1.1.4",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "combined-stream",
+      "version": "1.0.8",
+      "purl": "pkg:npm/combined-stream@1.0.8",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "delayed-stream",
+      "version": "1.0.0",
+      "purl": "pkg:npm/delayed-stream@1.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "follow-redirects",
+      "version": "1.15.3",
+      "purl": "pkg:npm/follow-redirects@1.15.3",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "form-data",
+      "version": "4.0.0",
+      "purl": "pkg:npm/form-data@4.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "proxy-from-env",
+      "version": "1.1.0",
+      "purl": "pkg:npm/proxy-from-env@1.1.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "name": "supports-color",
+      "version": "7.2.0",
+      "purl": "pkg:npm/supports-color@7.2.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\php",
+      "name": "guzzlehttp/guzzle",
+      "version": "7.8.1",
+      "purl": "pkg:composer/guzzlehttp/guzzle@7.8.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\php",
+      "name": "monolog/monolog",
+      "version": "3.5.0",
+      "purl": "pkg:composer/monolog/monolog@3.5.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\php",
+      "name": "symfony/yaml",
+      "version": "6.4.0",
+      "purl": "pkg:composer/symfony/yaml@6.4.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\php",
+      "name": "phpunit/phpunit",
+      "version": "10.5.2",
+      "purl": "pkg:composer/phpunit/phpunit@10.5.2",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\php",
+      "name": "guzzlehttp/promises",
+      "version": "2.0.2",
+      "purl": "pkg:composer/guzzlehttp/promises@2.0.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\php",
+      "name": "guzzlehttp/psr7",
+      "version": "2.6.2",
+      "purl": "pkg:composer/guzzlehttp/psr7@2.6.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\php",
+      "name": "psr/log",
+      "version": "3.0.0",
+      "purl": "pkg:composer/psr/log@3.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "pandas",
+      "version": "2.1.4",
+      "purl": "pkg:pypi/pandas@2.1.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "numpy",
+      "version": "1.26.2",
+      "purl": "pkg:pypi/numpy@1.26.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "requests",
+      "version": "2.31.0",
+      "purl": "pkg:pypi/requests@2.31.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "python-dateutil",
+      "version": "2.8.2",
+      "purl": "pkg:pypi/python-dateutil@2.8.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "click",
+      "version": "8.1.7",
+      "purl": "pkg:pypi/click@8.1.7",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "pyyaml",
+      "version": "6.0.1",
+      "purl": "pkg:pypi/pyyaml@6.0.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "pytest",
+      "version": "7.4.3",
+      "purl": "pkg:pypi/pytest@7.4.3",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "pytest-cov",
+      "version": "4.1.0",
+      "purl": "pkg:pypi/pytest-cov@4.1.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "black",
+      "version": "23.12.0",
+      "purl": "pkg:pypi/black@23.12.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "mypy",
+      "version": "1.7.1",
+      "purl": "pkg:pypi/mypy@1.7.1",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "name": "flake8",
+      "version": "6.1.0",
+      "purl": "pkg:pypi/flake8@6.1.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "flask",
+      "version": "3.0.0",
+      "purl": "pkg:pypi/flask@3.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "gunicorn",
+      "version": "21.2.0",
+      "purl": "pkg:pypi/gunicorn@21.2.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "marshmallow",
+      "version": "3.20.1",
+      "purl": "pkg:pypi/marshmallow@3.20.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "pytest",
+      "version": "7.4.3",
+      "purl": "pkg:pypi/pytest@7.4.3",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "blinker",
+      "version": "1.7.0",
+      "purl": "pkg:pypi/blinker@1.7.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "click",
+      "version": "8.1.7",
+      "purl": "pkg:pypi/click@8.1.7",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "itsdangerous",
+      "version": "2.1.2",
+      "purl": "pkg:pypi/itsdangerous@2.1.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "jinja2",
+      "version": "3.1.2",
+      "purl": "pkg:pypi/jinja2@3.1.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "markupsafe",
+      "version": "2.1.3",
+      "purl": "pkg:pypi/markupsafe@2.1.3",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "packaging",
+      "version": "23.2",
+      "purl": "pkg:pypi/packaging@23.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "werkzeug",
+      "version": "3.0.1",
+      "purl": "pkg:pypi/werkzeug@3.0.1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "iniconfig",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/iniconfig@2.0.0",
+      "scope": "optional",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "name": "pluggy",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/pluggy@1.3.0",
+      "scope": "optional",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "fastapi",
+      "version": "0.108.0",
+      "purl": "pkg:pypi/fastapi@0.108.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "uvicorn",
+      "version": "0.25.0",
+      "purl": "pkg:pypi/uvicorn@0.25.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "sqlalchemy",
+      "version": "2.0.23",
+      "purl": "pkg:pypi/sqlalchemy@2.0.23",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "pydantic",
+      "version": "2.5.3",
+      "purl": "pkg:pypi/pydantic@2.5.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "httpx",
+      "version": "0.26.0",
+      "purl": "pkg:pypi/httpx@0.26.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "pytest",
+      "version": "7.4.3",
+      "purl": "pkg:pypi/pytest@7.4.3",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "pytest-asyncio",
+      "version": "0.23.2",
+      "purl": "pkg:pypi/pytest-asyncio@0.23.2",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "ruff",
+      "version": "0.1.9",
+      "purl": "pkg:pypi/ruff@0.1.9",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "coverage",
+      "version": "7.4.0",
+      "purl": "pkg:pypi/coverage@7.4.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "anyio",
+      "version": "4.2.0",
+      "purl": "pkg:pypi/anyio@4.2.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "certifi",
+      "version": "2023.11.17",
+      "purl": "pkg:pypi/certifi@2023.11.17",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MPL-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "click",
+      "version": "8.1.7",
+      "purl": "pkg:pypi/click@8.1.7",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "h11",
+      "version": "0.14.0",
+      "purl": "pkg:pypi/h11@0.14.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "httpcore",
+      "version": "1.0.2",
+      "purl": "pkg:pypi/httpcore@1.0.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "idna",
+      "version": "3.6",
+      "purl": "pkg:pypi/idna@3.6",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "iniconfig",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/iniconfig@2.0.0",
+      "scope": "optional",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "packaging",
+      "version": "23.2",
+      "purl": "pkg:pypi/packaging@23.2",
+      "scope": "optional",
+      "relationship": "transitive",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "pluggy",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/pluggy@1.3.0",
+      "scope": "optional",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "pydantic-core",
+      "version": "2.14.6",
+      "purl": "pkg:pypi/pydantic-core@2.14.6",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "sniffio",
+      "version": "1.3.0",
+      "purl": "pkg:pypi/sniffio@1.3.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "starlette",
+      "version": "0.32.0.post1",
+      "purl": "pkg:pypi/starlette@0.32.0.post1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "name": "typing-extensions",
+      "version": "4.9.0",
+      "purl": "pkg:pypi/typing-extensions@4.9.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "PSF-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\uv-project",
+      "name": "httpx",
+      "version": "0.26.0",
+      "purl": "pkg:pypi/httpx@0.26.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\python\\uv-project",
+      "name": "pydantic",
+      "version": "2.5.3",
+      "purl": "pkg:pypi/pydantic@2.5.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\uv-project",
+      "name": "rich",
+      "version": "13.7.0",
+      "purl": "pkg:pypi/rich@13.7.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\wheel-metadata",
+      "name": "xbom-sample-library",
+      "version": "1.0.0",
+      "purl": "pkg:pypi/xbom-sample-library@1.0.0",
+      "scope": "required",
+      "relationship": "root",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\wheel-metadata",
+      "name": "urllib3",
+      "version": ">=1.26.5,<3.0.0",
+      "purl": "pkg:pypi/urllib3@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\python\\wheel-metadata",
+      "name": "certifi",
+      "version": ">=2021.10.8",
+      "purl": "pkg:pypi/certifi@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MPL-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\wheel-metadata",
+      "name": "cryptography",
+      "version": ">=3.4.8",
+      "purl": "pkg:pypi/cryptography@latest",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\python\\wheel-metadata",
+      "name": "pytest",
+      "version": ">=6.0.0",
+      "purl": "pkg:pypi/pytest@latest",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\ruby",
+      "name": "rails",
+      "version": "7.1.2",
+      "purl": "pkg:gem/rails@7.1.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\ruby",
+      "name": "pg",
+      "version": "1.5.4",
+      "purl": "pkg:gem/pg@1.5.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "project": "fully-supported\\ruby",
+      "name": "puma",
+      "version": "6.4.0",
+      "purl": "pkg:gem/puma@6.4.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "fully-supported\\ruby",
+      "name": "jwt",
+      "version": "2.7.1",
+      "purl": "pkg:gem/jwt@2.7.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\ruby",
+      "name": "rspec-rails",
+      "version": "6.1.0",
+      "purl": "pkg:gem/rspec-rails@6.1.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "anyhow",
+      "version": "1.0.81",
+      "purl": "pkg:cargo/anyhow@1.0.81",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "clap",
+      "version": "4.4.18",
+      "purl": "pkg:cargo/clap@4.4.18",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "log",
+      "version": "0.4.21",
+      "purl": "pkg:cargo/log@0.4.21",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "serde",
+      "version": "1.0.197",
+      "purl": "pkg:cargo/serde@1.0.197",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "serde_json",
+      "version": "1.0.115",
+      "purl": "pkg:cargo/serde_json@1.0.115",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "thiserror",
+      "version": "1.0.58",
+      "purl": "pkg:cargo/thiserror@1.0.58",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "tokio",
+      "version": "1.36.0",
+      "purl": "pkg:cargo/tokio@1.36.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "anstyle",
+      "version": "1.0.6",
+      "purl": "pkg:cargo/anstyle@1.0.6",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "clap_builder",
+      "version": "4.4.18",
+      "purl": "pkg:cargo/clap_builder@4.4.18",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "clap_derive",
+      "version": "4.4.7",
+      "purl": "pkg:cargo/clap_derive@4.4.7",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "clap_lex",
+      "version": "0.6.0",
+      "purl": "pkg:cargo/clap_lex@0.6.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "proc-macro2",
+      "version": "1.0.79",
+      "purl": "pkg:cargo/proc-macro2@1.0.79",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "quote",
+      "version": "1.0.35",
+      "purl": "pkg:cargo/quote@1.0.35",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "serde_derive",
+      "version": "1.0.197",
+      "purl": "pkg:cargo/serde_derive@1.0.197",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "syn",
+      "version": "2.0.55",
+      "purl": "pkg:cargo/syn@2.0.55",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "name": "unicode-ident",
+      "version": "1.0.12",
+      "purl": "pkg:cargo/unicode-ident@1.0.12",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "project": "fully-supported\\swift-objectivec",
+      "name": "alamofire",
+      "version": "5.8.1",
+      "purl": "pkg:swift/github.com/Alamofire/Alamofire@5.8.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\swift-objectivec",
+      "name": "swiftyjson",
+      "version": "5.0.2",
+      "purl": "pkg:swift/github.com/SwiftyJSON/SwiftyJSON@5.0.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "fully-supported\\swift-objectivec",
+      "name": "SnapKit",
+      "version": "5.6.0",
+      "purl": "pkg:cocoapods/SnapKit@5.6.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\conan",
+      "name": "fmt",
+      "version": "10.1.1",
+      "purl": "pkg:conan/fmt@10.1.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\conan",
+      "name": "boost",
+      "version": "1.83.0",
+      "purl": "pkg:conan/boost@1.83.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSL-1.0"
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\conan",
+      "name": "openssl",
+      "version": "3.1.4",
+      "purl": "pkg:conan/openssl@3.1.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\vcpkg",
+      "name": "fmt",
+      "version": "latest",
+      "purl": "pkg:vcpkg/fmt@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\vcpkg",
+      "name": "nlohmann-json",
+      "version": "latest",
+      "purl": "pkg:vcpkg/nlohmann-json@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\vcpkg",
+      "name": "zlib",
+      "version": "latest",
+      "purl": "pkg:vcpkg/zlib@latest",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Zlib"
+    },
+    {
+      "project": "roadmap\\dart-flutter",
+      "name": "http",
+      "version": "1.1.2",
+      "purl": "pkg:pub/http@1.1.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\dart-flutter",
+      "name": "path",
+      "version": "1.8.3",
+      "purl": "pkg:pub/path@1.8.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\dart-flutter",
+      "name": "intl",
+      "version": "0.19.0",
+      "purl": "pkg:pub/intl@0.19.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\dart-flutter",
+      "name": "test",
+      "version": "1.24.9",
+      "purl": "pkg:pub/test@1.24.9",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\dart-flutter",
+      "name": "async",
+      "version": "2.11.0",
+      "purl": "pkg:pub/async@2.11.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\dart-flutter",
+      "name": "http_parser",
+      "version": "4.0.2",
+      "purl": "pkg:pub/http_parser@4.0.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\elixir-erlang",
+      "name": "jason",
+      "version": "1.4.1",
+      "purl": "pkg:hex/jason@1.4.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "roadmap\\elixir-erlang",
+      "name": "plug_cowboy",
+      "version": "2.6.1",
+      "purl": "pkg:hex/plug_cowboy@2.6.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "Apache-2.0"
+    },
+    {
+      "project": "roadmap\\elixir-erlang",
+      "name": "cowboy",
+      "version": "2.10.0",
+      "purl": "pkg:hex/cowboy@2.10.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "ISC"
+    },
+    {
+      "project": "roadmap\\haskell",
+      "name": "aeson",
+      "version": "2.2.1.0",
+      "purl": "pkg:hackage/aeson@2.2.1.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\haskell",
+      "name": "text",
+      "version": "2.0.2",
+      "purl": "pkg:hackage/text@2.0.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "project": "roadmap\\haskell",
+      "name": "bytestring",
+      "version": "0.11.5.2",
+      "purl": "pkg:hackage/bytestring@0.11.5.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "project": "roadmap\\r",
+      "name": "ggplot2",
+      "version": "3.4.4",
+      "purl": "pkg:cran/ggplot2@3.4.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "roadmap\\r",
+      "name": "dplyr",
+      "version": "1.1.4",
+      "purl": "pkg:cran/dplyr@1.1.4",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "roadmap\\r",
+      "name": "tibble",
+      "version": "3.2.1",
+      "purl": "pkg:cran/tibble@3.2.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\dev-dependencies",
+      "name": "dotenv",
+      "version": "16.3.1",
+      "purl": "pkg:npm/dotenv@16.3.1",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "BSD-2-Clause"
+    },
+    {
+      "project": "test-cases\\dev-dependencies",
+      "name": "eslint",
+      "version": "8.56.0",
+      "purl": "pkg:npm/eslint@8.56.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\dev-dependencies",
+      "name": "prettier",
+      "version": "3.1.1",
+      "purl": "pkg:npm/prettier@3.1.1",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\dev-dependencies",
+      "name": "jest",
+      "version": "29.7.0",
+      "purl": "pkg:npm/jest@29.7.0",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\direct-dependencies",
+      "name": "is-number",
+      "version": "7.0.0",
+      "purl": "pkg:npm/is-number@7.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\direct-dependencies",
+      "name": "ms",
+      "version": "2.1.3",
+      "purl": "pkg:npm/ms@2.1.3",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\duplicate-dependencies",
+      "name": "pkg-a",
+      "version": "1.0.0",
+      "purl": "pkg:npm/pkg-a@1.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\duplicate-dependencies",
+      "name": "pkg-b",
+      "version": "1.0.0",
+      "purl": "pkg:npm/pkg-b@1.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\duplicate-dependencies",
+      "name": "semver",
+      "version": "6.3.1",
+      "purl": "pkg:npm/semver@6.3.1",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "ISC"
+    },
+    {
+      "project": "test-cases\\duplicate-dependencies",
+      "name": "semver",
+      "version": "7.5.4",
+      "purl": "pkg:npm/semver@7.5.4",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "ISC"
+    },
+    {
+      "project": "test-cases\\edge-cases",
+      "name": "cycle-a",
+      "version": "1.0.0",
+      "purl": "pkg:npm/cycle-a@1.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\edge-cases",
+      "name": "cycle-b",
+      "version": "1.0.0",
+      "purl": "pkg:npm/cycle-b@1.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\git-dependencies",
+      "name": "left-pad",
+      "version": "1.3.0",
+      "purl": "pkg:npm/left-pad@1.3.0?vcs_url=git%2Bhttps://github.com/stevemao/left-pad.git",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "WTFPL"
+    },
+    {
+      "project": "test-cases\\git-dependencies",
+      "name": "cookie",
+      "version": "0.5.0",
+      "purl": "pkg:npm/cookie@0.5.0?vcs_url=git://github.com/jshttp/cookie.git",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\local-dependencies",
+      "name": "internal-utility-lib",
+      "version": "0.5.0",
+      "purl": "pkg:npm/internal-utility-lib@0.5.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\local-dependencies",
+      "name": "lodash",
+      "version": "4.17.21",
+      "purl": "pkg:npm/lodash@4.17.21",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\optional-dependencies",
+      "name": "chalk",
+      "version": "4.1.2",
+      "purl": "pkg:npm/chalk@4.1.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\optional-dependencies",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\scoped-packages",
+      "name": "@octokit/rest",
+      "version": "20.0.2",
+      "purl": "pkg:npm/%40octokit/rest@20.0.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\scoped-packages",
+      "name": "@nestjs/common",
+      "version": "10.3.0",
+      "purl": "pkg:npm/%40nestjs/common@10.3.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\scoped-packages",
+      "name": "@types/node",
+      "version": "20.10.4",
+      "purl": "pkg:npm/%40types/node@20.10.4",
+      "scope": "optional",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\transitive-dependencies",
+      "name": "express",
+      "version": "4.18.2",
+      "purl": "pkg:npm/express@4.18.2",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\transitive-dependencies",
+      "name": "accepts",
+      "version": "1.3.8",
+      "purl": "pkg:npm/accepts@1.3.8",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\transitive-dependencies",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\transitive-dependencies",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\transitive-dependencies",
+      "name": "depd",
+      "version": "2.0.0",
+      "purl": "pkg:npm/depd@2.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\version-conflicts",
+      "name": "lib-left",
+      "version": "1.0.0",
+      "purl": "pkg:npm/lib-left@1.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\version-conflicts",
+      "name": "lib-right",
+      "version": "1.0.0",
+      "purl": "pkg:npm/lib-right@1.0.0",
+      "scope": "required",
+      "relationship": "direct",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\version-conflicts",
+      "name": "debug",
+      "version": "4.3.4",
+      "purl": "pkg:npm/debug@4.3.4",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\version-conflicts",
+      "name": "debug",
+      "version": "2.6.9",
+      "purl": "pkg:npm/debug@2.6.9",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\version-conflicts",
+      "name": "ms",
+      "version": "2.1.2",
+      "purl": "pkg:npm/ms@2.1.2",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    },
+    {
+      "project": "test-cases\\version-conflicts",
+      "name": "ms",
+      "version": "2.0.0",
+      "purl": "pkg:npm/ms@2.0.0",
+      "scope": "required",
+      "relationship": "transitive",
+      "license": "MIT"
+    }
+  ]
+}

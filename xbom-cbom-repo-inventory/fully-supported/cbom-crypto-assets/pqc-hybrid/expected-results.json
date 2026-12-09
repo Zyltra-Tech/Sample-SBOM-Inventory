@@ -1,0 +1,132 @@
+{
+  "project": "fully-supported/cbom-crypto-assets/pqc-hybrid",
+  "ecosystem": "cbom-pqc",
+  "support_status": "fully_supported",
+  "manifest_files": [],
+  "lockfiles": [],
+  "source_files": [
+    "src/pqc_kem.py"
+  ],
+  "crypto_files": [
+    "configs/pqc-tls.yaml"
+  ],
+  "components": [],
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/ml-kem-768",
+      "name": "ML-KEM-768",
+      "assetType": "algorithm",
+      "location": "src/pqc_kem.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.4.2",
+        "algorithmProperties": {
+          "primitive": "kem",
+          "parameterSetIdentifier": "768",
+          "cryptoFunctions": [
+            "encapsulate",
+            "decapsulate",
+            "keygen"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/ml-dsa-65",
+      "name": "ML-DSA-65",
+      "assetType": "algorithm",
+      "location": "src/pqc_kem.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.3.18",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "65",
+          "cryptoFunctions": [
+            "sign",
+            "verify",
+            "keygen"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/slh-dsa-sha2-128f",
+      "name": "SLH-DSA-SHA2-128f",
+      "assetType": "algorithm",
+      "location": "configs/pqc-tls.yaml",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.3.21",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "128f",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/sha3-256",
+      "name": "SHA3-256",
+      "assetType": "algorithm",
+      "location": "src/pqc_kem.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.2.8",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/protocol/tls-1.3-pqc-hybrid",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "configs/pqc-tls.yaml",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3",
+          "cipherSuites": [
+            {
+              "name": "TLS_AES_256_GCM_SHA384",
+              "algorithms": [
+                "crypto/algorithm/ml-kem-768"
+              ],
+              "identifiers": [
+                "0x13",
+                "0x02"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_components": 0,
+    "direct_dependencies": 0,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 5,
+    "algorithms": 4,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 1
+  }
+}

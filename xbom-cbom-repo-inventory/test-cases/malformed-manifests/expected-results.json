@@ -1,0 +1,33 @@
+{
+  "project": "test-cases/malformed-manifests",
+  "test_category": "malformed-manifests",
+  "description": "Tests parser error recovery and safe failure without engine crash or unhandled exception.",
+  "support_status": "fully_supported",
+  "expected_behavior": "safe_recovery",
+  "components": [],
+  "expected_errors": [
+    {
+      "manifest": "package.json",
+      "error": "JSONDecodeError"
+    },
+    {
+      "manifest": "pom.xml",
+      "error": "XMLSyntaxError"
+    },
+    {
+      "manifest": "go.mod",
+      "error": "GoModSyntaxError"
+    }
+  ],
+  "summary": {
+    "total_components": 0,
+    "direct_dependencies": 0,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

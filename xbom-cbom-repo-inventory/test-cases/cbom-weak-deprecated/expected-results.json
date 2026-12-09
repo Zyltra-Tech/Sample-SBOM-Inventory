@@ -1,0 +1,153 @@
+{
+  "project": "test-cases/cbom-weak-deprecated",
+  "test_category": "cbom-weak-deprecated",
+  "description": "Tests detection of broken hashes (MD5, SHA-1), insecure ciphers/modes (3DES, RC4, AES-128-ECB), and deprecated TLS/SSL protocols.",
+  "support_status": "fully_supported",
+  "source_files": [
+    "src/legacy_crypto.py",
+    "src/legacy_crypto.js"
+  ],
+  "crypto_files": [
+    "configs/legacy-tls.conf"
+  ],
+  "components": [],
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/md5",
+      "name": "MD5",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.2.5",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "128",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/sha1",
+      "name": "SHA-1",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.3.14.3.2.26",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "160",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/3des-cbc",
+      "name": "3DES-CBC",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.3.7",
+        "algorithmProperties": {
+          "primitive": "block-cipher",
+          "parameterSetIdentifier": "168",
+          "mode": "cbc",
+          "padding": "pkcs7",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 80,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/aes-128-ecb",
+      "name": "AES-128-ECB",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.1.1",
+        "algorithmProperties": {
+          "primitive": "block-cipher",
+          "parameterSetIdentifier": "128",
+          "mode": "ecb",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/rc4",
+      "name": "RC4",
+      "assetType": "algorithm",
+      "location": "configs/legacy-tls.conf",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.3.4",
+        "algorithmProperties": {
+          "primitive": "stream-cipher",
+          "parameterSetIdentifier": "128",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/protocol/tls-1.0",
+      "name": "TLSv1.0",
+      "assetType": "protocol",
+      "location": "src/legacy_crypto.py",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.0"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/protocol/ssl-3.0",
+      "name": "SSLv3",
+      "assetType": "protocol",
+      "location": "configs/legacy-tls.conf",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "3.0"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_components": 0,
+    "direct_dependencies": 0,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 7,
+    "algorithms": 5,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 2
+  }
+}

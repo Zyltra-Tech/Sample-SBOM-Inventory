@@ -1,0 +1,135 @@
+{
+  "project": "fully-supported/cbom-crypto-assets/key-material",
+  "ecosystem": "cbom-key-material",
+  "support_status": "fully_supported",
+  "manifest_files": [],
+  "lockfiles": [],
+  "source_files": [
+    "src/key_loader.py"
+  ],
+  "crypto_files": [
+    "keys/ecdsa-p256-public.pem",
+    "keys/rsa-2048-public.pem",
+    "keys/id_ed25519.pub",
+    "keys/jwks.json"
+  ],
+  "components": [],
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/key/ecdsa-p256-pub",
+      "name": "ecdsa-p256-public.pem",
+      "assetType": "related-crypto-material",
+      "location": "keys/ecdsa-p256-public.pem",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "id": "xbom-ec-p256-2026",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/ecdsa-p256",
+          "size": 256,
+          "format": "PEM"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/key/rsa-2048-pub",
+      "name": "rsa-2048-public.pem",
+      "assetType": "related-crypto-material",
+      "location": "keys/rsa-2048-public.pem",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/rsa-2048",
+          "size": 2048,
+          "format": "PEM"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/key/ed25519-ssh-pub",
+      "name": "id_ed25519.pub",
+      "assetType": "related-crypto-material",
+      "location": "keys/id_ed25519.pub",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "id": "xbom-ed25519-2026",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/ed25519",
+          "size": 256,
+          "format": "OpenSSH"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/key/jwks-es256",
+      "name": "jwks.json#xbom-ec-p256-2026",
+      "assetType": "related-crypto-material",
+      "location": "keys/jwks.json",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "id": "xbom-ec-p256-2026",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/ecdsa-p256",
+          "size": 256,
+          "format": "JWK"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/hkdf-sha256",
+      "name": "HKDF-SHA256",
+      "assetType": "algorithm",
+      "location": "src/key_loader.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.2.9",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/key_loader.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.2.9",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_components": 0,
+    "direct_dependencies": 0,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 6,
+    "algorithms": 2,
+    "certificates": 0,
+    "related_crypto_material": 4,
+    "protocols": 0
+  }
+}

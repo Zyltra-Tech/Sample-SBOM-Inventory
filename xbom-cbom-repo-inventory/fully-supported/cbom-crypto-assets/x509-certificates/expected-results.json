@@ -1,0 +1,143 @@
+{
+  "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+  "ecosystem": "cbom-certificates",
+  "support_status": "fully_supported",
+  "manifest_files": [],
+  "lockfiles": [],
+  "source_files": [],
+  "crypto_files": [
+    "certs/api-ecdsa-p256.crt",
+    "certs/ca-rsa-2048.crt",
+    "certs/legacy-rsa-1024.crt",
+    "certs/service.csr"
+  ],
+  "components": [],
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/certificate/api-ecdsa-p256",
+      "name": "api-ecdsa-p256.crt",
+      "assetType": "certificate",
+      "location": "certs/api-ecdsa-p256.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "issuerName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2028-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/ecdsa-p256-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/certificate/ca-rsa-2048",
+      "name": "ca-rsa-2048.crt",
+      "assetType": "certificate",
+      "location": "certs/ca-rsa-2048.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=XBOM Sample Root CA, O=Cybertix Sample, C=US",
+          "issuerName": "CN=XBOM Sample Root CA, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2031-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/rsa-2048-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/certificate/legacy-rsa-1024",
+      "name": "legacy-rsa-1024.crt",
+      "assetType": "certificate",
+      "location": "certs/legacy-rsa-1024.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=legacy.xbom-cbom.local, O=Cybertix Legacy Fixture",
+          "issuerName": "CN=legacy.xbom-cbom.local, O=Cybertix Legacy Fixture",
+          "notValidBefore": "2023-01-01T00:00:00Z",
+          "notValidAfter": "2025-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/rsa-1024-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/ecdsa-p256-sha256",
+      "name": "ECDSA-P256-SHA256",
+      "assetType": "algorithm",
+      "location": "certs/api-ecdsa-p256.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.10045.4.3.2",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/rsa-2048-sha256",
+      "name": "RSA-2048-SHA256",
+      "assetType": "algorithm",
+      "location": "certs/ca-rsa-2048.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.1.1.11",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "2048",
+          "padding": "pkcs1v15",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 112,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/rsa-1024-sha256",
+      "name": "RSA-1024-SHA256",
+      "assetType": "algorithm",
+      "location": "certs/legacy-rsa-1024.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.1.1.11",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "1024",
+          "padding": "pkcs1v15",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 80,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "total_components": 0,
+    "direct_dependencies": 0,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 6,
+    "algorithms": 3,
+    "certificates": 3,
+    "related_crypto_material": 0,
+    "protocols": 0
+  }
+}

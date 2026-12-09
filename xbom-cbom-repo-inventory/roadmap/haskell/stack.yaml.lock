@@ -1,0 +1,6 @@
+resolver: lts-21.25
+packages: []
+extra-deps:
+  - aeson-2.2.1.0@sha256:abcdef,1234
+snapshots:
+  - https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/21/25.yaml

@@ -1,0 +1,703 @@
+{
+  "version": "2.0.0-cbom",
+  "description": "Ground truth mappings for ecosystem, language, and CBOM cryptographic asset detection tests",
+  "total_projects": 61,
+  "matrix": [
+    {
+      "project": "fully-supported\\ai-ml-models\\gguf",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\keras",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\onnx",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\pytorch",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\safetensors",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\ai-ml-models\\tflite",
+      "expected_ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\elf",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\binary-fixtures\\pe",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\c-project",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Makefile"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 2
+    },
+    {
+      "project": "fully-supported\\c-cpp-native\\cpp-project",
+      "expected_ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "CMakeLists.txt"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "fully-supported\\cbom-crypto-assets\\key-material",
+      "expected_ecosystem": "cbom-key-material",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [
+        "keys/ecdsa-p256-public.pem",
+        "keys/rsa-2048-public.pem",
+        "keys/id_ed25519.pub",
+        "keys/jwks.json"
+      ],
+      "crypto_assets_count": 6
+    },
+    {
+      "project": "fully-supported\\cbom-crypto-assets\\pqc-hybrid",
+      "expected_ecosystem": "cbom-pqc",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [
+        "configs/pqc-tls.yaml"
+      ],
+      "crypto_assets_count": 5
+    },
+    {
+      "project": "fully-supported\\cbom-crypto-assets\\tls-ssh-configs",
+      "expected_ecosystem": "cbom-protocols",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [
+        "configs/nginx-tls.conf",
+        "configs/sshd_config",
+        "configs/openssl.cnf"
+      ],
+      "crypto_assets_count": 7
+    },
+    {
+      "project": "fully-supported\\cbom-crypto-assets\\x509-certificates",
+      "expected_ecosystem": "cbom-certificates",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [
+        "certs/api-ecdsa-p256.crt",
+        "certs/ca-rsa-2048.crt",
+        "certs/legacy-rsa-1024.crt",
+        "certs/service.csr"
+      ],
+      "crypto_assets_count": 6
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker-compose",
+      "expected_ecosystem": "docker-compose",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "docker-compose.yml"
+      ],
+      "lockfiles": [],
+      "crypto_files": [
+        "tls/service.crt"
+      ],
+      "crypto_assets_count": 3
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker\\multi-stage",
+      "expected_ecosystem": "docker",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Dockerfile"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker\\pinned-digest",
+      "expected_ecosystem": "docker",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Dockerfile"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\containers-iac\\docker\\single-stage",
+      "expected_ecosystem": "docker",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Dockerfile"
+      ],
+      "lockfiles": [],
+      "crypto_files": [
+        "nginx-tls.conf"
+      ],
+      "crypto_assets_count": 3
+    },
+    {
+      "project": "fully-supported\\containers-iac\\github-actions",
+      "expected_ecosystem": "github-actions",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/security.yml"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\containers-iac\\kubernetes",
+      "expected_ecosystem": "kubernetes",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "deployment.yaml",
+        "service.yaml",
+        "tls-secret.yaml"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 3
+    },
+    {
+      "project": "fully-supported\\dotnet",
+      "expected_ecosystem": "nuget",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "SampleApp.csproj",
+        "packages.config"
+      ],
+      "lockfiles": [
+        "packages.lock.json"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "fully-supported\\golang\\sample-app",
+      "expected_ecosystem": "golang",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "go.mod"
+      ],
+      "lockfiles": [
+        "go.sum"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 5
+    },
+    {
+      "project": "fully-supported\\java-maven\\gradle-project",
+      "expected_ecosystem": "maven",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "build.gradle"
+      ],
+      "lockfiles": [
+        "gradle.lockfile"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 3
+    },
+    {
+      "project": "fully-supported\\java-maven\\jar-metadata",
+      "expected_ecosystem": "maven",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "MANIFEST.MF",
+        "pom.properties",
+        "sample-library-1.5.0.jar"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "fully-supported\\java-maven\\parent-pom-app",
+      "expected_ecosystem": "maven",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "pom.xml",
+        "core/pom.xml",
+        "api/pom.xml"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 2
+    },
+    {
+      "project": "fully-supported\\java-maven\\simple-app",
+      "expected_ecosystem": "maven",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "pom.xml"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\bun-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "bun.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 2
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\npm-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "package-lock.json"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\pnpm-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "pnpm-lock.yaml"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 2
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\shrinkwrap-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "npm-shrinkwrap.json"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 1
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-berry-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json",
+        ".yarnrc.yml"
+      ],
+      "lockfiles": [
+        "yarn.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 2
+    },
+    {
+      "project": "fully-supported\\javascript-typescript\\yarn-classic-project",
+      "expected_ecosystem": "npm",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "package.json"
+      ],
+      "lockfiles": [
+        "yarn.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 3
+    },
+    {
+      "project": "fully-supported\\php",
+      "expected_ecosystem": "composer",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "composer.json"
+      ],
+      "lockfiles": [
+        "composer.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "fully-supported\\python\\pip-project",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "requirements.txt",
+        "requirements.in",
+        "constraints.txt",
+        "requirements-dev.txt"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "fully-supported\\python\\pipenv-project",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Pipfile"
+      ],
+      "lockfiles": [
+        "Pipfile.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 3
+    },
+    {
+      "project": "fully-supported\\python\\poetry-project",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "pyproject.toml"
+      ],
+      "lockfiles": [
+        "poetry.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 2
+    },
+    {
+      "project": "fully-supported\\python\\uv-project",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "pyproject.toml"
+      ],
+      "lockfiles": [
+        "uv.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 2
+    },
+    {
+      "project": "fully-supported\\python\\wheel-metadata",
+      "expected_ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "METADATA",
+        "xbom_sample_library-1.0.0-py3-none-any.whl"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "fully-supported\\ruby",
+      "expected_ecosystem": "rubygems",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Gemfile"
+      ],
+      "lockfiles": [
+        "Gemfile.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "fully-supported\\rust\\sample-workspace",
+      "expected_ecosystem": "cargo",
+      "support_status": "fully_supported",
+      "manifest_files": [
+        "Cargo.toml",
+        "crates/core/Cargo.toml",
+        "crates/cli/Cargo.toml"
+      ],
+      "lockfiles": [
+        "Cargo.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 6
+    },
+    {
+      "project": "fully-supported\\swift-objectivec",
+      "expected_ecosystem": "swift-pm-cocoapods",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [
+        "Package.resolved",
+        "Podfile.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 4
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\conan",
+      "expected_ecosystem": "conan",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "conanfile.txt"
+      ],
+      "lockfiles": [
+        "conan.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "roadmap\\cpp-package-managers\\vcpkg",
+      "expected_ecosystem": "vcpkg",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "vcpkg.json"
+      ],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "roadmap\\dart-flutter",
+      "expected_ecosystem": "pub",
+      "support_status": "roadmap",
+      "manifest_files": [
+        "pubspec.yaml"
+      ],
+      "lockfiles": [
+        "pubspec.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "roadmap\\elixir-erlang",
+      "expected_ecosystem": "hex",
+      "support_status": "roadmap",
+      "manifest_files": [],
+      "lockfiles": [
+        "mix.lock",
+        "rebar.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "roadmap\\haskell",
+      "expected_ecosystem": "hackage",
+      "support_status": "roadmap",
+      "manifest_files": [],
+      "lockfiles": [
+        "cabal.project.freeze",
+        "stack.yaml.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "roadmap\\r",
+      "expected_ecosystem": "cran",
+      "support_status": "roadmap",
+      "manifest_files": [],
+      "lockfiles": [
+        "renv.lock"
+      ],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\cbom-multi-layer-tls",
+      "expected_ecosystem": "cbom-multi-layer-tls",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [
+        "configs/envoy-tls.yaml",
+        "certs/edge-tls.crt"
+      ],
+      "crypto_assets_count": 5
+    },
+    {
+      "project": "test-cases\\cbom-quantum-vulnerable",
+      "expected_ecosystem": "cbom-quantum-vulnerable",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 6
+    },
+    {
+      "project": "test-cases\\cbom-weak-deprecated",
+      "expected_ecosystem": "cbom-weak-deprecated",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [
+        "configs/legacy-tls.conf"
+      ],
+      "crypto_assets_count": 7
+    },
+    {
+      "project": "test-cases\\dev-dependencies",
+      "expected_ecosystem": "dev-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\direct-dependencies",
+      "expected_ecosystem": "direct-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\duplicate-dependencies",
+      "expected_ecosystem": "duplicate-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\edge-cases",
+      "expected_ecosystem": "edge-cases",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\git-dependencies",
+      "expected_ecosystem": "git-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\local-dependencies",
+      "expected_ecosystem": "local-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\malformed-manifests",
+      "expected_ecosystem": "malformed-manifests",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\optional-dependencies",
+      "expected_ecosystem": "optional-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\scoped-packages",
+      "expected_ecosystem": "scoped-packages",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\transitive-dependencies",
+      "expected_ecosystem": "transitive-dependencies",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    },
+    {
+      "project": "test-cases\\version-conflicts",
+      "expected_ecosystem": "version-conflicts",
+      "support_status": "fully_supported",
+      "manifest_files": [],
+      "lockfiles": [],
+      "crypto_files": [],
+      "crypto_assets_count": 0
+    }
+  ]
+}

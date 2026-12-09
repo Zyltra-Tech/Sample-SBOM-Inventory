@@ -1,0 +1,1091 @@
+{
+  "version": "1.0.0",
+  "description": "Ground truth dependency hierarchy graph edges",
+  "projects": {
+    "fully-supported/ai-ml-models/gguf": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/ai-ml-models/keras": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/ai-ml-models/onnx": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/ai-ml-models/pytorch": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/ai-ml-models/safetensors": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/ai-ml-models/tflite": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/c-cpp-native/binary-fixtures/elf": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "fully-supported/c-cpp-native/binary-fixtures/elf",
+          "to": "libc.so.6",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/binary-fixtures/elf",
+          "to": "libssl.so.3",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/binary-fixtures/elf",
+          "to": "libcrypto.so.3",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/c-cpp-native/binary-fixtures/pe": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "fully-supported/c-cpp-native/binary-fixtures/pe",
+          "to": "KERNEL32.dll",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/binary-fixtures/pe",
+          "to": "USER32.dll",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/binary-fixtures/pe",
+          "to": "WS2_32.dll",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/c-cpp-native/c-project": {
+      "edges_count": 4,
+      "edges": [
+        {
+          "from": "fully-supported/c-cpp-native/c-project",
+          "to": "libc.so.6",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/c-project",
+          "to": "libcurl.so.4",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/c-project",
+          "to": "libssl.so.3",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/c-project",
+          "to": "libcrypto.so.3",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/c-cpp-native/cpp-project": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "fully-supported/c-cpp-native/cpp-project",
+          "to": "OpenSSL",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/c-cpp-native/cpp-project",
+          "to": "ZLIB",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/containers-iac/docker/multi-stage": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/containers-iac/docker/pinned-digest": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/containers-iac/docker/single-stage": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/containers-iac/docker-compose": {
+      "edges_count": 4,
+      "edges": [
+        {
+          "from": "fully-supported/containers-iac/docker-compose",
+          "to": "nginx",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/docker-compose",
+          "to": "node",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/docker-compose",
+          "to": "postgres",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/docker-compose",
+          "to": "redis",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/containers-iac/github-actions": {
+      "edges_count": 6,
+      "edges": [
+        {
+          "from": "fully-supported/containers-iac/github-actions",
+          "to": "actions/checkout",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/github-actions",
+          "to": "actions/setup-node",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/github-actions",
+          "to": "actions/cache",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/github-actions",
+          "to": "github/codeql-action/analyze",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/github-actions",
+          "to": "aquasecurity/trivy-action",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/github-actions",
+          "to": "github/codeql-action/upload-sarif",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/containers-iac/kubernetes": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "fully-supported/containers-iac/kubernetes",
+          "to": "python",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/containers-iac/kubernetes",
+          "to": "envoyproxy/envoy",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/golang/sample-app": {
+      "edges_count": 9,
+      "edges": [
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "github.com/gin-contrib/sse",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "github.com/go-playground/validator/v10",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "github.com/mattn/go-isatty",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "github.com/pelletier/go-toml/v2",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "github.com/ugorji/go/codec",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "go.uber.org/multierr",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "golang.org/x/net",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "golang.org/x/sys",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "github.com/gin-gonic/gin",
+          "to": "google.golang.org/protobuf",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/java-maven/jar-metadata": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "fully-supported/java-maven/parent-pom-app": {
+      "edges_count": 7,
+      "edges": [
+        {
+          "from": "fully-supported/java-maven/parent-pom-app",
+          "to": "com.xbom.samples.multimodule:core",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/parent-pom-app",
+          "to": "com.xbom.samples.multimodule:api",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/parent-pom-app",
+          "to": "org.slf4j:slf4j-api",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/parent-pom-app",
+          "to": "com.google.guava:guava",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/parent-pom-app",
+          "to": "org.apache.commons:commons-lang3",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/parent-pom-app",
+          "to": "com.google.code.gson:gson",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/parent-pom-app",
+          "to": "org.junit.jupiter:junit-jupiter",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/java-maven/simple-app": {
+      "edges_count": 7,
+      "edges": [
+        {
+          "from": "fully-supported/java-maven/simple-app",
+          "to": "org.springframework.boot:spring-boot-starter-web",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/simple-app",
+          "to": "org.springframework.boot:spring-boot-starter-data-jpa",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/simple-app",
+          "to": "com.fasterxml.jackson.core:jackson-databind",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/simple-app",
+          "to": "com.h2database:h2",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/simple-app",
+          "to": "org.projectlombok:lombok",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/simple-app",
+          "to": "org.springframework.boot:spring-boot-starter-test",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/java-maven/simple-app",
+          "to": "org.mockito:mockito-core",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/javascript-typescript/npm-project": {
+      "edges_count": 6,
+      "edges": [
+        {
+          "from": "cors",
+          "to": "accepts",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "cors",
+          "to": "bytes",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "cors",
+          "to": "content-type",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "cors",
+          "to": "debug",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "cors",
+          "to": "depd",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "cors",
+          "to": "statuses",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/javascript-typescript/shrinkwrap-project": {
+      "edges_count": 4,
+      "edges": [
+        {
+          "from": "fastify",
+          "to": "fast-json-stringify",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastify",
+          "to": "find-my-way",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastify",
+          "to": "pino-std-serializers",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastify",
+          "to": "quick-format-unescaped",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/javascript-typescript/yarn-berry-project": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "commander",
+          "to": "lru-cache",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "commander",
+          "to": "yallist",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/javascript-typescript/yarn-classic-project": {
+      "edges_count": 12,
+      "edges": [
+        {
+          "from": "axios",
+          "to": "ansi-styles",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "asynckit",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "color-convert",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "color-name",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "combined-stream",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "delayed-stream",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "follow-redirects",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "form-data",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "mime-db",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "mime-types",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "proxy-from-env",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "axios",
+          "to": "supports-color",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/python/pip-project": {
+      "edges_count": 11,
+      "edges": [
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "pandas",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "numpy",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "requests",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "python-dateutil",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "click",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "pyyaml",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "pytest",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "pytest-cov",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "black",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "mypy",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/pip-project",
+          "to": "flake8",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/python/pipenv-project": {
+      "edges_count": 9,
+      "edges": [
+        {
+          "from": "flask",
+          "to": "blinker",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "click",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "itsdangerous",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "jinja2",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "markupsafe",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "packaging",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "werkzeug",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "iniconfig",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "flask",
+          "to": "pluggy",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/python/poetry-project": {
+      "edges_count": 13,
+      "edges": [
+        {
+          "from": "fastapi",
+          "to": "anyio",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "certifi",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "click",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "h11",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "httpcore",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "idna",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "iniconfig",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "packaging",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "pluggy",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "pydantic-core",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "sniffio",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "starlette",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fastapi",
+          "to": "typing-extensions",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/python/wheel-metadata": {
+      "edges_count": 4,
+      "edges": [
+        {
+          "from": "fully-supported/python/wheel-metadata",
+          "to": "urllib3",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/wheel-metadata",
+          "to": "certifi",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/wheel-metadata",
+          "to": "cryptography",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "fully-supported/python/wheel-metadata",
+          "to": "pytest",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "fully-supported/rust/sample-workspace": {
+      "edges_count": 9,
+      "edges": [
+        {
+          "from": "anyhow",
+          "to": "anstyle",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "clap_builder",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "clap_derive",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "clap_lex",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "proc-macro2",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "quote",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "serde_derive",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "syn",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "anyhow",
+          "to": "unicode-ident",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/cpp-package-managers/conan": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "roadmap/cpp-package-managers/conan",
+          "to": "fmt",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/cpp-package-managers/conan",
+          "to": "boost",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/cpp-package-managers/conan",
+          "to": "openssl",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/cpp-package-managers/vcpkg": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "roadmap/cpp-package-managers/vcpkg",
+          "to": "fmt",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/cpp-package-managers/vcpkg",
+          "to": "nlohmann-json",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/cpp-package-managers/vcpkg",
+          "to": "zlib",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/dart-flutter": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "http",
+          "to": "async",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "http",
+          "to": "http_parser",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/dotnet": {
+      "edges_count": 1,
+      "edges": [
+        {
+          "from": "Newtonsoft.Json",
+          "to": "Serilog",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/elixir-erlang": {
+      "edges_count": 1,
+      "edges": [
+        {
+          "from": "jason",
+          "to": "cowboy",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/haskell": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "roadmap/haskell",
+          "to": "aeson",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/haskell",
+          "to": "text",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/haskell",
+          "to": "bytestring",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/php": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "guzzlehttp/guzzle",
+          "to": "guzzlehttp/promises",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "guzzlehttp/guzzle",
+          "to": "guzzlehttp/psr7",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "guzzlehttp/guzzle",
+          "to": "psr/log",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/r": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "roadmap/r",
+          "to": "ggplot2",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/r",
+          "to": "dplyr",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/r",
+          "to": "tibble",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/ruby": {
+      "edges_count": 5,
+      "edges": [
+        {
+          "from": "roadmap/ruby",
+          "to": "rails",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/ruby",
+          "to": "pg",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/ruby",
+          "to": "puma",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/ruby",
+          "to": "jwt",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/ruby",
+          "to": "rspec-rails",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "roadmap/swift-objectivec": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "roadmap/swift-objectivec",
+          "to": "alamofire",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/swift-objectivec",
+          "to": "swiftyjson",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "roadmap/swift-objectivec",
+          "to": "SnapKit",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/dev-dependencies": {
+      "edges_count": 4,
+      "edges": [
+        {
+          "from": "test-cases/dev-dependencies",
+          "to": "dotenv",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/dev-dependencies",
+          "to": "eslint",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/dev-dependencies",
+          "to": "prettier",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/dev-dependencies",
+          "to": "jest",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/direct-dependencies": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "test-cases/direct-dependencies",
+          "to": "is-number",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/direct-dependencies",
+          "to": "ms",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/duplicate-dependencies": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "pkg-a",
+          "to": "semver",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "pkg-a",
+          "to": "semver",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/edge-cases": {
+      "edges_count": 1,
+      "edges": [
+        {
+          "from": "cycle-a",
+          "to": "cycle-b",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/git-dependencies": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "test-cases/git-dependencies",
+          "to": "left-pad",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/git-dependencies",
+          "to": "cookie",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/local-dependencies": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "test-cases/local-dependencies",
+          "to": "internal-utility-lib",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/local-dependencies",
+          "to": "lodash",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/malformed-manifests": {
+      "edges_count": 0,
+      "edges": []
+    },
+    "test-cases/optional-dependencies": {
+      "edges_count": 2,
+      "edges": [
+        {
+          "from": "test-cases/optional-dependencies",
+          "to": "chalk",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/optional-dependencies",
+          "to": "fsevents",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/scoped-packages": {
+      "edges_count": 3,
+      "edges": [
+        {
+          "from": "test-cases/scoped-packages",
+          "to": "@octokit/rest",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/scoped-packages",
+          "to": "@nestjs/common",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "test-cases/scoped-packages",
+          "to": "@types/node",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    },
+    "test-cases/transitive-dependencies": {
+      "edges_count": 4,
+      "edges": [
+        {
+          "from": "express",
+          "to": "accepts"
+        },
+        {
+          "from": "express",
+          "to": "depd"
+        },
+        {
+          "from": "accepts",
+          "to": "mime-types"
+        },
+        {
+          "from": "mime-types",
+          "to": "mime-db"
+        }
+      ]
+    },
+    "test-cases/version-conflicts": {
+      "edges_count": 4,
+      "edges": [
+        {
+          "from": "lib-left",
+          "to": "debug",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "lib-left",
+          "to": "debug",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "lib-left",
+          "to": "ms",
+          "type": "DEPENDS_ON"
+        },
+        {
+          "from": "lib-left",
+          "to": "ms",
+          "type": "DEPENDS_ON"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sample-api-deployment
+  labels:
+    app: sample-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: sample-api
+  template:
+    metadata:
+      labels:
+        app: sample-api
+    spec:
+      containers:
+      - name: api-container
+        image: python:3.12.1-slim
+        ports:
+        - containerPort: 8000
+      - name: sidecar-proxy
+        image: envoyproxy/envoy:v1.28.0
+        ports:
+        - containerPort: 10000

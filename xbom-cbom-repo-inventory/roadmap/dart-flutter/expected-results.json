@@ -1,0 +1,75 @@
+{
+  "project": "roadmap/dart-flutter",
+  "ecosystem": "pub",
+  "support_status": "roadmap",
+  "manifest_files": [
+    "pubspec.yaml"
+  ],
+  "lockfiles": [
+    "pubspec.lock"
+  ],
+  "source_files": [
+    "lib/main.dart"
+  ],
+  "components": [
+    {
+      "name": "http",
+      "version": "1.1.2",
+      "purl": "pkg:pub/http@1.1.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "path",
+      "version": "1.8.3",
+      "purl": "pkg:pub/path@1.8.3",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "intl",
+      "version": "0.19.0",
+      "purl": "pkg:pub/intl@0.19.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "test",
+      "version": "1.24.9",
+      "purl": "pkg:pub/test@1.24.9",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "async",
+      "version": "2.11.0",
+      "purl": "pkg:pub/async@2.11.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    },
+    {
+      "name": "http_parser",
+      "version": "4.0.2",
+      "purl": "pkg:pub/http_parser@4.0.2",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "summary": {
+    "total_components": 6,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 2,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

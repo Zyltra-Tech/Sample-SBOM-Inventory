@@ -1,0 +1,8 @@
+{
+  "name": "xbom-test-local-deps",
+  "version": "1.0.0",
+  "dependencies": {
+    "internal-utility-lib": "file:./local-lib",
+    "lodash": "4.17.21"
+  }
+}

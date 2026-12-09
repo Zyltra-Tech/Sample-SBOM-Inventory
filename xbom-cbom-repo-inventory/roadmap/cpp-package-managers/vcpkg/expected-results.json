@@ -1,0 +1,47 @@
+{
+  "project": "roadmap/cpp-package-managers/vcpkg",
+  "ecosystem": "vcpkg",
+  "support_status": "roadmap",
+  "manifest_files": [
+    "vcpkg.json"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "fmt",
+      "version": "latest",
+      "purl": "pkg:vcpkg/fmt@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "nlohmann-json",
+      "version": "latest",
+      "purl": "pkg:vcpkg/nlohmann-json@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "zlib",
+      "version": "latest",
+      "purl": "pkg:vcpkg/zlib@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Zlib"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

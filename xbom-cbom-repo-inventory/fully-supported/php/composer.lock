@@ -1,0 +1,101 @@
+{
+  "_readme": [
+    "This file locks dependencies for composer."
+  ],
+  "content-hash": "abcdef1234567890abcdef1234567890",
+  "packages": [
+    {
+      "name": "guzzlehttp/guzzle",
+      "version": "7.8.1",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/guzzle/guzzle.git",
+        "reference": "4d04274ea3d083ee3746c1d4f33b365045b7f9c2"
+      },
+      "license": [
+        "MIT"
+      ],
+      "require": {
+        "guzzlehttp/promises": "^1.5.3 || ^2.0.1",
+        "guzzlehttp/psr7": "^1.9.1 || ^2.5.1"
+      }
+    },
+    {
+      "name": "guzzlehttp/promises",
+      "version": "2.0.2",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/guzzle/promises.git",
+        "reference": "7ca38472a6e113c45f66b842763725e36148636b"
+      },
+      "license": [
+        "MIT"
+      ]
+    },
+    {
+      "name": "guzzlehttp/psr7",
+      "version": "2.6.2",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/guzzle/psr7.git",
+        "reference": "45b30f99ac27b5ca93cb4831afe16285f57b8221"
+      },
+      "license": [
+        "MIT"
+      ]
+    },
+    {
+      "name": "monolog/monolog",
+      "version": "3.5.0",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/Seldaek/monolog.git",
+        "reference": "411ecc9f379e86f0ff145a38b577366e904dd880"
+      },
+      "license": [
+        "MIT"
+      ],
+      "require": {
+        "psr/log": "^3.0"
+      }
+    },
+    {
+      "name": "psr/log",
+      "version": "3.0.0",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/php-fig/log.git",
+        "reference": "fe5ea303b0887d5caefd3d431c3e61ad47037001"
+      },
+      "license": [
+        "MIT"
+      ]
+    },
+    {
+      "name": "symfony/yaml",
+      "version": "6.4.0",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/symfony/yaml.git",
+        "reference": "4f9c5d0705f410ef50d755743b5735160b73c2a8"
+      },
+      "license": [
+        "MIT"
+      ]
+    }
+  ],
+  "packages-dev": [
+    {
+      "name": "phpunit/phpunit",
+      "version": "10.5.2",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/sebastianbergmann/phpunit.git",
+        "reference": "63f45c43d7c385c54839885834893fa91bbbe61c"
+      },
+      "license": [
+        "BSD-3-Clause"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "project": "test-cases/version-conflicts",
+  "test_category": "version-conflicts",
+  "description": "Tests resolution of conflicting nested version constraints.",
+  "support_status": "fully_supported",
+  "components": [
+    {
+      "name": "lib-left",
+      "version": "1.0.0",
+      "purl": "pkg:npm/lib-left@1.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "lib-right",
+      "version": "1.0.0",
+      "purl": "pkg:npm/lib-right@1.0.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "debug",
+      "version": "4.3.4",
+      "purl": "pkg:npm/debug@4.3.4",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "debug",
+      "version": "2.6.9",
+      "purl": "pkg:npm/debug@2.6.9",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "ms",
+      "version": "2.1.2",
+      "purl": "pkg:npm/ms@2.1.2",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "ms",
+      "version": "2.0.0",
+      "purl": "pkg:npm/ms@2.0.0",
+      "relationship": "transitive",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 6,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 4,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

@@ -1,0 +1,84 @@
+{
+  "project": "fully-supported/javascript-typescript/bun-project",
+  "ecosystem": "npm",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "package.json"
+  ],
+  "lockfiles": [
+    "bun.lock"
+  ],
+  "source_files": [
+    "src/index.ts",
+    "src/crypto.ts"
+  ],
+  "components": [
+    {
+      "name": "elysia",
+      "version": "0.8.9",
+      "purl": "pkg:npm/elysia@0.8.9",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "chalk",
+      "version": "4.1.2",
+      "purl": "pkg:npm/chalk@4.1.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 2,
+    "direct_dependencies": 2,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 2,
+    "algorithms": 2,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/crypto.ts",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "bom-ref": "crypto/algorithm/sha512",
+      "name": "SHA-512",
+      "assetType": "algorithm",
+      "location": "src/crypto.ts",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "512",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 512,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "2.16.840.1.101.3.4.2.3"
+      }
+    }
+  ]
+}

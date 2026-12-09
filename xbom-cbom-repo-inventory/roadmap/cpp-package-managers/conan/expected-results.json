@@ -1,0 +1,49 @@
+{
+  "project": "roadmap/cpp-package-managers/conan",
+  "ecosystem": "conan",
+  "support_status": "roadmap",
+  "manifest_files": [
+    "conanfile.txt"
+  ],
+  "lockfiles": [
+    "conan.lock"
+  ],
+  "source_files": [],
+  "components": [
+    {
+      "name": "fmt",
+      "version": "10.1.1",
+      "purl": "pkg:conan/fmt@10.1.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "boost",
+      "version": "1.83.0",
+      "purl": "pkg:conan/boost@1.83.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "BSL-1.0"
+    },
+    {
+      "name": "openssl",
+      "version": "3.1.4",
+      "purl": "pkg:conan/openssl@3.1.4",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

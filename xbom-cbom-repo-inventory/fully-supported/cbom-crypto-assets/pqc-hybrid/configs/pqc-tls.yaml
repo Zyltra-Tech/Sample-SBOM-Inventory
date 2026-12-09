@@ -1,0 +1,17 @@
+tls:
+  minVersion: "TLSv1.3"
+  keyExchangeGroups:
+    - "X25519MLKEM768"
+    - "ML-KEM-768"
+    - "X25519"
+  signatureAlgorithms:
+    - "ML-DSA-65"
+    - "SLH-DSA-SHA2-128f"
+    - "ECDSA-P256"
+  cipherSuites:
+    - "TLS_AES_256_GCM_SHA384"
+  compliance:
+    nistPqcStandard:
+      - "FIPS-203"
+      - "FIPS-204"
+      - "FIPS-205"

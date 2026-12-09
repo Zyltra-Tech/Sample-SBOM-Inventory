@@ -1,0 +1,58 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "xbom-sample-inventory-baseline",
+  "documentNamespace": "http://spdx.org/spdxdocs/xbom-sample-inventory-2024-12-01",
+  "creationInfo": {
+    "created": "2024-12-01T00:00:00Z",
+    "creators": [
+      "Tool: XBOM Engine 2.0.0",
+      "Organization: Cybertix"
+    ]
+  },
+  "packages": [
+    {
+      "name": "express",
+      "SPDXID": "SPDXRef-Package-npm-express-4.18.2",
+      "versionInfo": "4.18.2",
+      "downloadLocation": "https://registry.npmjs.org/express/-/express-4.18.2.tgz",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/express@4.18.2"
+        }
+      ]
+    },
+    {
+      "name": "pandas",
+      "SPDXID": "SPDXRef-Package-pypi-pandas-2.1.4",
+      "versionInfo": "2.1.4",
+      "downloadLocation": "https://pypi.org/project/pandas/2.1.4/",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pandas@2.1.4"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Package-npm-express-4.18.2",
+      "relationshipType": "DESCRIBES"
+    },
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Package-pypi-pandas-2.1.4",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}

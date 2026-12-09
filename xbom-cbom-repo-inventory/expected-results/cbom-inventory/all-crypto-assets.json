@@ -1,0 +1,2603 @@
+{
+  "version": "1.0.0",
+  "description": "Consolidated catalog of all expected repository-level CBOM cryptographic assets",
+  "total_crypto_assets": 126,
+  "by_asset_type": {
+    "algorithm": 100,
+    "certificate": 5,
+    "related-crypto-material": 5,
+    "protocol": 16
+  },
+  "crypto_assets": [
+    {
+      "project": "fully-supported/ai-ml-models/gguf",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "expected-results.json",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/ai-ml-models/keras",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "expected-results.json",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/ai-ml-models/onnx",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "expected-results.json",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/ai-ml-models/pytorch",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "expected-results.json",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/ai-ml-models/safetensors",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "expected-results.json",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/ai-ml-models/tflite",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "expected-results.json",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/c-cpp-native/c-project",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "src/crypto.c",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/c-cpp-native/c-project",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "src/crypto.c",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/c-cpp-native/cpp-project",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "src/engine.cpp",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/c-cpp-native/cpp-project",
+      "bom-ref": "crypto/algorithm/chacha20-poly1305",
+      "name": "ChaCha20-Poly1305",
+      "assetType": "algorithm",
+      "location": "src/crypto.cpp",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "fully-supported/c-cpp-native/cpp-project",
+      "bom-ref": "crypto/algorithm/sha384",
+      "name": "SHA-384",
+      "assetType": "algorithm",
+      "location": "src/crypto.cpp",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "384",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 384,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "2.16.840.1.101.3.4.2.2"
+      }
+    },
+    {
+      "project": "fully-supported/c-cpp-native/cpp-project",
+      "bom-ref": "crypto/algorithm/ed25519",
+      "name": "Ed25519",
+      "assetType": "algorithm",
+      "location": "src/crypto.cpp",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "Ed25519",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.3.101.112"
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/key-material",
+      "bom-ref": "crypto/key/ecdsa-p256-pub",
+      "name": "ecdsa-p256-public.pem",
+      "assetType": "related-crypto-material",
+      "location": "keys/ecdsa-p256-public.pem",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "id": "xbom-ec-p256-2026",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/ecdsa-p256",
+          "size": 256,
+          "format": "PEM"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/key-material",
+      "bom-ref": "crypto/key/rsa-2048-pub",
+      "name": "rsa-2048-public.pem",
+      "assetType": "related-crypto-material",
+      "location": "keys/rsa-2048-public.pem",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/rsa-2048",
+          "size": 2048,
+          "format": "PEM"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/key-material",
+      "bom-ref": "crypto/key/ed25519-ssh-pub",
+      "name": "id_ed25519.pub",
+      "assetType": "related-crypto-material",
+      "location": "keys/id_ed25519.pub",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "id": "xbom-ed25519-2026",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/ed25519",
+          "size": 256,
+          "format": "OpenSSH"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/key-material",
+      "bom-ref": "crypto/key/jwks-es256",
+      "name": "jwks.json#xbom-ec-p256-2026",
+      "assetType": "related-crypto-material",
+      "location": "keys/jwks.json",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "id": "xbom-ec-p256-2026",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/ecdsa-p256",
+          "size": 256,
+          "format": "JWK"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/key-material",
+      "bom-ref": "crypto/algorithm/hkdf-sha256",
+      "name": "HKDF-SHA256",
+      "assetType": "algorithm",
+      "location": "src/key_loader.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.2.9",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/key-material",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/key_loader.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.2.9",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/pqc-hybrid",
+      "bom-ref": "crypto/algorithm/ml-kem-768",
+      "name": "ML-KEM-768",
+      "assetType": "algorithm",
+      "location": "src/pqc_kem.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.4.2",
+        "algorithmProperties": {
+          "primitive": "kem",
+          "parameterSetIdentifier": "768",
+          "cryptoFunctions": [
+            "encapsulate",
+            "decapsulate",
+            "keygen"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/pqc-hybrid",
+      "bom-ref": "crypto/algorithm/ml-dsa-65",
+      "name": "ML-DSA-65",
+      "assetType": "algorithm",
+      "location": "src/pqc_kem.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.3.18",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "65",
+          "cryptoFunctions": [
+            "sign",
+            "verify",
+            "keygen"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/pqc-hybrid",
+      "bom-ref": "crypto/algorithm/slh-dsa-sha2-128f",
+      "name": "SLH-DSA-SHA2-128f",
+      "assetType": "algorithm",
+      "location": "configs/pqc-tls.yaml",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.3.21",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "128f",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/pqc-hybrid",
+      "bom-ref": "crypto/algorithm/sha3-256",
+      "name": "SHA3-256",
+      "assetType": "algorithm",
+      "location": "src/pqc_kem.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.2.8",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/pqc-hybrid",
+      "bom-ref": "crypto/protocol/tls-1.3-pqc-hybrid",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "configs/pqc-tls.yaml",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3",
+          "cipherSuites": [
+            {
+              "name": "TLS_AES_256_GCM_SHA384",
+              "algorithms": [
+                "crypto/algorithm/ml-kem-768"
+              ],
+              "identifiers": [
+                "0x13",
+                "0x02"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "configs/nginx-tls.conf",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3",
+          "cipherSuites": [
+            {
+              "name": "TLS_AES_256_GCM_SHA384",
+              "algorithms": [
+                "crypto/algorithm/aes-256-gcm",
+                "crypto/algorithm/sha384"
+              ],
+              "identifiers": [
+                "0x13",
+                "0x02"
+              ]
+            },
+            {
+              "name": "TLS_CHACHA20_POLY1305_SHA256",
+              "algorithms": [
+                "crypto/algorithm/chacha20-poly1305",
+                "crypto/algorithm/sha256"
+              ],
+              "identifiers": [
+                "0x13",
+                "0x03"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "bom-ref": "crypto/protocol/tls-1.2",
+      "name": "TLSv1.2",
+      "assetType": "protocol",
+      "location": "configs/nginx-tls.conf",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.2",
+          "cipherSuites": [
+            {
+              "name": "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+              "algorithms": [
+                "crypto/algorithm/x25519",
+                "crypto/algorithm/ecdsa-p256",
+                "crypto/algorithm/aes-256-gcm",
+                "crypto/algorithm/sha384"
+              ],
+              "identifiers": [
+                "0xC0",
+                "0x2C"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "bom-ref": "crypto/protocol/ssh-2.0",
+      "name": "SSHv2",
+      "assetType": "protocol",
+      "location": "configs/sshd_config",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "ssh",
+          "version": "2.0"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "configs/openssl.cnf",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.1.46",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "bom-ref": "crypto/algorithm/chacha20-poly1305",
+      "name": "ChaCha20-Poly1305",
+      "assetType": "algorithm",
+      "location": "configs/sshd_config",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "bom-ref": "crypto/algorithm/x25519",
+      "name": "X25519",
+      "assetType": "algorithm",
+      "location": "configs/nginx-tls.conf",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.3.101.110",
+        "algorithmProperties": {
+          "primitive": "key-agree",
+          "curve": "X25519",
+          "cryptoFunctions": [
+            "keyderive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "bom-ref": "crypto/algorithm/ed25519",
+      "name": "Ed25519",
+      "assetType": "algorithm",
+      "location": "configs/sshd_config",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.3.101.112",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "Ed25519",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+      "bom-ref": "crypto/certificate/api-ecdsa-p256",
+      "name": "api-ecdsa-p256.crt",
+      "assetType": "certificate",
+      "location": "certs/api-ecdsa-p256.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "issuerName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2028-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/ecdsa-p256-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+      "bom-ref": "crypto/certificate/ca-rsa-2048",
+      "name": "ca-rsa-2048.crt",
+      "assetType": "certificate",
+      "location": "certs/ca-rsa-2048.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=XBOM Sample Root CA, O=Cybertix Sample, C=US",
+          "issuerName": "CN=XBOM Sample Root CA, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2031-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/rsa-2048-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+      "bom-ref": "crypto/certificate/legacy-rsa-1024",
+      "name": "legacy-rsa-1024.crt",
+      "assetType": "certificate",
+      "location": "certs/legacy-rsa-1024.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=legacy.xbom-cbom.local, O=Cybertix Legacy Fixture",
+          "issuerName": "CN=legacy.xbom-cbom.local, O=Cybertix Legacy Fixture",
+          "notValidBefore": "2023-01-01T00:00:00Z",
+          "notValidAfter": "2025-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/rsa-1024-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+      "bom-ref": "crypto/algorithm/ecdsa-p256-sha256",
+      "name": "ECDSA-P256-SHA256",
+      "assetType": "algorithm",
+      "location": "certs/api-ecdsa-p256.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.10045.4.3.2",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+      "bom-ref": "crypto/algorithm/rsa-2048-sha256",
+      "name": "RSA-2048-SHA256",
+      "assetType": "algorithm",
+      "location": "certs/ca-rsa-2048.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.1.1.11",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "2048",
+          "padding": "pkcs1v15",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 112,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+      "bom-ref": "crypto/algorithm/rsa-1024-sha256",
+      "name": "RSA-1024-SHA256",
+      "assetType": "algorithm",
+      "location": "certs/legacy-rsa-1024.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.1.1.11",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "1024",
+          "padding": "pkcs1v15",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 80,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/pinned-digest",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "Dockerfile",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/single-stage",
+      "bom-ref": "crypto/protocol/tls-1.2",
+      "name": "TLSv1.2",
+      "assetType": "protocol",
+      "location": "nginx-tls.conf",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.2"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/single-stage",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "nginx-tls.conf",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/single-stage",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "nginx-tls.conf",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/docker-compose",
+      "bom-ref": "crypto/certificate/compose-service",
+      "name": "service.crt",
+      "assetType": "certificate",
+      "location": "tls/service.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "issuerName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2028-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/ecdsa-p256-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/docker-compose",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "docker-compose.yml",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/docker-compose",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "tls/service.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/github-actions",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": ".github/workflows/security.yml",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/kubernetes",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "tls-secret.yaml",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/kubernetes",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "tls-secret.yaml",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/containers-iac/kubernetes",
+      "bom-ref": "crypto/material/k8s-sample-api-tls",
+      "name": "sample-api-tls",
+      "assetType": "related-crypto-material",
+      "location": "tls-secret.yaml",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "secret-key",
+          "state": "active",
+          "format": "K8s-TLS-Secret"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/dotnet",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/dotnet",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/dotnet",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "project": "fully-supported/dotnet",
+      "bom-ref": "crypto/algorithm/pbkdf2-hmac-sha256",
+      "name": "PBKDF2-HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "CryptoHelper.cs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.1.5.12"
+      }
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "internal/crypto/cipher.go",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "internal/crypto/cipher.go",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "internal/crypto/cipher.go",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "bom-ref": "crypto/algorithm/ed25519",
+      "name": "Ed25519",
+      "assetType": "algorithm",
+      "location": "internal/crypto/cipher.go",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "Ed25519",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.3.101.112"
+      }
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "internal/crypto/cipher.go",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/gradle-project",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/gradle/CryptoService.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/gradle-project",
+      "bom-ref": "crypto/algorithm/sha512",
+      "name": "SHA-512",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/gradle/CryptoService.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "512",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 512,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "2.16.840.1.101.3.4.2.3"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/gradle-project",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/gradle/CryptoService.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/parent-pom-app",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "core/src/main/java/com/xbom/samples/core/CryptoProvider.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/parent-pom-app",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "core/src/main/java/com/xbom/samples/core/CryptoProvider.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/simple-app",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/samples/security/SecurityConfig.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/simple-app",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/samples/security/SecurityConfig.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/simple-app",
+      "bom-ref": "crypto/algorithm/rsa-2048",
+      "name": "RSA-2048",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/samples/security/SecurityConfig.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "pke",
+          "parameterSetIdentifier": "2048",
+          "cryptoFunctions": [
+            "keygen",
+            "encrypt",
+            "decrypt",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 112,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.113549.1.1.1"
+      }
+    },
+    {
+      "project": "fully-supported/java-maven/simple-app",
+      "bom-ref": "crypto/algorithm/pbkdf2-hmac-sha256",
+      "name": "PBKDF2-HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/main/java/com/xbom/samples/security/SecurityConfig.java",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.1.5.12"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/bun-project",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/crypto.ts",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/bun-project",
+      "bom-ref": "crypto/algorithm/sha512",
+      "name": "SHA-512",
+      "assetType": "algorithm",
+      "location": "src/crypto.ts",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "512",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 512,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "2.16.840.1.101.3.4.2.3"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/npm-project",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/npm-project",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/npm-project",
+      "bom-ref": "crypto/algorithm/scrypt",
+      "name": "scrypt",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.3.6.1.4.1.11591.4.11"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/npm-project",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/pnpm-project",
+      "bom-ref": "crypto/algorithm/chacha20-poly1305",
+      "name": "ChaCha20-Poly1305",
+      "assetType": "algorithm",
+      "location": "src/crypto.ts",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/pnpm-project",
+      "bom-ref": "crypto/algorithm/ed25519",
+      "name": "Ed25519",
+      "assetType": "algorithm",
+      "location": "src/crypto.ts",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "Ed25519",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.3.101.112"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/shrinkwrap-project",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-berry-project",
+      "bom-ref": "crypto/algorithm/hkdf-sha384",
+      "name": "HKDF-SHA384",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "384",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-berry-project",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-classic-project",
+      "bom-ref": "crypto/algorithm/aes-256-cbc",
+      "name": "AES-256-CBC",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "block-cipher",
+          "parameterSetIdentifier": "256",
+          "mode": "cbc",
+          "padding": "pkcs7",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.42"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-classic-project",
+      "bom-ref": "crypto/algorithm/rsa-2048",
+      "name": "RSA-2048",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "pke",
+          "parameterSetIdentifier": "2048",
+          "cryptoFunctions": [
+            "keygen",
+            "encrypt",
+            "decrypt",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 112,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.113549.1.1.1"
+      }
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-classic-project",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "src/crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/php",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "src/crypto.php",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/php",
+      "bom-ref": "crypto/algorithm/argon2id",
+      "name": "Argon2id",
+      "assetType": "algorithm",
+      "location": "src/crypto.php",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        }
+      }
+    },
+    {
+      "project": "fully-supported/php",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/crypto.php",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "project": "fully-supported/php",
+      "bom-ref": "crypto/algorithm/ed25519",
+      "name": "Ed25519",
+      "assetType": "algorithm",
+      "location": "src/crypto.php",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "Ed25519",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.3.101.112"
+      }
+    },
+    {
+      "project": "fully-supported/python/pip-project",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "src/crypto_utils.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/python/pip-project",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/crypto_utils.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "project": "fully-supported/python/pip-project",
+      "bom-ref": "crypto/algorithm/md5",
+      "name": "MD5",
+      "assetType": "algorithm",
+      "location": "src/crypto_utils.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "128",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.113549.2.5"
+      }
+    },
+    {
+      "project": "fully-supported/python/pip-project",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "src/crypto_utils.py",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/python/pipenv-project",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/crypto_session.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "project": "fully-supported/python/pipenv-project",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "src/crypto_session.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/python/pipenv-project",
+      "bom-ref": "crypto/protocol/tls-1.2",
+      "name": "TLSv1.2",
+      "assetType": "protocol",
+      "location": "src/crypto_session.py",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.2"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/python/poetry-project",
+      "bom-ref": "crypto/algorithm/pbkdf2-hmac-sha256",
+      "name": "PBKDF2-HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "src/app/security.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "derive"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.1.5.12"
+      }
+    },
+    {
+      "project": "fully-supported/python/poetry-project",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "src/app/security.py",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3"
+        }
+      }
+    },
+    {
+      "project": "fully-supported/python/uv-project",
+      "bom-ref": "crypto/algorithm/blake2b-256",
+      "name": "BLAKE2b-256",
+      "assetType": "algorithm",
+      "location": "src/crypto_hash.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "1.3.6.1.4.1.1722.12.2.1.8"
+      }
+    },
+    {
+      "project": "fully-supported/python/uv-project",
+      "bom-ref": "crypto/algorithm/hmac-sha512",
+      "name": "HMAC-SHA512",
+      "assetType": "algorithm",
+      "location": "src/crypto_hash.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "512",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "1.2.840.113549.2.11"
+      }
+    },
+    {
+      "project": "fully-supported/ruby",
+      "bom-ref": "crypto/algorithm/hmac-sha256",
+      "name": "HMAC-SHA256",
+      "assetType": "algorithm",
+      "location": "lib/app.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "mac",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "tag",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "1.2.840.113549.2.9"
+      }
+    },
+    {
+      "project": "fully-supported/ruby",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "lib/crypto.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/ruby",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "lib/crypto.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "project": "fully-supported/ruby",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "lib/crypto.rb",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "crates/core/src/crypto.rs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "bom-ref": "crypto/algorithm/chacha20-poly1305",
+      "name": "ChaCha20-Poly1305",
+      "assetType": "algorithm",
+      "location": "crates/core/src/crypto.rs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "crates/core/src/crypto.rs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "bom-ref": "crypto/algorithm/sha384",
+      "name": "SHA-384",
+      "assetType": "algorithm",
+      "location": "crates/core/src/crypto.rs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "384",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 384,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "2.16.840.1.101.3.4.2.2"
+      }
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "bom-ref": "crypto/algorithm/ed25519",
+      "name": "Ed25519",
+      "assetType": "algorithm",
+      "location": "crates/core/src/crypto.rs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "Ed25519",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.3.101.112"
+      }
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "crates/core/src/crypto.rs",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.3.1.7"
+      }
+    },
+    {
+      "project": "fully-supported/swift-objectivec",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "Sources/CryptoManager.swift",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    },
+    {
+      "project": "fully-supported/swift-objectivec",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "Sources/CryptoManager.swift",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "project": "fully-supported/swift-objectivec",
+      "bom-ref": "crypto/algorithm/chacha20-poly1305",
+      "name": "ChaCha20-Poly1305",
+      "assetType": "algorithm",
+      "location": "Sources/CryptoManager.swift",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "fully-supported/swift-objectivec",
+      "bom-ref": "crypto/algorithm/ed25519",
+      "name": "Ed25519",
+      "assetType": "algorithm",
+      "location": "Sources/CryptoManager.swift",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "Ed25519",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.3.101.112"
+      }
+    },
+    {
+      "project": "test-cases/cbom-multi-layer-tls",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "assetType": "protocol",
+      "location": "configs/envoy-tls.yaml",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3",
+          "cipherSuites": [
+            {
+              "name": "TLS_AES_256_GCM_SHA384",
+              "algorithms": [
+                "crypto/algorithm/aes-256-gcm",
+                "crypto/algorithm/sha384"
+              ],
+              "identifiers": [
+                "0x13",
+                "0x02"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-multi-layer-tls",
+      "bom-ref": "crypto/certificate/edge-tls",
+      "name": "edge-tls.crt",
+      "assetType": "certificate",
+      "location": "certs/edge-tls.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "issuerName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2028-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/ecdsa-p256-sha256",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-multi-layer-tls",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "configs/envoy-tls.yaml",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.1.46",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-multi-layer-tls",
+      "bom-ref": "crypto/algorithm/sha384",
+      "name": "SHA-384",
+      "assetType": "algorithm",
+      "location": "configs/envoy-tls.yaml",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.2.2",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "384",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 384,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-multi-layer-tls",
+      "bom-ref": "crypto/algorithm/ecdsa-p256-sha256",
+      "name": "ECDSA-P256-SHA256",
+      "assetType": "algorithm",
+      "location": "certs/edge-tls.crt",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.10045.4.3.2",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-quantum-vulnerable",
+      "bom-ref": "crypto/algorithm/rsa-2048",
+      "name": "RSA-2048",
+      "assetType": "algorithm",
+      "location": "src/pqc_assessment.go",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.1.1.1",
+        "algorithmProperties": {
+          "primitive": "pke",
+          "parameterSetIdentifier": "2048",
+          "cryptoFunctions": [
+            "keygen",
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 112,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-quantum-vulnerable",
+      "bom-ref": "crypto/algorithm/ecdsa-p256",
+      "name": "ECDSA-P256",
+      "assetType": "algorithm",
+      "location": "src/pqc_assessment.go",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.10045.3.1.7",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": [
+            "keygen",
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-quantum-vulnerable",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "assetType": "algorithm",
+      "location": "src/pqc_assessment.go",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.1.46",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt",
+            "tag"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-quantum-vulnerable",
+      "bom-ref": "crypto/algorithm/sha384",
+      "name": "SHA-384",
+      "assetType": "algorithm",
+      "location": "src/pqc_inventory.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.2.2",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "384",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 384,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-quantum-vulnerable",
+      "bom-ref": "crypto/algorithm/ml-kem-768",
+      "name": "ML-KEM-768",
+      "assetType": "algorithm",
+      "location": "src/pqc_inventory.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.4.2",
+        "algorithmProperties": {
+          "primitive": "kem",
+          "parameterSetIdentifier": "768",
+          "cryptoFunctions": [
+            "encapsulate",
+            "decapsulate"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-quantum-vulnerable",
+      "bom-ref": "crypto/algorithm/ml-dsa-65",
+      "name": "ML-DSA-65",
+      "assetType": "algorithm",
+      "location": "src/pqc_inventory.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.3.18",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "parameterSetIdentifier": "65",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "bom-ref": "crypto/algorithm/md5",
+      "name": "MD5",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.2.5",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "128",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "bom-ref": "crypto/algorithm/sha1",
+      "name": "SHA-1",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.py",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.3.14.3.2.26",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "160",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "bom-ref": "crypto/algorithm/3des-cbc",
+      "name": "3DES-CBC",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.3.7",
+        "algorithmProperties": {
+          "primitive": "block-cipher",
+          "parameterSetIdentifier": "168",
+          "mode": "cbc",
+          "padding": "pkcs7",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 80,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "bom-ref": "crypto/algorithm/aes-128-ecb",
+      "name": "AES-128-ECB",
+      "assetType": "algorithm",
+      "location": "src/legacy_crypto.js",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.1.1",
+        "algorithmProperties": {
+          "primitive": "block-cipher",
+          "parameterSetIdentifier": "128",
+          "mode": "ecb",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "bom-ref": "crypto/algorithm/rc4",
+      "name": "RC4",
+      "assetType": "algorithm",
+      "location": "configs/legacy-tls.conf",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.113549.3.4",
+        "algorithmProperties": {
+          "primitive": "stream-cipher",
+          "parameterSetIdentifier": "128",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 0,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "bom-ref": "crypto/protocol/tls-1.0",
+      "name": "TLSv1.0",
+      "assetType": "protocol",
+      "location": "src/legacy_crypto.py",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.0"
+        }
+      }
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "bom-ref": "crypto/protocol/ssl-3.0",
+      "name": "SSLv3",
+      "assetType": "protocol",
+      "location": "configs/legacy-tls.conf",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "3.0"
+        }
+      }
+    }
+  ]
+}

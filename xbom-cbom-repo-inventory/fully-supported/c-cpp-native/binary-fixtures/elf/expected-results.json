@@ -1,0 +1,61 @@
+{
+  "project": "fully-supported/c-cpp-native/binary-fixtures/elf",
+  "ecosystem": "c-cpp-native",
+  "support_status": "fully_supported",
+  "manifest_files": [],
+  "lockfiles": [],
+  "source_files": [
+    "libsample.so"
+  ],
+  "binary_fixtures": [
+    {
+      "filename": "libsample.so",
+      "format": "ELF64",
+      "architecture": "x86_64",
+      "dt_needed": [
+        "libc.so.6",
+        "libssl.so.3",
+        "libcrypto.so.3"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "name": "libc.so.6",
+      "version": "latest",
+      "purl": "pkg:generic/libc.so.6@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "LGPL-2.1-or-later"
+    },
+    {
+      "name": "libssl.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libssl.so.3@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "libcrypto.so.3",
+      "version": "latest",
+      "purl": "pkg:generic/libcrypto.so.3@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 3,
+    "direct_dependencies": 3,
+    "transitive_dependencies": 0,
+    "required_dependencies": 3,
+    "optional_dependencies": 0,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

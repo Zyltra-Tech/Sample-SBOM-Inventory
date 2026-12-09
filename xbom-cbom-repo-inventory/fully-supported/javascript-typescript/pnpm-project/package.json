@@ -1,0 +1,8 @@
+{
+  "name": "pnpm-sample-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "fastify": "4.24.3",
+    "zod": "3.22.4"
+  }
+}

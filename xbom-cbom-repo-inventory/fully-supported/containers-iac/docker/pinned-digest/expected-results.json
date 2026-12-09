@@ -1,0 +1,53 @@
+{
+  "project": "fully-supported/containers-iac/docker/pinned-digest",
+  "ecosystem": "docker",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "Dockerfile"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "python",
+      "version": "3.11.8-slim@sha256:d5588a4e8d35098e9fc7e68c857fc7c1f80ea1a55f7564d634be942542a04874",
+      "purl": "pkg:docker/python@3.11.8-slim?repository_url=docker.io/library/python&digest=sha256:d5588a4e8d35098e9fc7e68c857fc7c1f80ea1a55f7564d634be942542a04874",
+      "relationship": "base_image",
+      "scope": "required",
+      "license": "PSF-2.0"
+    }
+  ],
+  "summary": {
+    "total_components": 1,
+    "direct_dependencies": 1,
+    "transitive_dependencies": 0,
+    "required_dependencies": 1,
+    "optional_dependencies": 0,
+    "total_crypto_assets": 1,
+    "algorithms": 1,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": "Dockerfile",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    }
+  ]
+}

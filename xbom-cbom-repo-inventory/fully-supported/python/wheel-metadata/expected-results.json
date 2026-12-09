@@ -1,0 +1,66 @@
+{
+  "project": "fully-supported/python/wheel-metadata",
+  "ecosystem": "pypi",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    "METADATA",
+    "xbom_sample_library-1.0.0-py3-none-any.whl"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "xbom-sample-library",
+      "version": "1.0.0",
+      "purl": "pkg:pypi/xbom-sample-library@1.0.0",
+      "relationship": "root",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "urllib3",
+      "version": ">=1.26.5,<3.0.0",
+      "purl": "pkg:pypi/urllib3@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "certifi",
+      "version": ">=2021.10.8",
+      "purl": "pkg:pypi/certifi@latest",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "cryptography",
+      "version": ">=3.4.8",
+      "purl": "pkg:pypi/cryptography@latest",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "pytest",
+      "version": ">=6.0.0",
+      "purl": "pkg:pypi/pytest@latest",
+      "relationship": "direct",
+      "scope": "optional",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 5,
+    "direct_dependencies": 4,
+    "transitive_dependencies": 0,
+    "required_dependencies": 3,
+    "optional_dependencies": 2,
+    "total_crypto_assets": 0,
+    "algorithms": 0,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": []
+}

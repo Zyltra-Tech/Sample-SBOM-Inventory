@@ -1,0 +1,94 @@
+{
+  "project": "fully-supported/containers-iac/github-actions",
+  "ecosystem": "github-actions",
+  "support_status": "fully_supported",
+  "manifest_files": [
+    ".github/workflows/ci.yml",
+    ".github/workflows/security.yml"
+  ],
+  "lockfiles": [],
+  "source_files": [],
+  "components": [
+    {
+      "name": "actions/checkout",
+      "version": "v4.1.1",
+      "purl": "pkg:githubactions/actions/checkout@v4.1.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "actions/setup-node",
+      "version": "v4.0.1",
+      "purl": "pkg:githubactions/actions/setup-node@v4.0.1",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "actions/cache",
+      "version": "v3.3.2",
+      "purl": "pkg:githubactions/actions/cache@v3.3.2",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "github/codeql-action/analyze",
+      "version": "v3.23.0",
+      "purl": "pkg:githubactions/github/codeql-action/analyze@v3.23.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    },
+    {
+      "name": "aquasecurity/trivy-action",
+      "version": "0.18.0",
+      "purl": "pkg:githubactions/aquasecurity/trivy-action@0.18.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "github/codeql-action/upload-sarif",
+      "version": "v3.23.0",
+      "purl": "pkg:githubactions/github/codeql-action/upload-sarif@v3.23.0",
+      "relationship": "direct",
+      "scope": "required",
+      "license": "MIT"
+    }
+  ],
+  "summary": {
+    "total_components": 6,
+    "direct_dependencies": 6,
+    "transitive_dependencies": 0,
+    "required_dependencies": 6,
+    "optional_dependencies": 0,
+    "total_crypto_assets": 1,
+    "algorithms": 1,
+    "certificates": 0,
+    "related_crypto_material": 0,
+    "protocols": 0
+  },
+  "crypto_assets": [
+    {
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "assetType": "algorithm",
+      "location": ".github/workflows/security.yml",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        },
+        "oid": "2.16.840.1.101.3.4.2.1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:a84b7c12-9e3d-4b88-9a21-3f9c6d4e7201",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-09T00:00:00Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "author": "Cybertix",
+          "name": "XBOM CBOM Engine",
+          "version": "2.0.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "xbom-cbom-repo-inventory",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/aes-256-gcm",
+      "name": "AES-256-GCM",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.1.46",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "parameterSetIdentifier": "256",
+          "mode": "gcm",
+          "cryptoFunctions": ["encrypt", "decrypt", "tag"],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 5
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "fully-supported/golang/sample-app/internal/crypto/cipher.go",
+            "line": 17
+          },
+          {
+            "location": "fully-supported/javascript-typescript/npm-project/src/crypto.js",
+            "line": 7
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/sha256",
+      "name": "SHA-256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.2.1",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "parameterSetIdentifier": "256",
+          "cryptoFunctions": ["digest"],
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 2
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "fully-supported/python/pip-project/src/crypto_utils.py",
+            "line": 12
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/ecdsa-p256-sha256",
+      "name": "ECDSA-P256-SHA256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "1.2.840.10045.4.3.2",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "curve": "P-256",
+          "cryptoFunctions": ["sign", "verify"],
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        }
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/algorithm/ml-kem-768",
+      "name": "ML-KEM-768",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "oid": "2.16.840.1.101.3.4.4.2",
+        "algorithmProperties": {
+          "primitive": "kem",
+          "parameterSetIdentifier": "768",
+          "cryptoFunctions": ["encapsulate", "decapsulate", "keygen"],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "fully-supported/cbom-crypto-assets/pqc-hybrid/src/pqc_kem.py",
+            "line": 10
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/key/ecdsa-p256-pub",
+      "name": "ecdsa-p256-public.pem",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "id": "xbom-ec-p256-2026",
+          "state": "active",
+          "algorithmRef": "crypto/algorithm/ecdsa-p256-sha256",
+          "size": 256,
+          "format": "PEM"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "fully-supported/cbom-crypto-assets/key-material/keys/ecdsa-p256-public.pem"
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/certificate/api-ecdsa-p256",
+      "name": "api-ecdsa-p256.crt",
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "issuerName": "CN=api.xbom-cbom.local, O=Cybertix Sample, C=US",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2028-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "crypto/algorithm/ecdsa-p256-sha256",
+          "subjectPublicKeyRef": "crypto/key/ecdsa-p256-pub",
+          "certificateFormat": "X.509",
+          "certificateExtension": "crt"
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "fully-supported/cbom-crypto-assets/x509-certificates/certs/api-ecdsa-p256.crt"
+          }
+        ]
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "crypto/protocol/tls-1.3",
+      "name": "TLSv1.3",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3",
+          "cipherSuites": [
+            {
+              "name": "TLS_AES_256_GCM_SHA384",
+              "algorithms": ["crypto/algorithm/aes-256-gcm"],
+              "identifiers": ["0x13", "0x02"]
+            }
+          ],
+          "cryptoRefArray": [
+            "crypto/certificate/api-ecdsa-p256"
+          ]
+        }
+      },
+      "evidence": {
+        "occurrences": [
+          {
+            "location": "fully-supported/cbom-crypto-assets/tls-ssh-configs/configs/nginx-tls.conf",
+            "line": 9
+          }
+        ]
+      }
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "crypto/protocol/tls-1.3",
+      "dependsOn": [
+        "crypto/algorithm/aes-256-gcm",
+        "crypto/certificate/api-ecdsa-p256"
+      ]
+    },
+    {
+      "ref": "crypto/certificate/api-ecdsa-p256",
+      "dependsOn": [
+        "crypto/algorithm/ecdsa-p256-sha256",
+        "crypto/key/ecdsa-p256-pub"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "xbom-sample-shrinkwrap",
+  "version": "1.0.0",
+  "description": "Sample project with npm-shrinkwrap.json for deterministic production lock",
+  "main": "src/index.js",
+  "dependencies": {
+    "fastify": "4.24.3",
+    "pino": "8.16.2"
+  },
+  "devDependencies": {
+    "tap": "18.5.3"
+  }
+}

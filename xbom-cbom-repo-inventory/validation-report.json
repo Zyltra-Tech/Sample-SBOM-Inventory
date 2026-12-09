@@ -1,0 +1,1451 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-09T08:32:23.272666+00:00",
+    "engine_mode": "Mock Simulation",
+    "mode": "combined",
+    "format": "cyclonedx",
+    "total_projects": 61,
+    "pass_count": 55,
+    "pass_rate": 90.16,
+    "partial_count": 0,
+    "partial_rate": 0.0,
+    "fail_count": 0,
+    "fail_rate": 0.0,
+    "unsupported_count": 6,
+    "unsupported_rate": 9.84
+  },
+  "results": [
+    {
+      "project": "fully-supported/ai-ml-models/gguf",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "model.gguf"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/keras",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "model.keras",
+        "model.h5"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/onnx",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "model.onnx"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/pytorch",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "checkpoint.pt"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/safetensors",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "model.safetensors"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ai-ml-models/tflite",
+      "ecosystem": "ai-ml-models",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "model.tflite"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/binary-fixtures/elf",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "libc.so.6",
+        "libssl.so.3",
+        "libcrypto.so.3"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/binary-fixtures/pe",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "KERNEL32.dll",
+        "USER32.dll",
+        "WS2_32.dll"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/c-project",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "total_crypto_expected": 2,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "libc.so.6",
+        "libcurl.so.4",
+        "libssl.so.3",
+        "libcrypto.so.3"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "TLSv1.3"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/c-cpp-native/cpp-project",
+      "ecosystem": "c-cpp-native",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "OpenSSL",
+        "ZLIB"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256",
+        "ChaCha20-Poly1305",
+        "SHA-384",
+        "Ed25519"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/key-material",
+      "ecosystem": "cbom-key-material",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 6,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [
+        "ecdsa-p256-public.pem",
+        "rsa-2048-public.pem",
+        "id_ed25519.pub",
+        "jwks.json#xbom-ec-p256-2026",
+        "HKDF-SHA256",
+        "HMAC-SHA256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/pqc-hybrid",
+      "ecosystem": "cbom-pqc",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 5,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [
+        "ML-KEM-768",
+        "ML-DSA-65",
+        "SLH-DSA-SHA2-128f",
+        "SHA3-256",
+        "TLSv1.3"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/tls-ssh-configs",
+      "ecosystem": "cbom-protocols",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 7,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [
+        "TLSv1.3",
+        "TLSv1.2",
+        "SSHv2",
+        "AES-256-GCM",
+        "ChaCha20-Poly1305",
+        "X25519",
+        "Ed25519"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/cbom-crypto-assets/x509-certificates",
+      "ecosystem": "cbom-certificates",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 6,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [
+        "api-ecdsa-p256.crt",
+        "ca-rsa-2048.crt",
+        "legacy-rsa-1024.crt",
+        "ECDSA-P256-SHA256",
+        "RSA-2048-SHA256",
+        "RSA-1024-SHA256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker-compose",
+      "ecosystem": "docker-compose",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "total_crypto_expected": 3,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "nginx",
+        "node",
+        "postgres",
+        "redis"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "service.crt",
+        "TLSv1.3",
+        "ECDSA-P256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/multi-stage",
+      "ecosystem": "docker",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "golang",
+        "gcr.io/distroless/static-debian12"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/pinned-digest",
+      "ecosystem": "docker",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "python"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/docker/single-stage",
+      "ecosystem": "docker",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 3,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "alpine"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "TLSv1.2",
+        "TLSv1.3",
+        "AES-256-GCM"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/github-actions",
+      "ecosystem": "github-actions",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 6,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "actions/checkout",
+        "actions/setup-node",
+        "actions/cache",
+        "github/codeql-action/analyze",
+        "aquasecurity/trivy-action",
+        "github/codeql-action/upload-sarif"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/containers-iac/kubernetes",
+      "ecosystem": "kubernetes",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 3,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "python",
+        "envoyproxy/envoy"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "TLSv1.3",
+        "AES-256-GCM",
+        "sample-api-tls"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/dotnet",
+      "ecosystem": "nuget",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 5,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "Newtonsoft.Json",
+        "Serilog.AspNetCore",
+        "Microsoft.EntityFrameworkCore.SqlServer",
+        "Swashbuckle.AspNetCore",
+        "Serilog"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "SHA-256",
+        "ECDSA-P256",
+        "PBKDF2-HMAC-SHA256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/golang/sample-app",
+      "ecosystem": "golang",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 15,
+      "total_crypto_expected": 5,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "github.com/gin-gonic/gin",
+        "github.com/go-redis/redis/v8",
+        "github.com/sirupsen/logrus",
+        "github.com/spf13/viper",
+        "github.com/stretchr/testify",
+        "go.uber.org/zap",
+        "github.com/gin-contrib/sse",
+        "github.com/go-playground/validator/v10",
+        "github.com/mattn/go-isatty",
+        "github.com/pelletier/go-toml/v2",
+        "github.com/ugorji/go/codec",
+        "go.uber.org/multierr",
+        "golang.org/x/net",
+        "golang.org/x/sys",
+        "google.golang.org/protobuf"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "SHA-256",
+        "ECDSA-P256",
+        "Ed25519",
+        "TLSv1.3"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/java-maven/gradle-project",
+      "ecosystem": "maven",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "total_crypto_expected": 3,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "com.google.guava:guava",
+        "org.slf4j:slf4j-api",
+        "org.junit.jupiter:junit-jupiter"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "ECDSA-P256",
+        "SHA-512",
+        "HMAC-SHA256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/java-maven/jar-metadata",
+      "ecosystem": "maven",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 1,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "com.xbom.sample:sample-library"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/java-maven/parent-pom-app",
+      "ecosystem": "maven",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 8,
+      "total_crypto_expected": 2,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "com.xbom.samples.multimodule:parent-pom-app",
+        "com.xbom.samples.multimodule:core",
+        "com.xbom.samples.multimodule:api",
+        "org.slf4j:slf4j-api",
+        "com.google.guava:guava",
+        "org.apache.commons:commons-lang3",
+        "com.google.code.gson:gson",
+        "org.junit.jupiter:junit-jupiter"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/java-maven/simple-app",
+      "ecosystem": "maven",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 8,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "org.springframework.boot:spring-boot-starter-parent",
+        "org.springframework.boot:spring-boot-starter-web",
+        "org.springframework.boot:spring-boot-starter-data-jpa",
+        "com.fasterxml.jackson.core:jackson-databind",
+        "com.h2database:h2",
+        "org.projectlombok:lombok",
+        "org.springframework.boot:spring-boot-starter-test",
+        "org.mockito:mockito-core"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "SHA-256",
+        "RSA-2048",
+        "PBKDF2-HMAC-SHA256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/bun-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 2,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "elysia",
+        "chalk"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "HMAC-SHA256",
+        "SHA-512"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/npm-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 18,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "cors",
+        "dotenv",
+        "express",
+        "helmet",
+        "joi",
+        "morgan",
+        "winston",
+        "@types/express",
+        "eslint",
+        "jest",
+        "nodemon",
+        "typescript",
+        "accepts",
+        "bytes",
+        "content-type",
+        "debug",
+        "depd",
+        "statuses"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "SHA-256",
+        "scrypt",
+        "ECDSA-P256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/pnpm-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 2,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "fastify",
+        "zod"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "ChaCha20-Poly1305",
+        "Ed25519"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/shrinkwrap-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 7,
+      "total_crypto_expected": 1,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "fastify",
+        "pino",
+        "tap",
+        "fast-json-stringify",
+        "find-my-way",
+        "pino-std-serializers",
+        "quick-format-unescaped"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "HMAC-SHA256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-berry-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 7,
+      "total_crypto_expected": 2,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "commander",
+        "semver",
+        "zod",
+        "@types/semver",
+        "prettier",
+        "lru-cache",
+        "yallist"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "HKDF-SHA384",
+        "AES-256-GCM"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/javascript-typescript/yarn-classic-project",
+      "ecosystem": "npm",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 19,
+      "total_crypto_expected": 3,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "axios",
+        "chalk",
+        "dayjs",
+        "lodash",
+        "@types/lodash",
+        "@types/node",
+        "typescript",
+        "ansi-styles",
+        "asynckit",
+        "color-convert",
+        "color-name",
+        "combined-stream",
+        "delayed-stream",
+        "follow-redirects",
+        "form-data",
+        "mime-db",
+        "mime-types",
+        "proxy-from-env",
+        "supports-color"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-CBC",
+        "RSA-2048",
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/php",
+      "ecosystem": "composer",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 7,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "guzzlehttp/guzzle",
+        "monolog/monolog",
+        "symfony/yaml",
+        "phpunit/phpunit",
+        "guzzlehttp/promises",
+        "guzzlehttp/psr7",
+        "psr/log"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "Argon2id",
+        "HMAC-SHA256",
+        "Ed25519"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/pip-project",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 11,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "pandas",
+        "numpy",
+        "requests",
+        "python-dateutil",
+        "click",
+        "pyyaml",
+        "pytest",
+        "pytest-cov",
+        "black",
+        "mypy",
+        "flake8"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256",
+        "HMAC-SHA256",
+        "MD5",
+        "TLSv1.3"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/pipenv-project",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 13,
+      "total_crypto_expected": 3,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "flask",
+        "gunicorn",
+        "marshmallow",
+        "pytest",
+        "blinker",
+        "click",
+        "itsdangerous",
+        "jinja2",
+        "markupsafe",
+        "packaging",
+        "werkzeug",
+        "iniconfig",
+        "pluggy"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "HMAC-SHA256",
+        "SHA-256",
+        "TLSv1.2"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/poetry-project",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 22,
+      "total_crypto_expected": 2,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "fastapi",
+        "uvicorn",
+        "sqlalchemy",
+        "pydantic",
+        "httpx",
+        "pytest",
+        "pytest-asyncio",
+        "ruff",
+        "coverage",
+        "anyio",
+        "certifi",
+        "click",
+        "h11",
+        "httpcore",
+        "idna",
+        "iniconfig",
+        "packaging",
+        "pluggy",
+        "pydantic-core",
+        "sniffio",
+        "starlette",
+        "typing-extensions"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "PBKDF2-HMAC-SHA256",
+        "TLSv1.3"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/uv-project",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "total_crypto_expected": 2,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "httpx",
+        "pydantic",
+        "rich"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "BLAKE2b-256",
+        "HMAC-SHA512"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/python/wheel-metadata",
+      "ecosystem": "pypi",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 5,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "xbom-sample-library",
+        "urllib3",
+        "certifi",
+        "cryptography",
+        "pytest"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/ruby",
+      "ecosystem": "rubygems",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 5,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "rails",
+        "pg",
+        "puma",
+        "jwt",
+        "rspec-rails"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "HMAC-SHA256",
+        "AES-256-GCM",
+        "ECDSA-P256",
+        "SHA-256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/rust/sample-workspace",
+      "ecosystem": "cargo",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 16,
+      "total_crypto_expected": 6,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "anyhow",
+        "clap",
+        "log",
+        "serde",
+        "serde_json",
+        "thiserror",
+        "tokio",
+        "anstyle",
+        "clap_builder",
+        "clap_derive",
+        "clap_lex",
+        "proc-macro2",
+        "quote",
+        "serde_derive",
+        "syn",
+        "unicode-ident"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "AES-256-GCM",
+        "ChaCha20-Poly1305",
+        "SHA-256",
+        "SHA-384",
+        "Ed25519",
+        "ECDSA-P256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "fully-supported/swift-objectivec",
+      "ecosystem": "swift-pm-cocoapods",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "total_crypto_expected": 4,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "alamofire",
+        "swiftyjson",
+        "SnapKit"
+      ],
+      "missing": [],
+      "crypto_matched": [
+        "SHA-256",
+        "AES-256-GCM",
+        "ChaCha20-Poly1305",
+        "Ed25519"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/cpp-package-managers/conan",
+      "ecosystem": "conan",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 0.0,
+      "crypto_match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/cpp-package-managers/vcpkg",
+      "ecosystem": "vcpkg",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 0.0,
+      "crypto_match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/dart-flutter",
+      "ecosystem": "pub",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 6,
+      "total_crypto_expected": 0,
+      "match_rate": 0.0,
+      "crypto_match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/elixir-erlang",
+      "ecosystem": "hex",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 0.0,
+      "crypto_match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/haskell",
+      "ecosystem": "hackage",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 0.0,
+      "crypto_match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "roadmap/r",
+      "ecosystem": "cran",
+      "support_status": "roadmap",
+      "verdict": "UNSUPPORTED",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 0.0,
+      "crypto_match_rate": 0.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/cbom-multi-layer-tls",
+      "ecosystem": "cbom-multi-layer-tls",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 5,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [
+        "TLSv1.3",
+        "edge-tls.crt",
+        "AES-256-GCM",
+        "SHA-384",
+        "ECDSA-P256-SHA256"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/cbom-quantum-vulnerable",
+      "ecosystem": "cbom-quantum-vulnerable",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 6,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [
+        "RSA-2048",
+        "ECDSA-P256",
+        "AES-256-GCM",
+        "SHA-384",
+        "ML-KEM-768",
+        "ML-DSA-65"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/cbom-weak-deprecated",
+      "ecosystem": "cbom-weak-deprecated",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 7,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [
+        "MD5",
+        "SHA-1",
+        "3DES-CBC",
+        "AES-128-ECB",
+        "RC4",
+        "TLSv1.0",
+        "SSLv3"
+      ],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/dev-dependencies",
+      "ecosystem": "dev-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "dotenv",
+        "eslint",
+        "prettier",
+        "jest"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/direct-dependencies",
+      "ecosystem": "direct-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "is-number",
+        "ms"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/duplicate-dependencies",
+      "ecosystem": "duplicate-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 4,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "pkg-a",
+        "pkg-b",
+        "semver"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/edge-cases",
+      "ecosystem": "edge-cases",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "cycle-a",
+        "cycle-b"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/git-dependencies",
+      "ecosystem": "git-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "left-pad",
+        "cookie"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/local-dependencies",
+      "ecosystem": "local-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "internal-utility-lib",
+        "lodash"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/malformed-manifests",
+      "ecosystem": "malformed-manifests",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 0,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/optional-dependencies",
+      "ecosystem": "optional-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 2,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "chalk",
+        "fsevents"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/scoped-packages",
+      "ecosystem": "scoped-packages",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 3,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "@octokit/rest",
+        "@nestjs/common",
+        "@types/node"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/transitive-dependencies",
+      "ecosystem": "transitive-dependencies",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 5,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "express",
+        "accepts",
+        "mime-types",
+        "mime-db",
+        "depd"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    },
+    {
+      "project": "test-cases/version-conflicts",
+      "ecosystem": "version-conflicts",
+      "support_status": "fully_supported",
+      "verdict": "PASS",
+      "total_expected": 6,
+      "total_crypto_expected": 0,
+      "match_rate": 100.0,
+      "crypto_match_rate": 100.0,
+      "matched": [
+        "lib-left",
+        "lib-right",
+        "debug",
+        "ms"
+      ],
+      "missing": [],
+      "crypto_matched": [],
+      "crypto_missing": [],
+      "incorrect_version": [],
+      "unexpected": []
+    }
+  ]
+}
